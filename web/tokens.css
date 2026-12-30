@@ -1,0 +1,9 @@
+/* ROOMI — official brand palette; copy into frontend/src/styles/tokens.css */
+:root {
+  --roomi-sage: #748567;
+  --roomi-coffee: #70452F;
+  --roomi-forest: #203D34;
+  --roomi-ivory: #F5F1E6;
+  --roomi-sand: #DAB28D;
+  --roomi-terracotta: #BB6D52;
+}
