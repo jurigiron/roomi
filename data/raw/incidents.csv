@@ -1,0 +1,171 @@
+incident_id,project_id,unit_id,resident_id,category,location,description,priority,status,created_at,assigned_to,first_response_at,resolved_at,is_warranty
+INC-00001,P01,P01-TN-502,R-0017,Plomería,Apartamento 502,Baja presión de agua,urgente,asignado,2026-12-29 05:42:00,Mantenimiento del edificio,2026-12-29 07:13:27,,false
+INC-00002,P02,,R-0044,Áreas comunes,Áreas comunes · Parqueo,Luz quemada en pasillo,baja,cerrado,2026-06-04 10:28:00,Mantenimiento del edificio,2026-06-05 07:52:07,2026-06-07 12:51:39,false
+INC-00003,P03,P03-TA-101,R-0077,Acabados,Apartamento 101,Puerta roza el marco,baja,cerrado,2026-12-02 14:03:00,Mantenimiento del edificio,2026-12-03 14:44:08,2026-12-07 20:17:01,true
+INC-00004,P01,P01-TN-501,R-0016,Plomería,Apartamento 501,Goteo bajo el lavamanos,alta,cerrado,2026-12-04 12:16:00,Mantenimiento del edificio,2026-12-04 13:48:43,2026-12-04 23:57:53,false
+INC-00005,P01,P01-TN-204,R-0007,Plomería,Apartamento 204,Fuga en grifo del baño,media,cerrado,2026-08-11 15:21:00,Contratista de la desarrolladora,2026-08-11 20:36:56,2026-08-13 05:19:15,false
+INC-00006,P01,,R-0039,Ascensores,Áreas comunes · Pasillo nivel 5,Botonera sin respuesta,baja,cerrado,2026-10-25 20:18:00,Mantenimiento del edificio,2026-10-26 14:01:39,2026-10-31 01:46:34,false
+INC-00007,P02,P02-T1-303,R-0053,Plomería,Apartamento 303,Baja presión de agua,alta,cerrado,2026-09-25 09:43:00,Contratista de la desarrolladora,2026-09-25 14:51:53,2026-09-26 09:21:44,false
+INC-00008,P03,P03-TA-101,R-0077,Plomería,Apartamento 101,Goteo bajo el lavamanos,media,cerrado,2026-09-10 08:42:00,Técnico ROOMI,2026-09-11 03:03:24,2026-09-13 04:30:20,false
+INC-00009,P03,,R-0077,Ascensores,Áreas comunes · Pasillo nivel 5,Ascensor se detiene entre niveles,alta,cerrado,2026-07-23 15:38:00,Técnico ROOMI,2026-07-23 19:47:01,2026-07-24 12:44:12,false
+INC-00010,P01,P01-TS-404,R-0042,Plomería,Apartamento 404,Goteo bajo el lavamanos,alta,cerrado,2026-07-22 17:44:00,Técnico ROOMI,2026-07-22 19:52:41,2026-07-23 12:25:53,false
+INC-00011,P01,,R-0028,Ruido,Áreas comunes · Pasillo nivel 5,Música alta en rooftop,media,cerrado,2026-04-09 07:21:00,Mantenimiento del edificio,2026-04-09 12:57:03,2026-04-10 06:05:00,false
+INC-00012,P03,,R-0077,Áreas comunes,Áreas comunes · Lobby,Fuga en área común,alta,cerrado,2026-07-09 19:55:00,Contratista de la desarrolladora,2026-07-09 21:47:39,2026-07-10 18:32:54,false
+INC-00013,P02,P02-T2-203,R-0071,Plomería,Apartamento 203,Goteo bajo el lavamanos,media,cerrado,2026-11-22 19:44:00,Mantenimiento del edificio,2026-11-22 23:38:01,2026-11-24 01:35:21,false
+INC-00014,P02,P02-T1-203,R-0049,Acabados,Apartamento 203,Piso con desnivel,media,cerrado,2026-07-08 16:07:00,Mantenimiento del edificio,2026-07-08 20:46:02,2026-07-09 10:32:29,true
+INC-00015,P01,,R-0012,Ascensores,Áreas comunes · Rooftop,Ascensor se detiene entre niveles,urgente,cerrado,2026-09-07 13:28:00,Técnico ROOMI,2026-09-07 14:25:12,2026-09-07 18:20:20,false
+INC-00016,P01,,R-0003,Accesos,Áreas comunes · Rooftop,Portón peatonal no abre,media,cerrado,2026-12-23 08:55:00,Contratista de la desarrolladora,2026-12-24 03:39:03,2026-12-26 11:25:54,false
+INC-00017,P01,P01-TN-501,R-0016,Plomería,Apartamento 501,Goteo bajo el lavamanos,alta,resuelto,2026-06-14 07:48:00,Técnico ROOMI,2026-06-14 11:25:02,2026-06-15 17:47:06,true
+INC-00018,P02,P02-T2-104,R-0068,Eléctrica,Apartamento 104,Luminaria parpadea,alta,cerrado,2026-05-02 19:53:00,Contratista de la desarrolladora,2026-05-02 23:50:00,2026-05-03 13:35:53,false
+INC-00019,P01,P01-TS-202,R-0033,Plomería,Apartamento 202,Fuga en grifo del baño,media,cerrado,2026-10-29 19:37:00,Técnico ROOMI,2026-10-30 02:51:25,2026-11-01 07:18:07,false
+INC-00020,P01,P01-TS-401,R-0039,Eléctrica,Apartamento 401,Interruptor flojo,alta,cerrado,2026-07-28 14:39:00,Contratista de la desarrolladora,2026-07-28 16:39:09,2026-07-29 06:59:34,false
+INC-00021,P03,P03-TA-101,R-0077,Plomería,Apartamento 101,Baja presión de agua,alta,cerrado,2026-09-24 17:56:00,Contratista de la desarrolladora,2026-09-24 21:27:48,2026-09-26 04:42:46,true
+INC-00022,P01,P01-TN-302,R-0009,Plomería,Apartamento 302,Goteo bajo el lavamanos,urgente,cerrado,2026-11-23 08:03:00,Técnico ROOMI,2026-11-23 08:47:12,2026-11-23 15:26:38,false
+INC-00023,P03,P03-TA-101,R-0077,Acabados,Apartamento 101,Piso con desnivel,alta,cerrado,2026-02-20 15:08:00,Contratista de la desarrolladora,2026-02-20 18:16:25,2026-02-22 00:29:34,false
+INC-00024,P01,,R-0009,Ascensores,Áreas comunes · Lobby,Ascensor se detiene entre niveles,baja,cerrado,2026-07-27 17:06:00,Técnico ROOMI,2026-07-27 23:37:12,2026-07-29 11:33:02,false
+INC-00025,P01,P01-TN-302,R-0009,Plomería,Apartamento 302,Drenaje lento en cocina,media,resuelto,2026-06-14 07:01:00,Mantenimiento del edificio,2026-06-14 10:34:47,2026-06-16 00:50:36,true
+INC-00026,P03,P03-TA-101,R-0077,Plomería,Apartamento 101,Baja presión de agua,alta,cerrado,2026-06-26 16:11:00,Técnico ROOMI,2026-06-26 19:27:50,2026-06-27 07:27:19,true
+INC-00027,P02,,R-0072,Ascensores,Áreas comunes · Lobby,Ascensor se detiene entre niveles,baja,cerrado,2026-10-23 14:43:00,Contratista de la desarrolladora,2026-10-25 04:47:10,2026-10-29 16:46:11,false
+INC-00028,P01,P01-TN-503,R-0018,Eléctrica,Apartamento 503,Interruptor flojo,urgente,cerrado,2026-04-25 09:27:00,Contratista de la desarrolladora,2026-04-25 10:34:20,2026-04-25 14:11:09,true
+INC-00029,P02,,R-0057,Limpieza,Áreas comunes · Pasillo nivel 5,Lobby requiere limpieza,media,cerrado,2026-03-01 13:23:00,Mantenimiento del edificio,2026-03-01 22:58:26,2026-03-03 06:05:14,false
+INC-00030,P01,,R-0028,Áreas comunes,Áreas comunes · Lobby,Fuga en área común,media,cerrado,2026-07-01 14:19:00,Técnico ROOMI,2026-07-02 06:48:35,2026-07-04 15:09:51,false
+INC-00031,P01,,R-0033,Áreas comunes,Áreas comunes · Pasillo nivel 5,Luz quemada en pasillo,media,cerrado,2026-07-30 18:17:00,Contratista de la desarrolladora,2026-07-31 01:16:44,2026-08-02 02:27:48,false
+INC-00032,P02,P02-T1-104,R-0046,Eléctrica,Apartamento 104,Luminaria parpadea,alta,cerrado,2026-06-29 15:54:00,Mantenimiento del edificio,2026-06-29 19:22:16,2026-06-30 07:38:54,true
+INC-00033,P02,P02-T1-504,R-0061,Acabados,Apartamento 504,Piso con desnivel,alta,cerrado,2026-06-03 09:54:00,Contratista de la desarrolladora,2026-06-03 12:23:31,2026-06-03 18:27:19,true
+INC-00034,P01,P01-TS-101,R-0028,Acabados,Apartamento 101,Puerta roza el marco,baja,cerrado,2026-11-12 12:30:00,Contratista de la desarrolladora,2026-11-13 19:41:13,2026-11-19 03:03:13,false
+INC-00035,P01,,R-0030,Ruido,Áreas comunes · Parqueo,Ruido nocturno en nivel superior,baja,cerrado,2026-06-28 19:18:00,Contratista de la desarrolladora,2026-06-29 00:36:05,2026-06-30 16:59:23,false
+INC-00036,P02,P02-T1-401,R-0055,Plomería,Apartamento 401,Baja presión de agua,alta,cerrado,2026-07-12 11:06:00,Técnico ROOMI,2026-07-12 13:43:47,2026-07-13 11:24:02,false
+INC-00037,P01,P01-TN-301,R-0008,Plomería,Apartamento 301,Baja presión de agua,media,cerrado,2026-12-04 14:53:00,Mantenimiento del edificio,2026-12-05 05:26:05,2026-12-07 12:32:05,true
+INC-00038,P01,,R-0001,Áreas comunes,Áreas comunes · Parqueo,Luz quemada en pasillo,media,cerrado,2026-07-05 19:04:00,Técnico ROOMI,2026-07-06 15:02:09,2026-07-08 19:26:54,false
+INC-00039,P01,P01-TS-201,R-0032,Plomería,Apartamento 201,Baja presión de agua,media,cerrado,2026-08-12 15:05:00,Mantenimiento del edificio,2026-08-12 21:35:14,2026-08-13 16:11:44,false
+INC-00040,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Luminaria parpadea,alta,cerrado,2026-06-27 17:48:00,Mantenimiento del edificio,2026-06-27 20:47:27,2026-06-28 13:57:21,true
+INC-00041,P02,,R-0047,Ruido,Áreas comunes · Pasillo nivel 5,Música alta en rooftop,urgente,cerrado,2026-12-28 12:42:00,Mantenimiento del edificio,2026-12-28 13:21:22,2026-12-28 18:40:51,false
+INC-00042,P01,P01-TN-203,R-0006,Acabados,Apartamento 203,Piso con desnivel,media,cerrado,2026-08-16 20:32:00,Mantenimiento del edificio,2026-08-17 12:20:48,2026-08-19 03:31:05,true
+INC-00043,P02,P02-T1-602,R-0063,Eléctrica,Apartamento 602,Luminaria parpadea,baja,cerrado,2026-06-29 20:34:00,Técnico ROOMI,2026-07-01 04:14:41,2026-07-05 16:47:13,true
+INC-00044,P01,P01-TN-204,R-0007,Acabados,Apartamento 204,Pintura con ampollas,alta,cerrado,2026-07-12 18:50:00,Técnico ROOMI,2026-07-12 22:01:10,2026-07-13 15:24:47,true
+INC-00045,P02,,R-0046,Áreas comunes,Áreas comunes · Rooftop,Luz quemada en pasillo,media,cerrado,2026-07-04 08:05:00,Contratista de la desarrolladora,2026-07-04 12:04:01,2026-07-06 04:56:51,false
+INC-00046,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Tomacorriente sin energía,baja,cerrado,2026-08-20 19:59:00,Mantenimiento del edificio,2026-08-21 07:41:03,2026-08-25 21:02:48,true
+INC-00047,P01,,R-0036,Limpieza,Áreas comunes · Pasillo nivel 5,Lobby requiere limpieza,urgente,cerrado,2026-04-12 18:43:00,Contratista de la desarrolladora,2026-04-12 20:00:25,2026-04-12 23:18:53,false
+INC-00048,P02,P02-T1-102,R-0044,Eléctrica,Apartamento 102,Interruptor flojo,media,cerrado,2026-04-08 08:52:00,Mantenimiento del edificio,2026-04-09 01:11:38,2026-04-10 17:52:14,true
+INC-00049,P01,P01-TN-101,R-0001,Plomería,Apartamento 101,Baja presión de agua,alta,cerrado,2026-09-29 19:16:00,Técnico ROOMI,2026-09-30 00:22:57,2026-09-30 15:20:13,true
+INC-00050,P03,P03-TA-101,R-0077,Plomería,Apartamento 101,Fuga en grifo del baño,baja,resuelto,2026-12-01 19:23:00,Técnico ROOMI,2026-12-02 13:57:41,2026-12-06 09:58:03,false
+INC-00051,P02,P02-T1-103,R-0045,Plomería,Apartamento 103,Drenaje lento en cocina,baja,cerrado,2026-12-15 07:54:00,Mantenimiento del edificio,2026-12-17 06:42:39,2026-12-21 23:42:54,false
+INC-00052,P01,,R-0015,Áreas comunes,Áreas comunes · Rooftop,Luz quemada en pasillo,media,cerrado,2026-04-18 18:24:00,Contratista de la desarrolladora,2026-04-19 00:22:26,2026-04-20 08:26:54,false
+INC-00053,P02,,R-0073,Accesos,Áreas comunes · Lobby,Intercomunicador sin audio,media,cerrado,2026-08-07 19:10:00,Mantenimiento del edificio,2026-08-08 04:10:45,2026-08-11 00:40:40,false
+INC-00054,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Luminaria parpadea,alta,cerrado,2026-11-03 20:57:00,Técnico ROOMI,2026-11-04 01:27:39,2026-11-04 14:15:15,true
+INC-00055,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Tomacorriente sin energía,media,cerrado,2026-04-23 13:54:00,Contratista de la desarrolladora,2026-04-23 18:15:48,2026-04-25 09:59:39,false
+INC-00056,P02,,R-0060,Accesos,Áreas comunes · Rooftop,Portón peatonal no abre,urgente,cerrado,2026-04-13 18:37:00,Técnico ROOMI,2026-04-13 19:11:04,2026-04-13 23:20:44,false
+INC-00057,P02,P02-T1-304,R-0054,Eléctrica,Apartamento 304,Luminaria parpadea,media,cerrado,2026-03-11 13:11:00,Contratista de la desarrolladora,2026-03-12 07:51:42,2026-03-14 12:23:09,false
+INC-00058,P02,,R-0064,Ruido,Áreas comunes · Lobby,Ruido nocturno en nivel superior,urgente,cerrado,2026-08-02 20:02:00,Mantenimiento del edificio,2026-08-02 20:48:46,2026-08-02 22:41:53,false
+INC-00059,P02,P02-T1-302,R-0052,Eléctrica,Apartamento 302,Tomacorriente sin energía,media,cerrado,2026-10-25 11:19:00,Contratista de la desarrolladora,2026-10-26 01:45:35,2026-10-28 00:33:28,false
+INC-00060,P02,P02-T1-501,R-0058,Eléctrica,Apartamento 501,Interruptor flojo,media,cerrado,2026-12-18 19:31:00,Contratista de la desarrolladora,2026-12-19 10:20:39,2026-12-21 05:42:04,false
+INC-00061,P01,,R-0015,Ascensores,Áreas comunes · Rooftop,Botonera sin respuesta,media,cerrado,2026-04-12 09:52:00,Mantenimiento del edificio,2026-04-13 00:32:54,2026-04-14 11:53:51,false
+INC-00062,P01,,R-0039,Ruido,Áreas comunes · Pasillo nivel 5,Ruido nocturno en nivel superior,media,cerrado,2026-12-09 12:11:00,Contratista de la desarrolladora,2026-12-09 22:41:40,2026-12-11 02:53:45,false
+INC-00063,P01,,R-0007,Seguridad,Áreas comunes · Rooftop,Cámara sin imagen en parqueo,baja,cerrado,2026-08-04 11:28:00,Técnico ROOMI,2026-08-05 17:29:59,2026-08-09 23:06:23,false
+INC-00064,P01,P01-TN-401,R-0012,Acabados,Apartamento 401,Pintura con ampollas,alta,cerrado,2026-06-26 10:10:00,Contratista de la desarrolladora,2026-06-26 12:52:48,2026-06-26 19:35:55,true
+INC-00065,P01,P01-TN-204,R-0007,Plomería,Apartamento 204,Drenaje lento en cocina,media,resuelto,2026-04-21 15:07:00,Técnico ROOMI,2026-04-21 18:02:58,2026-04-22 11:23:41,true
+INC-00066,P02,P02-T1-503,R-0060,Plomería,Apartamento 503,Baja presión de agua,alta,cerrado,2026-07-15 10:23:00,Mantenimiento del edificio,2026-07-15 12:55:19,2026-07-16 15:58:51,false
+INC-00067,P02,P02-T1-104,R-0046,Eléctrica,Apartamento 104,Interruptor flojo,baja,cerrado,2026-03-24 15:17:00,Técnico ROOMI,2026-03-25 10:37:22,2026-03-29 01:43:32,false
+INC-00068,P01,P01-TN-102,R-0002,Plomería,Apartamento 102,Baja presión de agua,baja,cerrado,2026-06-27 08:21:00,Mantenimiento del edificio,2026-06-28 05:04:44,2026-07-04 11:46:08,true
+INC-00069,P02,,R-0068,Áreas comunes,Áreas comunes · Rooftop,Luz quemada en pasillo,media,resuelto,2026-12-04 13:20:00,Contratista de la desarrolladora,2026-12-04 23:09:56,2026-12-07 13:47:22,false
+INC-00070,P02,,R-0054,Limpieza,Áreas comunes · Pasillo nivel 5,Lobby requiere limpieza,media,cerrado,2026-06-18 16:53:00,Mantenimiento del edificio,2026-06-19 00:11:57,2026-06-20 00:35:50,false
+INC-00071,P02,P02-T1-301,R-0051,Plomería,Apartamento 301,Goteo bajo el lavamanos,baja,cerrado,2026-04-18 13:50:00,Contratista de la desarrolladora,2026-04-19 04:21:50,2026-04-22 08:01:19,true
+INC-00072,P02,,R-0047,Accesos,Áreas comunes · Rooftop,Intercomunicador sin audio,baja,cerrado,2026-12-04 17:33:00,Técnico ROOMI,2026-12-05 09:22:59,2026-12-09 01:14:34,false
+INC-00073,P02,P02-T1-501,R-0058,Plomería,Apartamento 501,Goteo bajo el lavamanos,alta,cerrado,2026-08-26 17:28:00,Mantenimiento del edificio,2026-08-26 19:12:14,2026-08-27 03:04:00,true
+INC-00074,P03,,R-0077,Áreas comunes,Áreas comunes · Parqueo,Basura acumulada en cuarto de desechos,urgente,cerrado,2026-08-26 20:39:00,Técnico ROOMI,2026-08-26 20:54:00,2026-08-26 23:29:43,false
+INC-00075,P02,P02-T1-303,R-0053,Plomería,Apartamento 303,Fuga en grifo del baño,baja,cerrado,2026-10-23 15:23:00,Técnico ROOMI,2026-10-25 13:51:39,2026-10-30 17:20:04,true
+INC-00076,P02,P02-T1-302,R-0052,Plomería,Apartamento 302,Goteo bajo el lavamanos,alta,cerrado,2026-12-19 08:13:00,Mantenimiento del edificio,2026-12-19 10:18:54,2026-12-20 01:02:11,true
+INC-00077,P01,P01-TN-201,R-0004,Plomería,Apartamento 201,Baja presión de agua,media,cerrado,2026-12-24 12:42:00,Contratista de la desarrolladora,2026-12-24 18:45:35,2026-12-26 00:15:12,false
+INC-00078,P03,,R-0077,Limpieza,Áreas comunes · Lobby,Lobby requiere limpieza,media,resuelto,2026-09-12 11:55:00,Mantenimiento del edificio,2026-09-13 03:07:16,2026-09-15 03:36:51,false
+INC-00079,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Tomacorriente sin energía,alta,cerrado,2026-07-09 14:05:00,Mantenimiento del edificio,2026-07-09 21:19:23,2026-07-10 23:43:28,true
+INC-00080,P01,P01-TN-302,R-0009,Acabados,Apartamento 302,Puerta roza el marco,media,cerrado,2026-07-18 09:14:00,Mantenimiento del edificio,2026-07-18 16:47:26,2026-07-20 12:36:19,true
+INC-00081,P02,P02-T1-602,R-0063,Plomería,Apartamento 602,Drenaje lento en cocina,baja,en_proceso,2026-12-28 06:42:00,Técnico ROOMI,2026-12-28 18:03:33,,true
+INC-00082,P02,P02-T1-301,R-0051,Plomería,Apartamento 301,Baja presión de agua,baja,cerrado,2026-09-02 08:13:00,Contratista de la desarrolladora,2026-09-02 19:04:05,2026-09-05 07:51:44,false
+INC-00083,P03,,R-0077,Ruido,Áreas comunes · Pasillo nivel 5,Música alta en rooftop,alta,cerrado,2026-10-12 10:29:00,Contratista de la desarrolladora,2026-10-12 12:38:37,2026-10-12 21:40:42,false
+INC-00084,P03,,R-0077,Accesos,Áreas comunes · Parqueo,Intercomunicador sin audio,baja,resuelto,2026-09-26 07:17:00,Técnico ROOMI,2026-09-26 23:49:43,2026-09-30 09:28:38,false
+INC-00085,P02,,R-0045,Seguridad,Áreas comunes · Rooftop,Cámara sin imagen en parqueo,media,cerrado,2026-07-01 16:28:00,Contratista de la desarrolladora,2026-07-01 20:49:03,2026-07-02 11:34:06,false
+INC-00086,P02,P02-T1-201,R-0047,Plomería,Apartamento 201,Fuga en grifo del baño,media,cerrado,2026-05-19 07:44:00,Técnico ROOMI,2026-05-19 14:06:52,2026-05-20 10:40:23,true
+INC-00087,P01,,R-0011,Limpieza,Áreas comunes · Parqueo,Residuos en escaleras,baja,cerrado,2026-10-09 14:19:00,Mantenimiento del edificio,2026-10-10 10:30:28,2026-10-13 16:16:06,false
+INC-00088,P01,P01-TN-303,R-0010,Eléctrica,Apartamento 303,Tomacorriente sin energía,media,cerrado,2026-11-24 14:12:00,Contratista de la desarrolladora,2026-11-25 01:56:48,2026-11-26 23:52:08,true
+INC-00089,P02,,R-0047,Ascensores,Áreas comunes · Rooftop,Ascensor se detiene entre niveles,urgente,resuelto,2026-12-12 12:24:00,Técnico ROOMI,2026-12-12 13:01:44,2026-12-12 17:13:53,false
+INC-00090,P01,,R-0010,Ascensores,Áreas comunes · Parqueo,Botonera sin respuesta,media,resuelto,2026-09-19 11:41:00,Contratista de la desarrolladora,2026-09-19 20:46:33,2026-09-21 22:20:52,false
+INC-00091,P02,,R-0051,Áreas comunes,Áreas comunes · Lobby,Luz quemada en pasillo,baja,cerrado,2026-10-06 16:07:00,Contratista de la desarrolladora,2026-10-07 10:31:25,2026-10-12 16:10:36,false
+INC-00092,P03,P03-TA-101,R-0077,Plomería,Apartamento 101,Baja presión de agua,baja,cerrado,2026-10-11 08:22:00,Contratista de la desarrolladora,2026-10-11 21:29:39,2026-10-15 12:27:17,false
+INC-00093,P02,P02-T2-204,R-0072,Plomería,Apartamento 204,Fuga en grifo del baño,media,cerrado,2026-06-23 10:07:00,Técnico ROOMI,2026-06-24 04:32:38,2026-06-26 09:20:31,true
+INC-00094,P03,P03-TA-101,R-0077,Plomería,Apartamento 101,Baja presión de agua,media,resuelto,2026-08-28 12:25:00,Contratista de la desarrolladora,2026-08-28 22:00:12,2026-08-31 07:31:17,false
+INC-00095,P01,P01-TN-503,R-0018,Plomería,Apartamento 503,Drenaje lento en cocina,media,resuelto,2026-06-29 07:40:00,Técnico ROOMI,2026-06-29 15:53:58,2026-07-01 13:10:20,true
+INC-00096,P02,P02-T2-204,R-0072,Eléctrica,Apartamento 204,Tomacorriente sin energía,alta,cerrado,2026-03-06 16:14:00,Técnico ROOMI,2026-03-06 19:45:23,2026-03-07 20:19:53,false
+INC-00097,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Luminaria parpadea,media,cerrado,2026-08-31 18:18:00,Mantenimiento del edificio,2026-09-01 00:59:43,2026-09-03 00:55:37,false
+INC-00098,P03,P03-TA-101,R-0077,Plomería,Apartamento 101,Fuga en grifo del baño,media,cerrado,2026-12-25 11:16:00,Contratista de la desarrolladora,2026-12-25 23:49:39,2026-12-28 03:21:38,true
+INC-00099,P01,P01-TS-302,R-0036,Eléctrica,Apartamento 302,Tomacorriente sin energía,alta,cerrado,2026-08-16 12:42:00,Contratista de la desarrolladora,2026-08-16 18:46:45,2026-08-17 17:04:21,true
+INC-00100,P02,,R-0053,Áreas comunes,Áreas comunes · Pasillo nivel 5,Luz quemada en pasillo,media,cerrado,2026-09-27 13:48:00,Contratista de la desarrolladora,2026-09-27 23:40:08,2026-09-30 17:07:09,false
+INC-00101,P01,P01-TS-402,R-0040,Plomería,Apartamento 402,Goteo bajo el lavamanos,media,cerrado,2026-11-26 10:09:00,Mantenimiento del edificio,2026-11-26 13:12:39,2026-11-27 08:16:53,true
+INC-00102,P02,P02-T1-603,R-0064,Acabados,Apartamento 603,Piso con desnivel,media,cerrado,2026-12-02 18:16:00,Contratista de la desarrolladora,2026-12-02 23:08:49,2026-12-04 10:54:37,false
+INC-00103,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Luminaria parpadea,media,cerrado,2026-07-26 12:38:00,Mantenimiento del edificio,2026-07-26 22:48:01,2026-07-28 12:46:13,true
+INC-00104,P02,P02-T1-203,R-0049,Eléctrica,Apartamento 203,Tomacorriente sin energía,baja,en_proceso,2026-12-23 14:02:00,Técnico ROOMI,2026-12-25 02:20:47,,false
+INC-00105,P02,P02-T1-504,R-0061,Eléctrica,Apartamento 504,Disparo frecuente del breaker,alta,cerrado,2026-05-25 08:33:00,Mantenimiento del edificio,2026-05-25 10:40:02,2026-05-26 10:28:09,true
+INC-00106,P02,,R-0049,Accesos,Áreas comunes · Parqueo,Portón peatonal no abre,urgente,cerrado,2026-04-09 19:37:00,Mantenimiento del edificio,2026-04-09 21:13:49,2026-04-10 01:09:15,false
+INC-00107,P02,P02-T1-301,R-0051,Acabados,Apartamento 301,Puerta roza el marco,baja,cerrado,2026-03-23 14:39:00,Técnico ROOMI,2026-03-24 20:42:44,2026-03-29 04:26:07,true
+INC-00108,P02,P02-T2-203,R-0071,Acabados,Apartamento 203,Puerta roza el marco,media,cerrado,2026-07-31 12:08:00,Contratista de la desarrolladora,2026-07-31 17:47:54,2026-08-02 13:32:06,true
+INC-00109,P01,,R-0031,Áreas comunes,Áreas comunes · Rooftop,Luz quemada en pasillo,media,resuelto,2026-06-09 14:50:00,Contratista de la desarrolladora,2026-06-09 17:35:26,2026-06-10 20:55:15,false
+INC-00110,P01,P01-TN-503,R-0018,Eléctrica,Apartamento 503,Disparo frecuente del breaker,media,cerrado,2026-05-05 15:19:00,Contratista de la desarrolladora,2026-05-05 21:32:32,2026-05-07 09:43:25,false
+INC-00111,P02,P02-T1-301,R-0051,Plomería,Apartamento 301,Drenaje lento en cocina,baja,cerrado,2026-10-30 07:20:00,Mantenimiento del edificio,2026-10-30 13:21:05,2026-11-01 07:42:14,true
+INC-00112,P01,P01-TS-102,R-0029,Plomería,Apartamento 102,Goteo bajo el lavamanos,media,cerrado,2026-10-05 07:10:00,Técnico ROOMI,2026-10-05 10:49:48,2026-10-06 11:23:39,true
+INC-00113,P02,P02-T2-203,R-0071,Plomería,Apartamento 203,Goteo bajo el lavamanos,media,resuelto,2026-08-07 17:32:00,Mantenimiento del edificio,2026-08-08 02:19:08,2026-08-09 12:43:00,false
+INC-00114,P02,P02-T1-303,R-0053,Plomería,Apartamento 303,Fuga en grifo del baño,urgente,cerrado,2026-09-14 07:06:00,Mantenimiento del edificio,2026-09-14 07:57:22,2026-09-14 11:13:11,true
+INC-00115,P03,P03-TA-101,R-0077,Plomería,Apartamento 101,Baja presión de agua,baja,cerrado,2026-10-31 18:51:00,Técnico ROOMI,2026-11-01 16:24:42,2026-11-07 06:52:58,true
+INC-00116,P02,P02-T1-503,R-0060,Acabados,Apartamento 503,Puerta roza el marco,media,cerrado,2026-06-20 20:05:00,Contratista de la desarrolladora,2026-06-21 09:06:29,2026-06-23 02:10:08,false
+INC-00117,P03,P03-TA-101,R-0077,Plomería,Apartamento 101,Drenaje lento en cocina,baja,cerrado,2026-12-07 12:18:00,Contratista de la desarrolladora,2026-12-07 21:40:58,2026-12-09 17:59:57,false
+INC-00118,P01,,R-0011,Áreas comunes,Áreas comunes · Pasillo nivel 5,Fuga en área común,baja,cerrado,2026-07-10 17:03:00,Mantenimiento del edificio,2026-07-11 03:21:02,2026-07-14 12:17:57,false
+INC-00119,P02,P02-T1-501,R-0058,Plomería,Apartamento 501,Fuga en grifo del baño,media,resuelto,2026-11-04 19:49:00,Técnico ROOMI,2026-11-04 23:01:39,2026-11-05 21:34:05,true
+INC-00120,P01,,R-0001,Áreas comunes,Áreas comunes · Parqueo,Basura acumulada en cuarto de desechos,baja,cerrado,2026-06-26 10:50:00,Técnico ROOMI,2026-06-27 06:46:14,2026-06-29 16:22:32,false
+INC-00121,P01,,R-0014,Áreas comunes,Áreas comunes · Rooftop,Fuga en área común,media,asignado,2026-12-28 17:42:00,Técnico ROOMI,2026-12-29 04:22:19,,false
+INC-00122,P02,P02-T1-101,R-0043,Eléctrica,Apartamento 101,Luminaria parpadea,alta,cerrado,2026-10-05 15:40:00,Técnico ROOMI,2026-10-05 19:46:41,2026-10-06 17:08:27,true
+INC-00123,P01,P01-TN-304,R-0011,Plomería,Apartamento 304,Goteo bajo el lavamanos,media,cerrado,2026-09-07 08:05:00,Contratista de la desarrolladora,2026-09-07 14:54:50,2026-09-08 16:34:51,true
+INC-00124,P02,,R-0061,Accesos,Áreas comunes · Lobby,Portón peatonal no abre,alta,cerrado,2026-11-01 19:19:00,Técnico ROOMI,2026-11-01 21:20:57,2026-11-02 14:10:00,false
+INC-00125,P01,P01-TN-201,R-0004,Acabados,Apartamento 201,Puerta roza el marco,media,cerrado,2026-10-22 16:16:00,Contratista de la desarrolladora,2026-10-23 00:47:20,2026-10-24 15:25:10,false
+INC-00126,P02,,R-0050,Accesos,Áreas comunes · Lobby,Intercomunicador sin audio,baja,cerrado,2026-07-19 12:06:00,Mantenimiento del edificio,2026-07-20 05:59:41,2026-07-24 12:18:02,false
+INC-00127,P02,P02-T1-203,R-0049,Plomería,Apartamento 203,Baja presión de agua,baja,cerrado,2026-11-04 17:46:00,Técnico ROOMI,2026-11-06 10:36:19,2026-11-11 18:10:46,true
+INC-00128,P02,P02-T1-204,R-0050,Plomería,Apartamento 204,Drenaje lento en cocina,alta,cerrado,2026-10-11 08:24:00,Contratista de la desarrolladora,2026-10-11 15:15:01,2026-10-12 20:20:02,false
+INC-00129,P02,P02-T1-303,R-0053,Eléctrica,Apartamento 303,Interruptor flojo,baja,cerrado,2026-09-19 20:20:00,Técnico ROOMI,2026-09-20 05:50:18,2026-09-22 09:36:20,true
+INC-00130,P01,,R-0002,Áreas comunes,Áreas comunes · Lobby,Luz quemada en pasillo,media,resuelto,2026-07-10 13:52:00,Contratista de la desarrolladora,2026-07-10 17:41:16,2026-07-12 02:19:47,false
+INC-00131,P01,P01-TN-404,R-0015,Plomería,Apartamento 404,Goteo bajo el lavamanos,media,cerrado,2026-07-10 19:53:00,Mantenimiento del edificio,2026-07-10 22:17:47,2026-07-11 13:51:37,true
+INC-00132,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Interruptor flojo,media,resuelto,2026-09-22 18:57:00,Contratista de la desarrolladora,2026-09-23 05:01:34,2026-09-24 11:18:28,false
+INC-00133,P02,P02-T1-101,R-0043,Eléctrica,Apartamento 101,Luminaria parpadea,baja,resuelto,2026-07-22 15:42:00,Técnico ROOMI,2026-07-23 03:17:35,2026-07-27 19:24:47,false
+INC-00134,P03,,R-0077,Áreas comunes,Áreas comunes · Parqueo,Luz quemada en pasillo,media,cerrado,2026-05-30 11:01:00,Técnico ROOMI,2026-05-30 16:20:48,2026-05-31 23:43:44,false
+INC-00135,P02,,R-0061,Ruido,Áreas comunes · Parqueo,Ruido nocturno en nivel superior,media,cerrado,2026-08-16 07:07:00,Mantenimiento del edificio,2026-08-16 15:46:09,2026-08-19 05:06:08,false
+INC-00136,P02,P02-T1-504,R-0061,Acabados,Apartamento 504,Pintura con ampollas,baja,cerrado,2026-09-22 11:27:00,Contratista de la desarrolladora,2026-09-23 02:13:12,2026-09-28 06:22:10,false
+INC-00137,P01,,R-0042,Seguridad,Áreas comunes · Parqueo,Puerta de emergencia sin cerrar,baja,cerrado,2026-06-21 07:09:00,Contratista de la desarrolladora,2026-06-22 09:32:10,2026-06-25 20:43:37,false
+INC-00138,P02,,R-0073,Accesos,Áreas comunes · Rooftop,Lector de tarjeta falla,alta,resuelto,2026-06-06 10:27:00,Contratista de la desarrolladora,2026-06-06 14:22:24,2026-06-07 15:20:36,false
+INC-00139,P01,P01-TS-101,R-0028,Plomería,Apartamento 101,Fuga en grifo del baño,media,cerrado,2026-06-12 19:33:00,Mantenimiento del edificio,2026-06-13 04:06:37,2026-06-14 22:46:12,false
+INC-00140,P02,P02-T1-201,R-0047,Plomería,Apartamento 201,Goteo bajo el lavamanos,media,cerrado,2026-06-23 09:15:00,Contratista de la desarrolladora,2026-06-23 21:45:15,2026-06-25 05:18:58,false
+INC-00141,P01,,R-0014,Accesos,Áreas comunes · Parqueo,Intercomunicador sin audio,baja,resuelto,2026-02-16 20:38:00,Contratista de la desarrolladora,2026-02-18 12:32:55,2026-02-23 10:37:31,false
+INC-00142,P02,P02-T2-203,R-0071,Plomería,Apartamento 203,Drenaje lento en cocina,media,cerrado,2026-11-06 16:45:00,Técnico ROOMI,2026-11-06 18:50:14,2026-11-07 15:06:10,false
+INC-00143,P01,P01-TS-402,R-0040,Eléctrica,Apartamento 402,Disparo frecuente del breaker,media,cerrado,2026-07-26 07:44:00,Técnico ROOMI,2026-07-27 03:59:49,2026-07-29 04:06:27,true
+INC-00144,P02,P02-T1-303,R-0053,Plomería,Apartamento 303,Fuga en grifo del baño,baja,cerrado,2026-12-01 09:57:00,Técnico ROOMI,2026-12-01 14:17:21,2026-12-03 06:34:38,false
+INC-00145,P02,,R-0071,Accesos,Áreas comunes · Lobby,Portón peatonal no abre,alta,resuelto,2026-11-12 16:19:00,Contratista de la desarrolladora,2026-11-12 17:57:42,2026-11-13 00:29:45,false
+INC-00146,P02,,R-0049,Áreas comunes,Áreas comunes · Lobby,Basura acumulada en cuarto de desechos,alta,resuelto,2026-07-01 10:00:00,Contratista de la desarrolladora,2026-07-01 14:36:16,2026-07-02 21:52:38,false
+INC-00147,P01,,R-0011,Áreas comunes,Áreas comunes · Lobby,Fuga en área común,media,cerrado,2026-11-01 07:11:00,Mantenimiento del edificio,2026-11-01 16:51:02,2026-11-03 01:56:48,false
+INC-00148,P02,,R-0049,Áreas comunes,Áreas comunes · Pasillo nivel 5,Basura acumulada en cuarto de desechos,alta,resuelto,2026-04-21 07:43:00,Técnico ROOMI,2026-04-21 09:34:09,2026-04-21 18:50:57,false
+INC-00149,P02,,R-0046,Áreas comunes,Áreas comunes · Rooftop,Luz quemada en pasillo,media,cerrado,2026-08-24 07:33:00,Mantenimiento del edificio,2026-08-24 13:23:57,2026-08-25 11:07:46,false
+INC-00150,P02,P02-T1-101,R-0043,Eléctrica,Apartamento 101,Disparo frecuente del breaker,media,cerrado,2026-06-28 07:06:00,Contratista de la desarrolladora,2026-06-28 10:09:39,2026-06-29 09:47:04,false
+INC-00151,P03,,R-0077,Ascensores,Áreas comunes · Lobby,Botonera sin respuesta,alta,cerrado,2026-09-26 07:00:00,Mantenimiento del edificio,2026-09-26 12:43:44,2026-09-27 17:58:36,false
+INC-00152,P02,P02-T1-502,R-0059,Eléctrica,Apartamento 502,Disparo frecuente del breaker,baja,cerrado,2026-05-21 12:37:00,Contratista de la desarrolladora,2026-05-22 16:46:00,2026-05-26 00:37:29,false
+INC-00153,P01,P01-TN-404,R-0015,Plomería,Apartamento 404,Fuga en grifo del baño,baja,cerrado,2026-07-01 14:56:00,Contratista de la desarrolladora,2026-07-02 11:50:32,2026-07-04 16:07:55,true
+INC-00154,P01,P01-TN-201,R-0004,Plomería,Apartamento 201,Goteo bajo el lavamanos,baja,resuelto,2026-08-24 08:08:00,Mantenimiento del edificio,2026-08-24 15:51:24,2026-08-26 11:38:32,false
+INC-00155,P01,P01-TN-201,R-0004,Eléctrica,Apartamento 201,Luminaria parpadea,baja,cerrado,2026-08-07 07:51:00,Contratista de la desarrolladora,2026-08-08 10:30:11,2026-08-11 02:04:55,true
+INC-00156,P01,,R-0018,Seguridad,Áreas comunes · Parqueo,Puerta de emergencia sin cerrar,media,cerrado,2026-11-11 20:31:00,Mantenimiento del edificio,2026-11-12 07:08:12,2026-11-13 19:20:40,false
+INC-00157,P01,P01-TN-404,R-0015,Eléctrica,Apartamento 404,Disparo frecuente del breaker,media,cerrado,2026-09-17 08:36:00,Técnico ROOMI,2026-09-17 19:58:43,2026-09-19 13:22:44,false
+INC-00158,P01,,R-0001,Accesos,Áreas comunes · Pasillo nivel 5,Lector de tarjeta falla,media,cerrado,2026-10-02 14:29:00,Mantenimiento del edificio,2026-10-03 03:42:35,2026-10-04 18:40:08,false
+INC-00159,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Disparo frecuente del breaker,media,cerrado,2026-02-15 19:22:00,Técnico ROOMI,2026-02-16 10:20:01,2026-02-18 13:02:18,false
+INC-00160,P01,P01-TN-303,R-0010,Eléctrica,Apartamento 303,Tomacorriente sin energía,baja,cerrado,2026-04-20 17:17:00,Mantenimiento del edificio,2026-04-21 02:41:26,2026-04-23 22:15:57,false
+INC-00161,P02,,R-0047,Áreas comunes,Áreas comunes · Rooftop,Luz quemada en pasillo,alta,asignado,2026-12-28 11:42:00,Contratista de la desarrolladora,2026-12-28 14:56:04,,false
+INC-00162,P01,,R-0007,Ruido,Áreas comunes · Rooftop,Música alta en rooftop,baja,cerrado,2026-11-14 18:08:00,Contratista de la desarrolladora,2026-11-15 12:07:23,2026-11-20 21:24:18,false
+INC-00163,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Disparo frecuente del breaker,baja,cerrado,2026-05-04 16:13:00,Contratista de la desarrolladora,2026-05-05 09:16:35,2026-05-11 00:20:21,false
+INC-00164,P03,,R-0077,Áreas comunes,Áreas comunes · Rooftop,Basura acumulada en cuarto de desechos,alta,cerrado,2026-03-03 15:33:00,Contratista de la desarrolladora,2026-03-03 17:53:38,2026-03-04 16:08:20,false
+INC-00165,P01,P01-TN-204,R-0007,Acabados,Apartamento 204,Piso con desnivel,baja,cerrado,2026-03-31 10:39:00,Contratista de la desarrolladora,2026-04-01 11:24:23,2026-04-03 21:20:02,true
+INC-00166,P02,,R-0065,Ascensores,Áreas comunes · Rooftop,Botonera sin respuesta,media,cerrado,2026-02-18 12:10:00,Mantenimiento del edificio,2026-02-18 16:16:20,2026-02-19 05:46:33,false
+INC-00167,P03,,R-0077,Limpieza,Áreas comunes · Rooftop,Lobby requiere limpieza,baja,cerrado,2026-12-02 20:35:00,Técnico ROOMI,2026-12-03 12:25:42,2026-12-07 06:55:10,false
+INC-00168,P01,P01-TN-201,R-0004,Plomería,Apartamento 201,Drenaje lento en cocina,baja,cerrado,2026-08-31 07:39:00,Contratista de la desarrolladora,2026-09-01 06:46:26,2026-09-06 10:37:24,false
+INC-00169,P03,P03-TA-101,R-0077,Eléctrica,Apartamento 101,Disparo frecuente del breaker,baja,cerrado,2026-05-02 12:08:00,Mantenimiento del edificio,2026-05-03 03:30:33,2026-05-04 20:43:23,true
+INC-00170,P01,,R-0016,Ascensores,Áreas comunes · Parqueo,Ascensor se detiene entre niveles,alta,cerrado,2026-09-04 14:32:00,Mantenimiento del edificio,2026-09-04 17:59:47,2026-09-05 02:05:25,false

@@ -1,0 +1,1531 @@
+lead_id,customer_id,project_id,channel,motive,preferred_area_m2,budget_gtq,created_date,visit_date,reservation_date,purchase_date,status,sale_id,unit_id,lost_reason
+L-00001,C-00005,P01,Sala de ventas,Primera vivienda,55,570000,2026-01-18,2026-01-27,2026-02-04,2026-02-13,comprado,S-00001,P01-TN-101,
+L-00002,C-00006,P01,Redes sociales,Cambio de vivienda,75,1020000,2026-04-17,2026-04-22,2026-04-24,2026-05-05,comprado,S-00002,P01-TN-102,
+L-00003,C-00007,P01,Corredores,Primera vivienda,75,540000,2026-04-04,2026-04-24,2026-05-01,2026-05-20,comprado,S-00003,P01-TN-103,
+L-00004,C-00008,P01,Portales inmobiliarios,Inversión / renta,75,680000,2025-11-12,2025-12-13,2025-12-26,2026-01-24,comprado,S-00004,P01-TN-104,
+L-00005,C-00009,P01,Referidos,Inversión / renta,55,520000,2025-07-19,2025-08-01,2025-08-09,2025-08-21,comprado,S-00005,P01-TN-201,
+L-00006,C-00010,P01,Referidos,Cambio de vivienda,55,910000,2024-10-12,2024-10-28,2024-10-30,2024-11-02,comprado,S-00006,P01-TN-202,
+L-00007,C-00011,P01,Feria o evento,Primera vivienda,55,500000,2025-09-01,2025-09-05,2025-09-17,2025-10-03,comprado,S-00007,P01-TN-203,
+L-00008,C-00012,P01,Sala de ventas,Cambio de vivienda,75,760000,2026-02-27,2026-03-09,2026-03-11,2026-03-20,comprado,S-00008,P01-TN-204,
+L-00009,C-00013,P01,Referidos,Inversión / renta,55,550000,2025-08-11,2025-08-12,2025-08-14,2025-08-16,comprado,S-00009,P01-TN-301,
+L-00010,C-00004,P01,Publicidad exterior,Inversión / renta,95,910000,2025-09-28,2025-10-23,2025-11-16,2025-12-23,comprado,S-00010,P01-TN-302,
+L-00011,C-00014,P01,Redes sociales,Inversión / renta,55,500000,2025-04-19,2025-05-05,2025-05-30,2025-06-27,comprado,S-00011,P01-TN-303,
+L-00012,C-00015,P01,Redes sociales,Inversión / renta,95,700000,2026-02-11,2026-03-18,2026-04-01,2026-04-12,comprado,S-00012,P01-TN-304,
+L-00013,C-00016,P01,Feria o evento,Primera vivienda,55,580000,2026-02-09,2026-02-25,2026-03-01,2026-03-13,comprado,S-00013,P01-TN-401,
+L-00014,C-00017,P01,Sala de ventas,Primera vivienda,95,890000,2025-11-07,2025-11-17,2025-11-27,2025-12-09,comprado,S-00014,P01-TN-402,
+L-00015,C-00018,P01,Referidos,Primera vivienda,75,550000,2026-03-02,2026-03-04,2026-03-09,2026-03-20,comprado,S-00015,P01-TN-403,
+L-00016,C-00019,P01,Referidos,Primera vivienda,75,800000,2026-06-01,2026-06-04,2026-06-09,2026-06-14,comprado,S-00016,P01-TN-404,
+L-00017,C-00020,P01,Publicidad exterior,Primera vivienda,55,560000,2025-12-31,2026-01-25,2026-01-31,2026-02-16,comprado,S-00017,P01-TN-501,
+L-00018,C-00021,P01,Referidos,Cambio de vivienda,55,920000,2025-03-05,2025-03-18,2025-03-29,2025-04-08,comprado,S-00018,P01-TN-502,
+L-00019,C-00022,P01,Portales inmobiliarios,Primera vivienda,55,570000,2025-03-28,2025-04-16,2025-04-22,2025-05-06,comprado,S-00019,P01-TN-503,
+L-00020,C-00023,P01,Referidos,Cambio de vivienda,75,760000,2024-10-19,2024-10-30,2024-11-08,2024-11-21,comprado,S-00020,P01-TN-504,
+L-00021,C-00024,P01,Portales inmobiliarios,Primera vivienda,75,550000,2025-08-07,2025-09-09,2025-09-11,2025-10-05,comprado,S-00021,P01-TN-601,
+L-00022,C-00025,P01,Sala de ventas,Cambio de vivienda,95,1010000,2026-03-11,2026-03-22,2026-03-23,2026-04-02,comprado,S-00022,P01-TN-602,
+L-00023,C-00026,P01,Feria o evento,Primera vivienda,55,540000,2025-12-21,2026-01-11,2026-01-17,2026-01-29,comprado,S-00023,P01-TN-603,
+L-00024,C-00027,P01,Portales inmobiliarios,Primera vivienda,75,810000,2024-11-21,2024-12-27,2025-01-10,2025-02-10,comprado,S-00024,P01-TN-604,
+L-00025,C-00028,P01,Feria o evento,Primera vivienda,55,510000,2025-03-30,2025-04-09,2025-04-22,2025-05-06,comprado,S-00025,P01-TN-701,
+L-00026,C-00029,P01,Referidos,Cambio de vivienda,55,940000,2026-10-18,2026-11-03,2026-11-06,2026-11-08,comprado,S-00026,P01-TN-702,
+L-00027,C-00030,P01,Publicidad exterior,Primera vivienda,75,580000,2025-06-02,2025-06-23,2025-07-18,2025-07-30,comprado,S-00027,P01-TN-703,
+L-00028,C-00002,P01,Feria o evento,Cambio de vivienda,75,820000,2025-02-19,2025-02-27,2025-03-15,2025-03-19,comprado,S-00028,P01-TN-704,
+L-00029,C-00031,P01,Referidos,Primera vivienda,95,900000,2025-07-15,2025-07-25,2025-08-05,2025-08-07,comprado,S-00029,P01-TN-802,
+L-00030,C-00032,P01,Referidos,Primera vivienda,55,570000,2024-11-11,2024-11-21,2024-12-01,2024-12-15,comprado,S-00030,P01-TN-803,
+L-00031,C-00001,P01,Referidos,Primera vivienda,75,800000,2025-07-20,2025-08-03,2025-08-20,2025-09-12,comprado,S-00031,P01-TN-804,
+L-00032,C-00033,P01,Referidos,Cambio de vivienda,95,940000,2025-05-20,2025-05-27,2025-05-28,2025-06-08,comprado,S-00032,P01-TN-902,
+L-00033,C-00034,P01,Referidos,Inversión / renta,55,530000,2026-01-13,2026-01-19,2026-01-29,2026-01-31,comprado,S-00033,P01-TN-903,
+L-00034,C-00035,P01,Sala de ventas,Primera vivienda,95,940000,2025-09-10,2025-09-16,2025-09-20,2025-09-28,comprado,S-00034,P01-TN-1002,
+L-00035,C-00036,P01,Corredores,Primera vivienda,55,590000,2026-04-29,2026-05-21,2026-06-03,2026-06-15,comprado,S-00035,P01-TN-1003,
+L-00036,C-00037,P01,Publicidad exterior,Primera vivienda,55,590000,2026-03-12,2026-04-23,2026-05-05,2026-06-05,comprado,S-00036,P01-TN-1101,
+L-00037,C-00038,P01,Sala de ventas,Primera vivienda,95,600000,2025-06-11,2025-06-13,2025-06-16,2025-06-24,comprado,S-00037,P01-TN-1103,
+L-00038,C-00039,P01,Referidos,Inversión / renta,95,940000,2025-12-17,2025-12-21,2025-12-24,2026-01-04,comprado,S-00038,P01-TN-1202,
+L-00039,C-00040,P01,Portales inmobiliarios,Primera vivienda,55,630000,2025-02-09,2025-03-20,2025-04-02,2025-04-20,comprado,S-00039,P01-TN-1203,
+L-00040,C-00041,P01,Corredores,Primera vivienda,55,490000,2025-11-25,2025-12-04,2025-12-05,2025-12-16,comprado,S-00040,P01-TS-101,
+L-00041,C-00042,P01,Sala de ventas,Cambio de vivienda,95,920000,2025-09-19,2025-09-24,2025-10-03,2025-10-08,comprado,S-00041,P01-TS-102,
+L-00042,C-00043,P01,Referidos,Inversión / renta,75,560000,2025-03-23,2025-04-05,2025-04-06,2025-04-15,comprado,S-00042,P01-TS-103,
+L-00043,C-00044,P01,Referidos,Inversión / renta,75,770000,2024-12-30,2025-01-02,2025-01-08,2025-01-11,comprado,S-00043,P01-TS-104,
+L-00044,C-00045,P01,Feria o evento,Primera vivienda,95,570000,2025-06-23,2025-06-26,2025-06-30,2025-07-16,comprado,S-00044,P01-TS-201,
+L-00045,C-00046,P01,Publicidad exterior,Cambio de vivienda,95,940000,2025-03-14,2025-03-27,2025-04-08,2025-04-17,comprado,S-00045,P01-TS-202,
+L-00046,C-00047,P01,Sala de ventas,Primera vivienda,55,490000,2024-10-27,2024-11-01,2024-11-10,2024-11-22,comprado,S-00046,P01-TS-203,
+L-00047,C-00048,P01,Referidos,Inversión / renta,75,740000,2025-12-22,2025-12-31,2026-01-12,2026-01-18,comprado,S-00047,P01-TS-204,
+L-00048,C-00049,P01,Portales inmobiliarios,Inversión / renta,55,570000,2026-08-16,2026-08-19,2026-09-14,2026-10-15,comprado,S-00048,P01-TS-301,
+L-00049,C-00050,P01,Feria o evento,Cambio de vivienda,95,940000,2025-07-10,2025-07-18,2025-07-30,2025-08-11,comprado,S-00049,P01-TS-302,
+L-00050,C-00051,P01,Referidos,Inversión / renta,55,520000,2024-11-29,2024-12-11,2024-12-15,2024-12-19,comprado,S-00050,P01-TS-303,
+L-00051,C-00052,P01,Corredores,Inversión / renta,75,790000,2025-05-19,2025-05-24,2025-06-04,2025-06-07,comprado,S-00051,P01-TS-304,
+L-00052,C-00053,P01,Redes sociales,Cambio de vivienda,55,510000,2026-03-17,2026-03-24,2026-04-04,2026-04-13,comprado,S-00052,P01-TS-401,
+L-00053,C-00054,P01,Publicidad exterior,Inversión / renta,95,990000,2026-04-19,2026-05-14,2026-06-10,2026-06-20,comprado,S-00053,P01-TS-402,
+L-00054,C-00055,P01,Corredores,Primera vivienda,55,520000,2026-08-28,2026-09-20,2026-10-04,2026-10-20,comprado,S-00054,P01-TS-403,
+L-00055,C-00056,P01,Portales inmobiliarios,Primera vivienda,75,760000,2026-03-06,2026-03-28,2026-04-21,2026-04-28,comprado,S-00055,P01-TS-404,
+L-00056,C-00057,P01,Redes sociales,Primera vivienda,55,600000,2025-11-02,2025-11-09,2025-12-01,2025-12-24,comprado,S-00056,P01-TS-503,
+L-00057,C-00058,P01,Corredores,Cambio de vivienda,75,740000,2026-06-29,2026-07-25,2026-07-28,2026-08-09,comprado,S-00057,P01-TS-504,
+L-00058,C-00059,P01,Publicidad exterior,Primera vivienda,55,530000,2026-08-04,2026-09-10,2026-09-17,2026-10-14,comprado,S-00058,P01-TS-601,
+L-00059,C-00060,P01,Redes sociales,Primera vivienda,55,510000,2025-06-09,2025-06-17,2025-06-28,2025-07-20,comprado,S-00059,P01-TS-603,
+L-00060,C-00061,P01,Portales inmobiliarios,Primera vivienda,75,770000,2025-07-06,2025-07-22,2025-08-06,2025-08-20,comprado,S-00060,P01-TS-604,
+L-00061,C-00062,P01,Redes sociales,Inversión / renta,55,510000,2026-04-12,2026-04-26,2026-05-11,2026-06-01,comprado,S-00061,P01-TS-701,
+L-00062,C-00063,P01,Redes sociales,Cambio de vivienda,95,930000,2026-02-15,2026-03-10,2026-03-28,2026-04-22,comprado,S-00062,P01-TS-702,
+L-00063,C-00064,P01,Portales inmobiliarios,Primera vivienda,55,540000,2026-07-27,2026-08-15,2026-08-26,2026-09-23,comprado,S-00063,P01-TS-703,
+L-00064,C-00065,P01,Corredores,Inversión / renta,75,740000,2025-07-27,2025-08-05,2025-08-21,2025-09-04,comprado,S-00064,P01-TS-704,
+L-00065,C-00066,P01,Portales inmobiliarios,Cambio de vivienda,95,960000,2025-11-14,2025-11-20,2025-11-25,2025-12-09,comprado,S-00065,P01-TS-802,
+L-00066,C-00067,P01,Redes sociales,Primera vivienda,55,530000,2025-03-08,2025-04-14,2025-04-30,2025-05-11,comprado,S-00066,P01-TS-803,
+L-00067,C-00068,P01,Corredores,Primera vivienda,55,570000,2026-02-01,2026-02-16,2026-02-17,2026-03-08,comprado,S-00067,P01-TS-901,
+L-00068,C-00069,P01,Sala de ventas,Cambio de vivienda,95,1080000,2025-10-01,2025-10-15,2025-10-20,2025-10-25,comprado,S-00068,P01-TS-902,
+L-00069,C-00070,P01,Sala de ventas,Inversión / renta,55,560000,2025-05-21,2025-06-01,2025-06-06,2025-06-17,comprado,S-00069,P01-TS-903,
+L-00070,C-00071,P01,Corredores,Inversión / renta,55,570000,2024-11-27,2024-12-18,2024-12-25,2025-01-10,comprado,S-00070,P01-TS-1001,
+L-00071,C-00072,P01,Referidos,Primera vivienda,95,970000,2026-02-06,2026-02-13,2026-02-19,2026-03-04,comprado,S-00071,P01-TS-1002,
+L-00072,C-00073,P01,Redes sociales,Primera vivienda,55,610000,2025-08-08,2025-08-26,2025-09-16,2025-09-24,comprado,S-00072,P01-TS-1003,
+L-00073,C-00074,P01,Portales inmobiliarios,Primera vivienda,75,570000,2026-04-24,2026-05-05,2026-05-14,2026-05-20,comprado,S-00073,P01-TS-1101,
+L-00074,C-00075,P01,Referidos,Cambio de vivienda,95,940000,2025-02-13,2025-02-23,2025-03-01,2025-03-07,comprado,S-00074,P01-TS-1102,
+L-00075,C-00076,P01,Portales inmobiliarios,Primera vivienda,55,590000,2025-05-01,2025-06-02,2025-06-04,2025-06-30,comprado,S-00075,P01-TS-1103,
+L-00076,C-00077,P01,Redes sociales,Primera vivienda,95,780000,2025-10-21,2025-11-15,2025-11-23,2025-12-04,comprado,S-00076,P01-TS-1104,
+L-00077,C-00078,P01,Redes sociales,Cambio de vivienda,55,620000,2026-01-22,2026-02-12,2026-03-03,2026-03-19,comprado,S-00077,P01-TS-1201,
+L-00078,C-00079,P01,Feria o evento,Inversión / renta,95,990000,2025-12-02,2025-12-05,2025-12-06,2025-12-19,comprado,S-00078,P01-TS-1202,
+L-00079,C-00080,P01,Sala de ventas,Primera vivienda,55,600000,2026-03-08,2026-03-11,2026-03-17,2026-03-19,comprado,S-00079,P01-TS-1203,
+L-00080,C-00081,P01,Redes sociales,Primera vivienda,75,760000,2025-08-24,2025-09-28,2025-10-03,2025-11-04,comprado,S-00080,P01-TS-1204,
+L-00081,C-00082,P02,Sala de ventas,Primera vivienda,55,420000,2025-03-18,2025-03-21,2025-03-31,2025-04-12,comprado,S-00081,P02-T1-101,
+L-00082,C-00083,P02,Sala de ventas,Primera vivienda,75,650000,2025-02-04,2025-02-13,2025-02-17,2025-02-26,comprado,S-00082,P02-T1-102,
+L-00083,C-00084,P02,Feria o evento,Inversión / renta,55,650000,2025-07-25,2025-08-10,2025-08-25,2025-09-14,comprado,S-00083,P02-T1-103,
+L-00084,C-00085,P02,Referidos,Cambio de vivienda,95,730000,2025-06-14,2025-06-23,2025-06-29,2025-07-11,comprado,S-00084,P02-T1-104,
+L-00085,C-00086,P02,Corredores,Primera vivienda,55,410000,2025-08-06,2025-08-26,2025-09-01,2025-09-08,comprado,S-00085,P02-T1-201,
+L-00086,C-00087,P02,Sala de ventas,Inversión / renta,75,580000,2025-04-01,2025-04-03,2025-04-05,2025-04-11,comprado,S-00086,P02-T1-202,
+L-00087,C-00088,P02,Redes sociales,Primera vivienda,75,690000,2025-08-25,2025-09-02,2025-09-06,2025-09-18,comprado,S-00087,P02-T1-203,
+L-00088,C-00089,P02,Sala de ventas,Inversión / renta,75,780000,2025-11-11,2025-11-25,2025-12-02,2025-12-07,comprado,S-00088,P02-T1-204,
+L-00089,C-00090,P02,Portales inmobiliarios,Primera vivienda,55,480000,2025-06-08,2025-06-15,2025-06-30,2025-07-24,comprado,S-00089,P02-T1-301,
+L-00090,C-00091,P02,Redes sociales,Primera vivienda,75,680000,2025-10-04,2025-10-20,2025-11-10,2025-11-22,comprado,S-00090,P02-T1-302,
+L-00091,C-00092,P02,Corredores,Primera vivienda,95,650000,2025-12-07,2025-12-09,2025-12-17,2026-01-08,comprado,S-00091,P02-T1-303,
+L-00092,C-00093,P02,Referidos,Cambio de vivienda,55,810000,2025-10-30,2025-11-16,2025-11-27,2025-12-04,comprado,S-00092,P02-T1-304,
+L-00093,C-00094,P02,Referidos,Cambio de vivienda,55,430000,2025-01-01,2025-01-16,2025-01-26,2025-02-05,comprado,S-00093,P02-T1-401,
+L-00094,C-00095,P02,Feria o evento,Primera vivienda,75,590000,2025-12-23,2026-01-10,2026-01-19,2026-02-07,comprado,S-00094,P02-T1-402,
+L-00095,C-00096,P02,Referidos,Inversión / renta,75,620000,2025-03-20,2025-03-21,2025-04-02,2025-04-17,comprado,S-00095,P02-T1-403,
+L-00096,C-00097,P02,Portales inmobiliarios,Primera vivienda,55,840000,2026-03-31,2026-04-16,2026-04-19,2026-04-25,comprado,S-00096,P02-T1-404,
+L-00097,C-00098,P02,Portales inmobiliarios,Primera vivienda,55,420000,2024-12-29,2025-01-05,2025-01-23,2025-02-11,comprado,S-00097,P02-T1-501,
+L-00098,C-00099,P02,Sala de ventas,Inversión / renta,75,610000,2026-06-30,2026-07-03,2026-07-05,2026-07-14,comprado,S-00098,P02-T1-502,
+L-00099,C-00100,P02,Feria o evento,Primera vivienda,75,610000,2026-04-11,2026-05-04,2026-05-11,2026-05-20,comprado,S-00099,P02-T1-503,
+L-00100,C-00101,P02,Sala de ventas,Cambio de vivienda,95,750000,2026-08-04,2026-08-12,2026-08-14,2026-08-21,comprado,S-00100,P02-T1-504,
+L-00101,C-00102,P02,Sala de ventas,Primera vivienda,55,460000,2025-03-16,2025-03-22,2025-03-31,2025-04-06,comprado,S-00101,P02-T1-601,
+L-00102,C-00103,P02,Corredores,Cambio de vivienda,75,630000,2025-02-03,2025-02-25,2025-03-14,2025-03-31,comprado,S-00102,P02-T1-602,
+L-00103,C-00104,P02,Publicidad exterior,Primera vivienda,75,660000,2025-01-12,2025-01-30,2025-02-21,2025-03-02,comprado,S-00103,P02-T1-603,
+L-00104,C-00105,P02,Corredores,Primera vivienda,95,770000,2025-03-06,2025-03-22,2025-04-01,2025-04-03,comprado,S-00104,P02-T1-604,
+L-00105,C-00106,P02,Referidos,Primera vivienda,75,600000,2026-04-16,2026-04-26,2026-04-29,2026-05-08,comprado,S-00105,P02-T1-702,
+L-00106,C-00107,P02,Sala de ventas,Cambio de vivienda,95,760000,2025-08-11,2025-08-23,2025-09-01,2025-09-09,comprado,S-00106,P02-T1-704,
+L-00107,C-00108,P02,Portales inmobiliarios,Inversión / renta,55,480000,2026-03-30,2026-04-10,2026-05-03,2026-05-12,comprado,S-00107,P02-T1-801,
+L-00108,C-00109,P02,Sala de ventas,Primera vivienda,75,710000,2026-03-31,2026-04-13,2026-04-14,2026-04-24,comprado,S-00108,P02-T1-802,
+L-00109,C-00110,P02,Corredores,Cambio de vivienda,75,800000,2025-01-13,2025-02-03,2025-02-19,2025-03-10,comprado,S-00109,P02-T1-804,
+L-00110,C-00111,P02,Redes sociales,Inversión / renta,75,700000,2025-09-15,2025-10-15,2025-10-27,2025-11-11,comprado,S-00110,P02-T1-902,
+L-00111,C-00112,P02,Referidos,Inversión / renta,75,700000,2025-07-24,2025-08-08,2025-08-12,2025-08-22,comprado,S-00111,P02-T1-903,
+L-00112,C-00113,P02,Portales inmobiliarios,Inversión / renta,95,840000,2025-10-17,2025-10-24,2025-10-31,2025-11-05,comprado,S-00112,P02-T1-904,
+L-00113,C-00114,P02,Sala de ventas,Inversión / renta,55,500000,2025-12-25,2025-12-31,2026-01-01,2026-01-09,comprado,S-00113,P02-T1-1001,
+L-00114,C-00115,P02,Sala de ventas,Primera vivienda,75,630000,2025-12-09,2025-12-15,2025-12-18,2025-12-20,comprado,S-00114,P02-T1-1002,
+L-00115,C-00116,P02,Feria o evento,Inversión / renta,55,650000,2024-12-28,2025-01-03,2025-01-15,2025-02-01,comprado,S-00115,P02-T1-1003,
+L-00116,C-00117,P02,Corredores,Inversión / renta,95,800000,2025-12-17,2025-12-19,2026-01-02,2026-01-05,comprado,S-00116,P02-T1-1004,
+L-00117,C-00118,P02,Portales inmobiliarios,Primera vivienda,75,420000,2025-07-28,2025-08-29,2025-09-09,2025-09-20,comprado,S-00117,P02-T2-101,
+L-00118,C-00119,P02,Feria o evento,Inversión / renta,55,600000,2026-08-15,2026-08-29,2026-08-30,2026-09-16,comprado,S-00118,P02-T2-102,
+L-00119,C-00120,P02,Corredores,Inversión / renta,75,660000,2025-03-09,2025-03-13,2025-03-17,2025-03-26,comprado,S-00119,P02-T2-103,
+L-00120,C-00121,P02,Referidos,Cambio de vivienda,95,710000,2026-10-03,2026-10-09,2026-10-10,2026-10-17,comprado,S-00120,P02-T2-104,
+L-00121,C-00122,P02,Referidos,Primera vivienda,55,490000,2025-03-06,2025-03-15,2025-03-21,2025-03-25,comprado,S-00121,P02-T2-201,
+L-00122,C-00123,P02,Referidos,Inversión / renta,75,680000,2025-05-02,2025-05-09,2025-05-12,2025-05-26,comprado,S-00122,P02-T2-202,
+L-00123,C-00124,P02,Publicidad exterior,Inversión / renta,75,620000,2025-03-13,2025-04-16,2025-05-02,2025-05-11,comprado,S-00123,P02-T2-203,
+L-00124,C-00125,P02,Referidos,Cambio de vivienda,95,800000,2026-02-25,2026-03-15,2026-03-20,2026-04-01,comprado,S-00124,P02-T2-204,
+L-00125,C-00126,P02,Sala de ventas,Inversión / renta,55,500000,2025-08-28,2025-09-04,2025-09-11,2025-09-17,comprado,S-00125,P02-T2-301,
+L-00126,C-00127,P02,Corredores,Inversión / renta,75,610000,2025-01-15,2025-01-23,2025-02-01,2025-02-22,comprado,S-00126,P02-T2-302,
+L-00127,C-00128,P02,Redes sociales,Inversión / renta,55,590000,2026-03-10,2026-04-21,2026-05-12,2026-05-30,comprado,S-00127,P02-T2-303,
+L-00128,C-00129,P02,Corredores,Cambio de vivienda,95,850000,2025-12-24,2026-01-04,2026-01-05,2026-01-26,comprado,S-00128,P02-T2-304,
+L-00129,C-00130,P02,Corredores,Primera vivienda,55,440000,2026-01-30,2026-02-18,2026-02-26,2026-03-11,comprado,S-00129,P02-T2-401,
+L-00130,C-00131,P02,Referidos,Primera vivienda,55,630000,2025-10-18,2025-11-05,2025-11-16,2025-11-26,comprado,S-00130,P02-T2-402,
+L-00131,C-00132,P02,Sala de ventas,Primera vivienda,75,650000,2025-03-21,2025-03-31,2025-04-05,2025-04-13,comprado,S-00131,P02-T2-403,
+L-00132,C-00133,P02,Redes sociales,Primera vivienda,55,440000,2026-09-20,2026-10-23,2026-11-13,2026-12-16,comprado,S-00132,P02-T2-501,
+L-00133,C-00134,P02,Feria o evento,Inversión / renta,75,630000,2026-07-12,2026-08-01,2026-08-14,2026-08-28,comprado,S-00133,P02-T2-502,
+L-00134,C-00135,P02,Feria o evento,Cambio de vivienda,95,790000,2024-12-25,2025-01-12,2025-01-19,2025-02-02,comprado,S-00134,P02-T2-504,
+L-00135,C-00136,P02,Corredores,Cambio de vivienda,55,490000,2025-11-29,2025-12-17,2025-12-26,2025-12-30,comprado,S-00135,P02-T2-601,
+L-00136,C-00137,P02,Redes sociales,Primera vivienda,75,700000,2024-12-17,2024-12-21,2025-01-11,2025-02-15,comprado,S-00136,P02-T2-602,
+L-00137,C-00138,P02,Portales inmobiliarios,Inversión / renta,75,700000,2025-10-02,2025-10-13,2025-10-22,2025-10-27,comprado,S-00137,P02-T2-702,
+L-00138,C-00139,P02,Redes sociales,Cambio de vivienda,55,870000,2025-07-05,2025-08-14,2025-09-09,2025-09-17,comprado,S-00138,P02-T2-704,
+L-00139,C-00140,P02,Feria o evento,Inversión / renta,55,500000,2026-05-31,2026-06-14,2026-06-19,2026-07-04,comprado,S-00139,P02-T2-801,
+L-00140,C-00141,P02,Portales inmobiliarios,Inversión / renta,75,700000,2026-09-08,2026-09-30,2026-10-05,2026-10-08,comprado,S-00140,P02-T2-803,
+L-00141,C-00142,P02,Redes sociales,Inversión / renta,55,470000,2026-05-05,2026-05-21,2026-06-15,2026-06-20,comprado,S-00141,P02-T2-901,
+L-00142,C-00143,P02,Referidos,Cambio de vivienda,95,740000,2026-11-10,2026-11-28,2026-12-02,2026-12-05,comprado,S-00142,P02-T2-904,
+L-00143,C-00144,P02,Portales inmobiliarios,Inversión / renta,55,450000,2026-03-03,2026-04-11,2026-04-17,2026-04-22,comprado,S-00143,P02-T2-1001,
+L-00144,C-00145,P02,Corredores,Cambio de vivienda,95,770000,2025-01-20,2025-02-10,2025-02-26,2025-03-07,comprado,S-00144,P02-T2-1004,
+L-00145,C-00146,P03,Redes sociales,Cambio de vivienda,75,670000,2025-09-05,2025-09-13,2025-10-05,2025-10-10,comprado,S-00145,P03-TA-101,
+L-00146,C-00147,P03,Referidos,Primera vivienda,55,450000,2026-07-05,2026-07-11,2026-07-19,2026-07-29,comprado,S-00146,P03-TA-102,
+L-00147,C-00148,P03,Publicidad exterior,Primera vivienda,55,910000,2025-05-18,2025-06-09,2025-06-19,2025-07-26,comprado,S-00147,P03-TA-103,
+L-00148,C-00149,P03,Corredores,Inversión / renta,55,480000,2025-10-02,2025-10-24,2025-11-05,2025-11-24,comprado,S-00148,P03-TA-104,
+L-00149,C-00150,P03,Referidos,Inversión / renta,75,680000,2026-05-17,2026-05-18,2026-05-29,2026-06-11,comprado,S-00149,P03-TA-201,
+L-00150,C-00151,P03,Sala de ventas,Primera vivienda,55,540000,2026-07-17,2026-07-31,2026-08-07,2026-08-09,comprado,S-00150,P03-TA-302,
+L-00151,C-00152,P03,Referidos,Inversión / renta,75,650000,2025-09-01,2025-09-03,2025-09-07,2025-09-19,comprado,S-00151,P03-TA-401,
+L-00152,C-00153,P03,Sala de ventas,Primera vivienda,55,530000,2026-07-27,2026-08-06,2026-08-13,2026-08-20,comprado,S-00152,P03-TA-402,
+L-00153,C-00154,P03,Referidos,Cambio de vivienda,95,900000,2026-03-06,2026-03-09,2026-03-19,2026-03-31,comprado,S-00153,P03-TA-403,
+L-00154,C-00155,P03,Portales inmobiliarios,Primera vivienda,55,460000,2025-10-13,2025-11-09,2025-11-11,2025-11-30,comprado,S-00154,P03-TA-404,
+L-00155,C-00156,P03,Corredores,Primera vivienda,75,640000,2026-04-30,2026-05-11,2026-05-18,2026-05-25,comprado,S-00155,P03-TA-501,
+L-00156,C-00157,P03,Sala de ventas,Primera vivienda,55,540000,2026-08-23,2026-08-30,2026-09-02,2026-09-08,comprado,S-00156,P03-TA-502,
+L-00157,C-00158,P03,Sala de ventas,Primera vivienda,55,530000,2025-08-19,2025-08-27,2025-08-30,2025-09-05,comprado,S-00157,P03-TA-504,
+L-00158,C-00159,P03,Redes sociales,Inversión / renta,95,800000,2025-10-04,2025-10-15,2025-11-07,2025-11-15,comprado,S-00158,P03-TA-603,
+L-00159,C-00160,P03,Redes sociales,Inversión / renta,75,750000,2026-08-06,2026-08-14,2026-09-11,2026-09-19,comprado,S-00159,P03-TA-701,
+L-00160,C-00161,P03,Referidos,Cambio de vivienda,95,880000,2025-06-15,2025-06-24,2025-06-28,2025-07-02,comprado,S-00160,P03-TA-703,
+L-00161,C-00162,P03,Feria o evento,Inversión / renta,75,760000,2025-07-08,2025-07-12,2025-07-17,2025-08-03,comprado,S-00161,P03-TA-801,
+L-00162,C-00163,P03,Publicidad exterior,Primera vivienda,55,490000,2025-07-31,2025-08-07,2025-08-10,2025-08-19,comprado,S-00162,P03-TA-804,
+L-00163,C-00164,P03,Referidos,Inversión / renta,55,530000,2026-06-27,2026-07-03,2026-07-07,2026-07-19,comprado,S-00163,P03-TB-102,
+L-00164,C-00165,P03,Corredores,Cambio de vivienda,95,900000,2026-09-13,2026-09-25,2026-10-12,2026-10-18,comprado,S-00164,P03-TB-103,
+L-00165,C-00166,P03,Corredores,Primera vivienda,55,470000,2025-12-22,2025-12-25,2026-01-07,2026-01-11,comprado,S-00165,P03-TB-104,
+L-00166,C-00167,P03,Publicidad exterior,Inversión / renta,95,830000,2025-11-14,2025-12-18,2026-01-11,2026-02-17,comprado,S-00166,P03-TB-203,
+L-00167,C-00168,P03,Feria o evento,Inversión / renta,75,610000,2025-09-13,2025-09-20,2025-10-01,2025-10-08,comprado,S-00167,P03-TB-301,
+L-00168,C-00169,P03,Corredores,Primera vivienda,55,470000,2025-06-24,2025-07-11,2025-07-14,2025-07-26,comprado,S-00168,P03-TB-302,
+L-00169,C-00170,P03,Sala de ventas,Primera vivienda,55,530000,2026-10-12,2026-10-21,2026-10-24,2026-10-26,comprado,S-00169,P03-TB-304,
+L-00170,C-00171,P03,Sala de ventas,Inversión / renta,55,450000,2025-07-10,2025-07-23,2025-07-24,2025-08-03,comprado,S-00170,P03-TB-404,
+L-00171,C-00172,P03,Corredores,Primera vivienda,95,520000,2025-07-21,2025-08-12,2025-08-22,2025-09-10,comprado,S-00171,P03-TB-502,
+L-00172,C-00173,P03,Corredores,Inversión / renta,55,500000,2025-06-25,2025-07-22,2025-07-24,2025-08-10,comprado,S-00172,P03-TB-504,
+L-00173,C-00174,P03,Sala de ventas,Cambio de vivienda,95,750000,2025-07-30,2025-08-12,2025-08-22,2025-09-01,comprado,S-00173,P03-TB-601,
+L-00174,C-00175,P03,Publicidad exterior,Primera vivienda,55,470000,2025-10-23,2025-12-07,2025-12-20,2026-01-11,comprado,S-00174,P03-TB-604,
+L-00175,C-00176,P03,Referidos,Primera vivienda,75,700000,2026-04-11,2026-04-24,2026-04-30,2026-05-13,comprado,S-00175,P03-TB-701,
+L-00176,C-00177,P03,Sala de ventas,Primera vivienda,55,500000,2026-03-25,2026-04-03,2026-04-09,2026-04-21,comprado,S-00176,P03-TB-702,
+L-00177,C-00178,P03,Referidos,Cambio de vivienda,55,570000,2025-11-25,2025-12-08,2025-12-17,2025-12-21,comprado,S-00177,P03-TB-704,
+L-00178,C-00179,P03,Redes sociales,Inversión / renta,75,730000,2026-03-01,2026-03-17,2026-04-09,2026-05-11,comprado,S-00178,P03-TB-801,
+L-00179,C-00180,P03,Referidos,Primera vivienda,55,500000,2026-04-21,2026-05-03,2026-05-10,2026-05-25,comprado,S-00179,P03-TB-802,
+L-00180,C-00181,P03,Publicidad exterior,Cambio de vivienda,75,810000,2026-06-10,2026-06-20,2026-07-02,2026-07-14,comprado,S-00180,P03-TB-803,
+L-00181,C-00182,P03,Feria o evento,Primera vivienda,95,510000,2026-07-16,2026-07-20,2026-07-26,2026-08-06,comprado,S-00181,P03-TB-804,
+L-00182,C-00183,P03,Referidos,Inversión / renta,75,720000,2025-09-01,2025-09-11,2025-09-18,2025-10-01,comprado,S-00182,P03-TB-901,
+L-00183,C-00184,P03,Sala de ventas,Primera vivienda,55,530000,2025-06-19,2025-06-23,2025-06-24,2025-07-01,comprado,S-00183,P03-TB-902,
+L-00184,C-00185,P03,Referidos,Inversión / renta,75,610000,2026-08-27,2026-09-13,2026-09-19,2026-09-23,comprado,S-00184,P03-TC-101,
+L-00185,C-00186,P03,Publicidad exterior,Primera vivienda,55,510000,2025-06-20,2025-06-30,2025-07-18,2025-08-02,comprado,S-00185,P03-TC-202,
+L-00186,C-00187,P03,Corredores,Cambio de vivienda,95,900000,2025-11-24,2025-12-19,2025-12-27,2026-01-03,comprado,S-00186,P03-TC-203,
+L-00187,C-00188,P03,Redes sociales,Primera vivienda,55,490000,2026-02-24,2026-03-04,2026-03-19,2026-03-27,comprado,S-00187,P03-TC-204,
+L-00188,C-00189,P03,Redes sociales,Primera vivienda,55,470000,2026-02-19,2026-03-30,2026-04-08,2026-05-07,comprado,S-00188,P03-TC-302,
+L-00189,C-00190,P03,Sala de ventas,Cambio de vivienda,95,830000,2025-11-08,2025-11-16,2025-11-19,2025-11-28,comprado,S-00189,P03-TC-303,
+L-00190,C-00191,P03,Portales inmobiliarios,Inversión / renta,55,470000,2025-08-30,2025-09-25,2025-10-18,2025-10-29,comprado,S-00190,P03-TC-304,
+L-00191,C-00192,P03,Referidos,Cambio de vivienda,75,730000,2026-10-31,2026-11-04,2026-11-05,2026-11-17,comprado,S-00191,P03-TC-401,
+L-00192,C-00193,P03,Sala de ventas,Primera vivienda,55,540000,2026-08-25,2026-09-08,2026-09-16,2026-09-18,comprado,S-00192,P03-TC-402,
+L-00193,C-00194,P03,Publicidad exterior,Inversión / renta,55,490000,2026-04-26,2026-05-26,2026-06-20,2026-07-21,comprado,S-00193,P03-TC-502,
+L-00194,C-00195,P03,Sala de ventas,Inversión / renta,75,740000,2025-11-09,2025-11-12,2025-11-14,2025-11-18,comprado,S-00194,P03-TC-601,
+L-00195,C-00196,P03,Sala de ventas,Primera vivienda,55,520000,2025-07-17,2025-07-28,2025-08-02,2025-08-05,comprado,S-00195,P03-TC-602,
+L-00196,C-00197,P03,Portales inmobiliarios,Inversión / renta,55,480000,2025-11-06,2025-11-22,2025-12-11,2026-01-08,comprado,S-00196,P03-TC-604,
+L-00197,C-00198,P03,Corredores,Cambio de vivienda,95,870000,2026-03-14,2026-03-30,2026-03-31,2026-04-07,comprado,S-00197,P03-TC-703,
+L-00198,C-00199,P03,Sala de ventas,Inversión / renta,55,490000,2026-09-01,2026-09-07,2026-09-11,2026-09-22,comprado,S-00198,P03-TC-902,
+L-00199,C-00200,P01,Publicidad exterior,Inversión / renta,55,430000,2024-12-07,,,,perdido,,,sin respuesta
+L-00200,C-00201,P01,Redes sociales,Cambio de vivienda,75,720000,2026-06-21,,,,perdido,,,sin respuesta
+L-00201,C-00202,P01,Portales inmobiliarios,Primera vivienda,95,1070000,2025-01-16,,,,perdido,,,sin respuesta
+L-00202,C-00203,P01,Redes sociales,Primera vivienda,95,750000,2026-06-17,,,,perdido,,,sin respuesta
+L-00203,C-00204,P01,Redes sociales,Cambio de vivienda,75,600000,2025-10-14,,,,perdido,,,sin respuesta
+L-00204,C-00205,P01,Feria o evento,Primera vivienda,55,500000,2026-03-23,,,,perdido,,,sin respuesta
+L-00205,C-00206,P01,Portales inmobiliarios,Cambio de vivienda,55,520000,2025-02-18,,,,perdido,,,sin respuesta
+L-00206,C-00207,P01,Corredores,Cambio de vivienda,75,640000,2025-11-25,2025-12-14,2025-12-25,,perdido,,,reserva cancelada
+L-00207,C-00208,P01,Referidos,Inversión / renta,55,440000,2026-11-13,2026-11-22,,,perdido,,,no continuó
+L-00208,C-00209,P01,Portales inmobiliarios,Primera vivienda,55,450000,2025-11-10,,,,perdido,,,sin respuesta
+L-00209,C-00210,P01,Redes sociales,Inversión / renta,95,850000,2026-10-23,,,,perdido,,,sin respuesta
+L-00210,C-00211,P01,Redes sociales,Primera vivienda,75,880000,2025-05-17,,,,perdido,,,sin respuesta
+L-00211,C-00212,P01,Redes sociales,Cambio de vivienda,55,510000,2025-09-28,2025-10-24,,,perdido,,,no continuó
+L-00212,C-00213,P01,Sala de ventas,Cambio de vivienda,95,1020000,2026-08-03,,,,perdido,,,sin respuesta
+L-00213,C-00214,P01,Redes sociales,Primera vivienda,75,630000,2026-09-19,,,,perdido,,,sin respuesta
+L-00214,C-00215,P01,Portales inmobiliarios,Primera vivienda,55,580000,2026-05-04,,,,perdido,,,sin respuesta
+L-00215,C-00216,P01,Sala de ventas,Primera vivienda,55,520000,2026-05-10,,,,perdido,,,sin respuesta
+L-00216,C-00217,P01,Portales inmobiliarios,,55,530000,2024-08-24,,,,perdido,,,sin respuesta
+L-00217,C-00218,P01,Corredores,Inversión / renta,55,480000,2025-05-27,2025-06-11,,,perdido,,,no continuó
+L-00218,C-00219,P01,Feria o evento,,55,440000,2026-11-02,,,,perdido,,,sin respuesta
+L-00219,C-00220,P01,Sala de ventas,Primera vivienda,55,490000,2026-05-10,,,,perdido,,,sin respuesta
+L-00220,C-00221,P01,Publicidad exterior,Cambio de vivienda,95,810000,2025-09-09,,,,perdido,,,sin respuesta
+L-00221,C-00222,P01,Referidos,Cambio de vivienda,55,620000,2025-04-20,,,,perdido,,,sin respuesta
+L-00222,C-00223,P01,Publicidad exterior,Inversión / renta,75,670000,2026-01-20,,,,perdido,,,sin respuesta
+L-00223,C-00224,P01,Corredores,Inversión / renta,75,720000,2026-09-03,,,,perdido,,,sin respuesta
+L-00224,C-00225,P01,Sala de ventas,Cambio de vivienda,55,650000,2025-07-21,2025-08-04,,,perdido,,,no continuó
+L-00225,C-00226,P01,Portales inmobiliarios,Primera vivienda,75,790000,2025-02-21,,,,perdido,,,sin respuesta
+L-00226,C-00227,P01,Portales inmobiliarios,Primera vivienda,75,880000,2026-02-23,2026-03-05,,,perdido,,,no continuó
+L-00227,C-00228,P01,Corredores,Primera vivienda,55,600000,2025-11-06,,,,perdido,,,sin respuesta
+L-00228,C-00229,P01,Sala de ventas,,55,640000,2026-02-05,,,,perdido,,,sin respuesta
+L-00229,C-00230,P01,Referidos,Cambio de vivienda,55,610000,2025-07-30,,,,perdido,,,sin respuesta
+L-00230,C-00231,P01,Sala de ventas,Inversión / renta,75,750000,2025-04-07,2025-04-20,,,perdido,,,no continuó
+L-00231,C-00232,P01,Redes sociales,Primera vivienda,55,610000,2025-03-13,,,,perdido,,,sin respuesta
+L-00232,C-00233,P01,Redes sociales,Inversión / renta,55,450000,2026-09-23,,,,perdido,,,sin respuesta
+L-00233,C-00234,P01,Feria o evento,Inversión / renta,55,530000,2026-05-23,,,,perdido,,,sin respuesta
+L-00234,C-00235,P01,Redes sociales,Cambio de vivienda,95,1040000,2025-07-01,,,,perdido,,,sin respuesta
+L-00235,C-00236,P01,Feria o evento,Inversión / renta,55,590000,2024-10-01,2024-10-17,,,perdido,,,no continuó
+L-00236,C-00237,P01,Redes sociales,Primera vivienda,75,620000,2026-09-11,,,,perdido,,,sin respuesta
+L-00237,C-00238,P01,Portales inmobiliarios,Cambio de vivienda,75,810000,2025-12-06,,,,perdido,,,sin respuesta
+L-00238,C-00239,P01,Redes sociales,Primera vivienda,55,430000,2024-08-04,,,,perdido,,,sin respuesta
+L-00239,C-00240,P01,Redes sociales,Inversión / renta,75,770000,2025-12-11,,,,perdido,,,sin respuesta
+L-00240,C-00241,P01,Redes sociales,Inversión / renta,75,840000,2026-07-17,,,,perdido,,,sin respuesta
+L-00241,C-00242,P01,Sala de ventas,Cambio de vivienda,55,620000,2026-11-23,,,,activo,,,
+L-00242,C-00243,P01,Feria o evento,Inversión / renta,95,990000,2026-08-29,2026-09-17,,,perdido,,,no continuó
+L-00243,C-00244,P01,Redes sociales,Primera vivienda,75,640000,2024-11-22,,,,perdido,,,sin respuesta
+L-00244,C-00245,P01,Publicidad exterior,Cambio de vivienda,95,740000,2024-11-10,2024-12-17,,,perdido,,,no continuó
+L-00245,C-00246,P01,Publicidad exterior,Cambio de vivienda,75,610000,2026-05-16,,,,perdido,,,sin respuesta
+L-00246,C-00247,P01,Publicidad exterior,Primera vivienda,75,800000,2024-08-22,,,,perdido,,,sin respuesta
+L-00247,C-00248,P01,Redes sociales,Inversión / renta,75,610000,2025-10-12,,,,perdido,,,sin respuesta
+L-00248,C-00249,P01,Sala de ventas,Cambio de vivienda,55,600000,2025-06-12,,,,perdido,,,sin respuesta
+L-00249,C-00250,P01,Corredores,Inversión / renta,55,540000,2026-06-28,,,,perdido,,,sin respuesta
+L-00250,C-00251,P01,Publicidad exterior,Primera vivienda,75,840000,2024-10-09,2024-11-17,,,perdido,,,no continuó
+L-00251,C-00252,P01,Publicidad exterior,Primera vivienda,55,520000,2026-05-03,2026-06-05,2026-07-03,,perdido,,,reserva cancelada
+L-00252,C-00253,P01,Sala de ventas,Primera vivienda,55,480000,2025-04-30,,,,perdido,,,sin respuesta
+L-00253,C-00254,P01,Sala de ventas,Primera vivienda,75,800000,2025-01-31,,,,perdido,,,sin respuesta
+L-00254,C-00255,P01,Redes sociales,Cambio de vivienda,55,540000,2026-08-07,,,,perdido,,,sin respuesta
+L-00255,C-00256,P01,Portales inmobiliarios,Inversión / renta,55,540000,2025-03-11,,,,perdido,,,sin respuesta
+L-00256,C-00257,P01,Sala de ventas,,55,560000,2026-07-16,2026-07-19,,,perdido,,,no continuó
+L-00257,C-00258,P01,Referidos,Inversión / renta,55,640000,2024-10-29,2024-11-04,,,perdido,,,no continuó
+L-00258,C-00259,P01,Redes sociales,Primera vivienda,55,410000,2026-12-03,,,,activo,,,
+L-00259,C-00260,P01,Corredores,Inversión / renta,75,870000,2024-07-24,,,,perdido,,,sin respuesta
+L-00260,C-00261,P01,Redes sociales,Primera vivienda,75,730000,2026-07-11,,,,perdido,,,sin respuesta
+L-00261,C-00262,P01,Referidos,Cambio de vivienda,75,830000,2026-10-11,,,,perdido,,,sin respuesta
+L-00262,C-00263,P01,Portales inmobiliarios,Primera vivienda,75,570000,2025-07-31,,,,perdido,,,sin respuesta
+L-00263,C-00264,P01,Redes sociales,Primera vivienda,55,460000,2026-09-16,,,,perdido,,,sin respuesta
+L-00264,C-00265,P01,Feria o evento,Inversión / renta,55,420000,2025-09-07,2025-09-13,,,perdido,,,no continuó
+L-00265,C-00266,P01,Portales inmobiliarios,Cambio de vivienda,95,1010000,2026-09-28,2026-10-25,,,perdido,,,no continuó
+L-00266,C-00267,P01,Publicidad exterior,Inversión / renta,95,810000,2025-03-10,,,,perdido,,,sin respuesta
+L-00267,C-00268,P01,Corredores,Cambio de vivienda,55,570000,2026-09-12,,,,perdido,,,sin respuesta
+L-00268,C-00269,P01,Portales inmobiliarios,Primera vivienda,75,590000,2026-04-26,,,,perdido,,,sin respuesta
+L-00269,C-00270,P01,Corredores,Primera vivienda,75,780000,2026-05-27,,,,perdido,,,sin respuesta
+L-00270,C-00271,P01,Redes sociales,Primera vivienda,95,820000,2024-10-13,2024-10-22,,,perdido,,,no continuó
+L-00271,C-00272,P01,Referidos,Inversión / renta,75,690000,2025-08-26,,,,perdido,,,sin respuesta
+L-00272,C-00273,P01,Portales inmobiliarios,Primera vivienda,95,860000,2025-07-14,,,,perdido,,,sin respuesta
+L-00273,C-00274,P01,Portales inmobiliarios,Cambio de vivienda,95,730000,2026-08-03,,,,perdido,,,sin respuesta
+L-00274,C-00275,P01,Publicidad exterior,Primera vivienda,55,560000,2026-10-28,,,,perdido,,,sin respuesta
+L-00275,C-00276,P01,Sala de ventas,Primera vivienda,55,600000,2024-11-30,,,,perdido,,,sin respuesta
+L-00276,C-00277,P01,Publicidad exterior,Inversión / renta,55,560000,2025-10-15,,,,perdido,,,sin respuesta
+L-00277,C-00278,P01,Publicidad exterior,Cambio de vivienda,95,860000,2026-12-07,,,,activo,,,
+L-00278,C-00279,P01,Corredores,Inversión / renta,75,820000,2026-12-04,2026-12-07,2026-12-14,,activo,,,
+L-00279,C-00280,P01,Corredores,,75,740000,2025-11-22,2025-12-12,2025-12-26,,perdido,,,reserva cancelada
+L-00280,C-00281,P01,Corredores,Inversión / renta,55,440000,2026-07-12,,,,perdido,,,sin respuesta
+L-00281,C-00282,P01,Portales inmobiliarios,Primera vivienda,75,640000,2026-08-01,,,,perdido,,,sin respuesta
+L-00282,C-00283,P01,Referidos,Primera vivienda,95,890000,2025-01-31,,,,perdido,,,sin respuesta
+L-00283,C-00284,P01,Referidos,Cambio de vivienda,75,670000,2024-10-28,,,,perdido,,,sin respuesta
+L-00284,C-00285,P01,Feria o evento,Primera vivienda,95,810000,2026-10-10,2026-10-30,,,perdido,,,no continuó
+L-00285,C-00286,P01,Redes sociales,Cambio de vivienda,55,500000,2025-01-26,,,,perdido,,,sin respuesta
+L-00286,C-00287,P01,Corredores,Inversión / renta,95,790000,2026-09-06,,,,perdido,,,sin respuesta
+L-00287,C-00288,P01,Redes sociales,Primera vivienda,75,840000,2026-11-24,,,,activo,,,
+L-00288,C-00289,P01,Feria o evento,Primera vivienda,55,460000,2025-09-19,,,,perdido,,,sin respuesta
+L-00289,C-00290,P01,Redes sociales,Primera vivienda,75,840000,2025-11-08,,,,perdido,,,sin respuesta
+L-00290,C-00291,P01,Publicidad exterior,Cambio de vivienda,55,610000,2025-03-07,,,,perdido,,,sin respuesta
+L-00291,C-00292,P01,Redes sociales,Inversión / renta,55,530000,2025-09-24,,,,perdido,,,sin respuesta
+L-00292,C-00293,P01,Redes sociales,Inversión / renta,95,980000,2025-08-16,,,,perdido,,,sin respuesta
+L-00293,C-00294,P01,Portales inmobiliarios,Inversión / renta,95,1110000,2025-06-05,,,,perdido,,,sin respuesta
+L-00294,C-00295,P01,Corredores,Primera vivienda,95,840000,2025-12-29,,,,perdido,,,sin respuesta
+L-00295,C-00296,P01,Redes sociales,,75,770000,2026-06-20,2026-07-16,,,perdido,,,no continuó
+L-00296,C-00297,P01,Redes sociales,Primera vivienda,75,720000,2025-02-08,,,,perdido,,,sin respuesta
+L-00297,C-00298,P01,Portales inmobiliarios,Primera vivienda,75,730000,2026-12-07,,,,activo,,,
+L-00298,C-00299,P01,Referidos,Inversión / renta,75,810000,2026-10-17,2026-10-19,,,perdido,,,no continuó
+L-00299,C-00300,P01,Publicidad exterior,Cambio de vivienda,75,710000,2026-10-11,,,,perdido,,,sin respuesta
+L-00300,C-00301,P01,Publicidad exterior,Primera vivienda,75,670000,2026-07-25,,,,perdido,,,sin respuesta
+L-00301,C-00302,P01,Corredores,Primera vivienda,75,720000,2026-05-05,2026-05-23,,,perdido,,,no continuó
+L-00302,C-00303,P01,Portales inmobiliarios,Inversión / renta,75,620000,2026-12-28,,,,activo,,,
+L-00303,C-00304,P01,Portales inmobiliarios,Primera vivienda,55,470000,2026-01-13,,,,perdido,,,sin respuesta
+L-00304,C-00305,P01,Redes sociales,Inversión / renta,55,560000,2025-06-25,,,,perdido,,,sin respuesta
+L-00305,C-00306,P01,Portales inmobiliarios,,55,490000,2026-06-25,,,,perdido,,,sin respuesta
+L-00306,C-00307,P01,Publicidad exterior,Primera vivienda,75,650000,2025-06-09,,,,perdido,,,sin respuesta
+L-00307,C-00308,P01,Corredores,Inversión / renta,75,860000,2025-11-09,,,,perdido,,,sin respuesta
+L-00308,C-00309,P01,Referidos,Primera vivienda,95,980000,2026-07-26,2026-08-04,,,perdido,,,no continuó
+L-00309,C-00310,P01,Publicidad exterior,Inversión / renta,75,800000,2025-10-16,,,,perdido,,,sin respuesta
+L-00310,C-00311,P01,Corredores,Primera vivienda,55,460000,2026-03-09,,,,perdido,,,sin respuesta
+L-00311,C-00312,P01,Feria o evento,Inversión / renta,55,540000,2024-08-22,,,,perdido,,,sin respuesta
+L-00312,C-00313,P01,Portales inmobiliarios,Primera vivienda,55,620000,2026-12-12,2026-12-15,,,activo,,,
+L-00313,C-00314,P01,Sala de ventas,,55,450000,2025-10-03,2025-10-06,,,perdido,,,no continuó
+L-00314,C-00315,P01,Redes sociales,Primera vivienda,75,700000,2025-04-18,,,,perdido,,,sin respuesta
+L-00315,C-00316,P01,Referidos,Primera vivienda,55,560000,2025-10-21,2025-11-08,,,perdido,,,no continuó
+L-00316,C-00317,P01,Publicidad exterior,Primera vivienda,95,810000,2024-08-20,,,,perdido,,,sin respuesta
+L-00317,C-00318,P01,Corredores,Primera vivienda,75,570000,2025-12-02,,,,perdido,,,sin respuesta
+L-00318,C-00319,P01,Referidos,Primera vivienda,75,610000,2026-06-18,2026-07-02,,,perdido,,,no continuó
+L-00319,C-00320,P01,Referidos,Inversión / renta,55,430000,2025-09-28,2025-10-08,,,perdido,,,no continuó
+L-00320,C-00321,P01,Redes sociales,Inversión / renta,75,610000,2026-08-23,2026-09-29,,,perdido,,,no continuó
+L-00321,C-00322,P01,Corredores,Primera vivienda,95,850000,2026-06-23,,,,perdido,,,sin respuesta
+L-00322,C-00323,P01,Portales inmobiliarios,Primera vivienda,75,840000,2024-10-29,,,,perdido,,,sin respuesta
+L-00323,C-00324,P01,Sala de ventas,Inversión / renta,75,670000,2026-07-08,2026-07-11,2026-07-18,,perdido,,,reserva cancelada
+L-00324,C-00325,P01,Portales inmobiliarios,Primera vivienda,55,470000,2025-12-23,,,,perdido,,,sin respuesta
+L-00325,C-00326,P01,Corredores,Inversión / renta,55,600000,2024-10-31,,,,perdido,,,sin respuesta
+L-00326,C-00327,P01,Portales inmobiliarios,Inversión / renta,75,780000,2024-09-12,2024-10-10,,,perdido,,,no continuó
+L-00327,C-00328,P01,Sala de ventas,Inversión / renta,55,470000,2026-01-20,,,,perdido,,,sin respuesta
+L-00328,C-00329,P01,Referidos,Inversión / renta,75,730000,2026-05-05,,,,perdido,,,sin respuesta
+L-00329,C-00330,P01,Redes sociales,Inversión / renta,95,810000,2026-09-04,,,,perdido,,,sin respuesta
+L-00330,C-00331,P01,Portales inmobiliarios,,55,550000,2024-07-27,,,,perdido,,,sin respuesta
+L-00331,C-00332,P01,Publicidad exterior,Primera vivienda,75,800000,2025-08-24,,,,perdido,,,sin respuesta
+L-00332,C-00333,P01,Referidos,Inversión / renta,75,680000,2025-07-06,,,,perdido,,,sin respuesta
+L-00333,C-00334,P01,Portales inmobiliarios,Primera vivienda,75,550000,2026-12-19,,,,activo,,,
+L-00334,C-00335,P01,Feria o evento,Primera vivienda,75,800000,2025-02-18,,,,perdido,,,sin respuesta
+L-00335,C-00336,P01,Redes sociales,,75,710000,2024-10-20,2024-11-22,2024-11-26,,perdido,,,reserva cancelada
+L-00336,C-00337,P01,Redes sociales,Inversión / renta,95,910000,2026-04-28,,,,perdido,,,sin respuesta
+L-00337,C-00338,P01,Feria o evento,Cambio de vivienda,55,460000,2026-03-16,,,,perdido,,,sin respuesta
+L-00338,C-00339,P01,Redes sociales,Primera vivienda,75,590000,2026-04-09,2026-04-23,,,perdido,,,no continuó
+L-00339,C-00340,P01,Publicidad exterior,Cambio de vivienda,95,850000,2026-10-16,,,,perdido,,,sin respuesta
+L-00340,C-00341,P01,Redes sociales,Inversión / renta,75,640000,2026-10-15,,,,perdido,,,sin respuesta
+L-00341,C-00342,P01,Referidos,Inversión / renta,75,600000,2026-09-26,2026-10-11,,,perdido,,,no continuó
+L-00342,C-00343,P01,Portales inmobiliarios,Primera vivienda,55,600000,2024-10-31,,,,perdido,,,sin respuesta
+L-00343,C-00344,P01,Portales inmobiliarios,Primera vivienda,55,430000,2026-12-28,,,,activo,,,
+L-00344,C-00345,P01,Corredores,Inversión / renta,75,730000,2026-01-30,,,,perdido,,,sin respuesta
+L-00345,C-00346,P01,Portales inmobiliarios,Inversión / renta,55,450000,2025-05-11,,,,perdido,,,sin respuesta
+L-00346,C-00347,P01,Redes sociales,,95,980000,2026-05-02,,,,perdido,,,sin respuesta
+L-00347,C-00348,P01,Corredores,Inversión / renta,55,410000,2026-08-23,,,,perdido,,,sin respuesta
+L-00348,C-00349,P01,Corredores,Primera vivienda,55,580000,2026-11-30,,,,activo,,,
+L-00349,C-00350,P01,Referidos,Inversión / renta,95,1030000,2026-06-12,,,,perdido,,,sin respuesta
+L-00350,C-00351,P01,Referidos,Primera vivienda,55,580000,2025-02-07,2025-02-21,,,perdido,,,no continuó
+L-00351,C-00352,P01,Redes sociales,Primera vivienda,95,1030000,2026-05-06,,,,perdido,,,sin respuesta
+L-00352,C-00353,P01,Sala de ventas,Cambio de vivienda,75,830000,2026-01-11,,,,perdido,,,sin respuesta
+L-00353,C-00354,P01,Feria o evento,Inversión / renta,55,610000,2026-09-01,,,,perdido,,,sin respuesta
+L-00354,C-00355,P01,Portales inmobiliarios,Primera vivienda,75,740000,2026-04-17,,,,perdido,,,sin respuesta
+L-00355,C-00356,P01,Portales inmobiliarios,,55,530000,2025-07-21,,,,perdido,,,sin respuesta
+L-00356,C-00357,P01,Feria o evento,Primera vivienda,55,540000,2026-09-30,,,,perdido,,,sin respuesta
+L-00357,C-00358,P01,Redes sociales,Cambio de vivienda,95,1020000,2024-12-31,,,,perdido,,,sin respuesta
+L-00358,C-00359,P01,Redes sociales,Primera vivienda,95,1060000,2025-05-26,,,,perdido,,,sin respuesta
+L-00359,C-00360,P01,Referidos,Primera vivienda,95,960000,2025-06-04,2025-06-19,,,perdido,,,no continuó
+L-00360,C-00361,P01,Feria o evento,Primera vivienda,75,610000,2026-01-03,,,,perdido,,,sin respuesta
+L-00361,C-00362,P01,Publicidad exterior,Inversión / renta,75,570000,2025-04-26,,,,perdido,,,sin respuesta
+L-00362,C-00363,P01,Portales inmobiliarios,Cambio de vivienda,55,480000,2025-09-29,,,,perdido,,,sin respuesta
+L-00363,C-00364,P01,Redes sociales,Cambio de vivienda,55,580000,2026-11-13,2026-12-08,,,perdido,,,no continuó
+L-00364,C-00365,P01,Publicidad exterior,Primera vivienda,75,850000,2024-09-24,,,,perdido,,,sin respuesta
+L-00365,C-00366,P01,Portales inmobiliarios,Primera vivienda,55,460000,2026-09-04,2026-09-13,,,perdido,,,no continuó
+L-00366,C-00367,P01,Redes sociales,Primera vivienda,55,610000,2025-07-01,,,,perdido,,,sin respuesta
+L-00367,C-00368,P01,Publicidad exterior,Cambio de vivienda,75,570000,2026-11-13,,,,perdido,,,sin respuesta
+L-00368,C-00369,P01,Feria o evento,Primera vivienda,75,770000,2026-01-23,2026-01-31,,,perdido,,,no continuó
+L-00369,C-00370,P01,Portales inmobiliarios,Inversión / renta,55,620000,2025-07-31,2025-09-04,,,perdido,,,no continuó
+L-00370,C-00371,P01,Referidos,Inversión / renta,75,830000,2025-09-10,,,,perdido,,,sin respuesta
+L-00371,C-00372,P01,Redes sociales,Inversión / renta,55,610000,2026-07-18,2026-08-26,,,perdido,,,no continuó
+L-00372,C-00373,P01,Publicidad exterior,Cambio de vivienda,95,1050000,2026-10-03,2026-10-30,,,perdido,,,no continuó
+L-00373,C-00374,P01,Portales inmobiliarios,Inversión / renta,55,480000,2026-07-18,2026-08-24,,,perdido,,,no continuó
+L-00374,C-00375,P01,Corredores,Inversión / renta,75,690000,2025-02-12,,,,perdido,,,sin respuesta
+L-00375,C-00376,P01,Redes sociales,Primera vivienda,55,490000,2025-10-10,,,,perdido,,,sin respuesta
+L-00376,C-00377,P01,Portales inmobiliarios,Primera vivienda,55,520000,2026-11-22,,,,activo,,,
+L-00377,C-00378,P01,Portales inmobiliarios,Primera vivienda,55,580000,2025-07-08,,,,perdido,,,sin respuesta
+L-00378,C-00379,P01,Feria o evento,Primera vivienda,55,560000,2025-07-28,,,,perdido,,,sin respuesta
+L-00379,C-00380,P01,Publicidad exterior,,95,960000,2026-03-13,,,,perdido,,,sin respuesta
+L-00380,C-00381,P01,Referidos,Inversión / renta,75,660000,2026-05-09,2026-05-13,2026-05-14,,perdido,,,reserva cancelada
+L-00381,C-00382,P01,Corredores,Inversión / renta,95,850000,2025-12-04,,,,perdido,,,sin respuesta
+L-00382,C-00383,P01,Redes sociales,Primera vivienda,95,830000,2026-09-26,2026-10-21,,,perdido,,,no continuó
+L-00383,C-00384,P01,Sala de ventas,Primera vivienda,75,820000,2026-03-14,,,,perdido,,,sin respuesta
+L-00384,C-00385,P01,Portales inmobiliarios,Inversión / renta,55,520000,2026-08-18,,,,perdido,,,sin respuesta
+L-00385,C-00386,P01,Publicidad exterior,Primera vivienda,55,640000,2024-08-28,,,,perdido,,,sin respuesta
+L-00386,C-00387,P01,Portales inmobiliarios,Inversión / renta,75,670000,2026-12-24,,,,activo,,,
+L-00387,C-00388,P01,Publicidad exterior,Primera vivienda,75,830000,2026-07-04,,,,perdido,,,sin respuesta
+L-00388,C-00389,P01,Portales inmobiliarios,Primera vivienda,55,430000,2024-12-19,,,,perdido,,,sin respuesta
+L-00389,C-00390,P01,Sala de ventas,Primera vivienda,75,810000,2026-08-04,2026-08-11,,,perdido,,,no continuó
+L-00390,C-00391,P01,Redes sociales,Primera vivienda,75,730000,2024-11-15,,,,perdido,,,sin respuesta
+L-00391,C-00392,P01,Redes sociales,Inversión / renta,95,870000,2025-10-05,,,,perdido,,,sin respuesta
+L-00392,C-00393,P01,Corredores,Inversión / renta,55,450000,2024-12-27,2025-01-12,,,perdido,,,no continuó
+L-00393,C-00394,P01,Corredores,Inversión / renta,75,720000,2026-04-25,,,,perdido,,,sin respuesta
+L-00394,C-00395,P01,Redes sociales,Inversión / renta,75,840000,2026-11-19,,,,activo,,,
+L-00395,C-00396,P01,Redes sociales,Primera vivienda,75,800000,2026-03-31,2026-05-10,,,perdido,,,no continuó
+L-00396,C-00397,P01,Referidos,Primera vivienda,75,720000,2025-04-18,,,,perdido,,,sin respuesta
+L-00397,C-00398,P01,Redes sociales,Primera vivienda,55,430000,2025-07-12,,,,perdido,,,sin respuesta
+L-00398,C-00399,P01,Corredores,Inversión / renta,55,570000,2026-04-01,,,,perdido,,,sin respuesta
+L-00399,C-00400,P01,Redes sociales,Cambio de vivienda,95,1100000,2025-11-03,,,,perdido,,,sin respuesta
+L-00400,C-00401,P01,Portales inmobiliarios,Primera vivienda,75,750000,2026-12-01,,,,activo,,,
+L-00401,C-00402,P01,Redes sociales,Cambio de vivienda,75,660000,2025-01-09,,,,perdido,,,sin respuesta
+L-00402,C-00403,P01,Feria o evento,,55,440000,2025-02-07,2025-02-28,,,perdido,,,no continuó
+L-00403,C-00404,P01,Publicidad exterior,Primera vivienda,55,640000,2026-01-07,,,,perdido,,,sin respuesta
+L-00404,C-00405,P01,Corredores,Primera vivienda,95,740000,2025-11-07,,,,perdido,,,sin respuesta
+L-00405,C-00406,P01,Redes sociales,Cambio de vivienda,75,570000,2024-11-06,,,,perdido,,,sin respuesta
+L-00406,C-00407,P01,Corredores,Primera vivienda,75,760000,2026-10-18,,,,perdido,,,sin respuesta
+L-00407,C-00408,P01,Portales inmobiliarios,Primera vivienda,75,610000,2026-09-17,,,,perdido,,,sin respuesta
+L-00408,C-00409,P01,Portales inmobiliarios,Primera vivienda,75,850000,2026-11-04,,,,perdido,,,sin respuesta
+L-00409,C-00410,P01,Publicidad exterior,Cambio de vivienda,95,1030000,2026-07-01,,,,perdido,,,sin respuesta
+L-00410,C-00411,P01,Redes sociales,Inversión / renta,95,840000,2025-08-27,,,,perdido,,,sin respuesta
+L-00411,C-00412,P01,Corredores,Cambio de vivienda,75,800000,2024-11-28,2024-12-18,,,perdido,,,no continuó
+L-00412,C-00413,P01,Referidos,Primera vivienda,55,500000,2025-12-18,2025-12-31,,,perdido,,,no continuó
+L-00413,C-00414,P01,Publicidad exterior,Primera vivienda,55,470000,2024-08-14,,,,perdido,,,sin respuesta
+L-00414,C-00415,P01,Feria o evento,Cambio de vivienda,55,440000,2025-07-09,,,,perdido,,,sin respuesta
+L-00415,C-00416,P01,Sala de ventas,Inversión / renta,55,430000,2026-08-26,,,,perdido,,,sin respuesta
+L-00416,C-00417,P01,Portales inmobiliarios,,75,640000,2026-05-15,,,,perdido,,,sin respuesta
+L-00417,C-00418,P01,Corredores,Primera vivienda,75,800000,2026-11-28,,,,activo,,,
+L-00418,C-00419,P01,Redes sociales,Primera vivienda,55,480000,2025-05-01,2025-06-06,,,perdido,,,no continuó
+L-00419,C-00420,P01,Redes sociales,Primera vivienda,75,580000,2026-03-23,,,,perdido,,,sin respuesta
+L-00420,C-00421,P01,Portales inmobiliarios,Primera vivienda,55,640000,2024-12-06,,,,perdido,,,sin respuesta
+L-00421,C-00422,P01,Redes sociales,Primera vivienda,75,580000,2026-04-14,,,,perdido,,,sin respuesta
+L-00422,C-00423,P01,Redes sociales,Primera vivienda,75,700000,2026-12-13,,,,activo,,,
+L-00423,C-00424,P01,Corredores,Primera vivienda,75,820000,2026-11-02,,,,perdido,,,sin respuesta
+L-00424,C-00425,P01,Referidos,Inversión / renta,75,790000,2026-05-27,2026-06-14,,,perdido,,,no continuó
+L-00425,C-00426,P01,Feria o evento,Cambio de vivienda,55,570000,2026-03-14,,,,perdido,,,sin respuesta
+L-00426,C-00427,P01,Feria o evento,Inversión / renta,75,760000,2026-11-26,,,,activo,,,
+L-00427,C-00428,P01,Publicidad exterior,Primera vivienda,75,770000,2025-03-23,,,,perdido,,,sin respuesta
+L-00428,C-00429,P01,Redes sociales,Primera vivienda,95,940000,2025-10-30,,,,perdido,,,sin respuesta
+L-00429,C-00430,P01,Portales inmobiliarios,Cambio de vivienda,55,430000,2026-02-27,,,,perdido,,,sin respuesta
+L-00430,C-00431,P01,Referidos,Inversión / renta,75,620000,2026-10-31,,,,perdido,,,sin respuesta
+L-00431,C-00432,P01,Redes sociales,Cambio de vivienda,55,490000,2024-10-22,,,,perdido,,,sin respuesta
+L-00432,C-00433,P01,Portales inmobiliarios,Inversión / renta,55,580000,2026-02-16,,,,perdido,,,sin respuesta
+L-00433,C-00434,P01,Redes sociales,Primera vivienda,55,570000,2026-12-03,,,,activo,,,
+L-00434,C-00435,P01,Redes sociales,Cambio de vivienda,55,460000,2026-09-11,,,,perdido,,,sin respuesta
+L-00435,C-00436,P01,Portales inmobiliarios,Cambio de vivienda,55,510000,2025-09-01,,,,perdido,,,sin respuesta
+L-00436,C-00437,P01,Portales inmobiliarios,Primera vivienda,75,630000,2026-11-27,,,,activo,,,
+L-00437,C-00438,P01,Feria o evento,Cambio de vivienda,75,580000,2026-10-01,2026-10-16,,,perdido,,,no continuó
+L-00438,C-00439,P01,Feria o evento,Inversión / renta,55,600000,2026-02-08,2026-02-16,,,perdido,,,no continuó
+L-00439,C-00440,P01,Corredores,,75,830000,2026-01-21,2026-02-09,,,perdido,,,no continuó
+L-00440,C-00441,P01,Redes sociales,Cambio de vivienda,55,490000,2025-12-04,,,,perdido,,,sin respuesta
+L-00441,C-00442,P01,Redes sociales,Primera vivienda,55,490000,2025-11-16,,,,perdido,,,sin respuesta
+L-00442,C-00443,P01,Referidos,Primera vivienda,75,750000,2026-04-06,2026-04-07,,,perdido,,,no continuó
+L-00443,C-00444,P01,Sala de ventas,Inversión / renta,75,870000,2025-12-19,,,,perdido,,,sin respuesta
+L-00444,C-00445,P01,Redes sociales,Cambio de vivienda,55,620000,2026-08-22,,,,perdido,,,sin respuesta
+L-00445,C-00446,P01,Portales inmobiliarios,Cambio de vivienda,75,570000,2025-09-03,,,,perdido,,,sin respuesta
+L-00446,C-00447,P01,Corredores,Inversión / renta,55,450000,2026-11-13,,,,perdido,,,sin respuesta
+L-00447,C-00448,P01,Corredores,Inversión / renta,75,670000,2025-10-19,,,,perdido,,,sin respuesta
+L-00448,C-00449,P01,Corredores,Cambio de vivienda,75,680000,2025-04-25,,,,perdido,,,sin respuesta
+L-00449,C-00450,P01,Redes sociales,,55,480000,2026-07-31,,,,perdido,,,sin respuesta
+L-00450,C-00451,P01,Corredores,Inversión / renta,75,630000,2025-06-28,2025-07-23,,,perdido,,,no continuó
+L-00451,C-00452,P01,Portales inmobiliarios,Inversión / renta,75,670000,2024-09-13,,,,perdido,,,sin respuesta
+L-00452,C-00453,P01,Feria o evento,Primera vivienda,95,1110000,2025-06-07,2025-06-20,,,perdido,,,no continuó
+L-00453,C-00454,P01,Feria o evento,Primera vivienda,95,920000,2025-05-17,2025-05-25,,,perdido,,,no continuó
+L-00454,C-00455,P01,Referidos,Inversión / renta,55,420000,2025-01-22,2025-02-04,,,perdido,,,no continuó
+L-00455,C-00456,P01,Redes sociales,Cambio de vivienda,75,790000,2026-08-19,,,,perdido,,,sin respuesta
+L-00456,C-00457,P01,Corredores,Inversión / renta,75,760000,2026-09-01,2026-09-14,,,perdido,,,no continuó
+L-00457,C-00458,P01,Redes sociales,Inversión / renta,95,1040000,2024-12-07,,,,perdido,,,sin respuesta
+L-00458,C-00459,P01,Portales inmobiliarios,Primera vivienda,75,560000,2025-12-01,,,,perdido,,,sin respuesta
+L-00459,C-00460,P01,Redes sociales,Primera vivienda,95,910000,2026-04-23,,,,perdido,,,sin respuesta
+L-00460,C-00461,P01,Corredores,Primera vivienda,55,460000,2026-10-30,,,,perdido,,,sin respuesta
+L-00461,C-00462,P01,Corredores,Primera vivienda,55,470000,2025-04-22,,,,perdido,,,sin respuesta
+L-00462,C-00463,P01,Portales inmobiliarios,Primera vivienda,55,620000,2026-02-04,,,,perdido,,,sin respuesta
+L-00463,C-00464,P01,Portales inmobiliarios,Primera vivienda,55,620000,2024-11-16,,,,perdido,,,sin respuesta
+L-00464,C-00465,P01,Corredores,,55,510000,2026-08-19,,,,perdido,,,sin respuesta
+L-00465,C-00466,P01,Portales inmobiliarios,Primera vivienda,95,1070000,2025-07-21,,,,perdido,,,sin respuesta
+L-00466,C-00467,P01,Portales inmobiliarios,Primera vivienda,95,970000,2024-08-26,2024-08-29,,,perdido,,,no continuó
+L-00467,C-00468,P01,Redes sociales,Primera vivienda,95,1070000,2026-10-14,,,,perdido,,,sin respuesta
+L-00468,C-00469,P01,Redes sociales,Primera vivienda,55,500000,2026-11-22,,,,activo,,,
+L-00469,C-00470,P01,Redes sociales,Primera vivienda,55,620000,2024-11-02,,,,perdido,,,sin respuesta
+L-00470,C-00471,P01,Redes sociales,Primera vivienda,55,500000,2025-11-11,,,,perdido,,,sin respuesta
+L-00471,C-00472,P01,Redes sociales,Primera vivienda,75,860000,2024-12-24,,,,perdido,,,sin respuesta
+L-00472,C-00473,P01,Referidos,Primera vivienda,75,680000,2026-07-25,2026-07-31,,,perdido,,,no continuó
+L-00473,C-00474,P01,Feria o evento,Cambio de vivienda,95,960000,2024-12-02,2024-12-14,,,perdido,,,no continuó
+L-00474,C-00475,P01,Referidos,Cambio de vivienda,55,420000,2026-03-23,,,,perdido,,,sin respuesta
+L-00475,C-00476,P01,Portales inmobiliarios,Inversión / renta,55,500000,2026-10-11,,,,perdido,,,sin respuesta
+L-00476,C-00477,P01,Portales inmobiliarios,Cambio de vivienda,55,560000,2024-09-28,2024-10-17,,,perdido,,,no continuó
+L-00477,C-00478,P01,Portales inmobiliarios,Primera vivienda,55,620000,2025-10-01,2025-11-07,,,perdido,,,no continuó
+L-00478,C-00479,P01,Referidos,,55,600000,2026-10-16,,,,perdido,,,sin respuesta
+L-00479,C-00480,P01,Redes sociales,Primera vivienda,75,720000,2025-08-17,,,,perdido,,,sin respuesta
+L-00480,C-00481,P01,Publicidad exterior,Primera vivienda,75,610000,2026-03-03,,,,perdido,,,sin respuesta
+L-00481,C-00482,P01,Redes sociales,Cambio de vivienda,95,700000,2025-01-15,,,,perdido,,,sin respuesta
+L-00482,C-00483,P01,Redes sociales,Cambio de vivienda,55,440000,2024-12-18,,,,perdido,,,sin respuesta
+L-00483,C-00484,P01,Portales inmobiliarios,Inversión / renta,75,690000,2026-05-12,,,,perdido,,,sin respuesta
+L-00484,C-00485,P01,Portales inmobiliarios,Primera vivienda,55,460000,2026-01-29,,,,perdido,,,sin respuesta
+L-00485,C-00486,P01,Corredores,Cambio de vivienda,95,1000000,2026-12-23,,,,activo,,,
+L-00486,C-00487,P01,Redes sociales,Primera vivienda,55,610000,2025-06-15,,,,perdido,,,sin respuesta
+L-00487,C-00488,P01,Portales inmobiliarios,Inversión / renta,75,680000,2026-06-06,,,,perdido,,,sin respuesta
+L-00488,C-00489,P01,Corredores,Primera vivienda,75,840000,2024-07-15,,,,perdido,,,sin respuesta
+L-00489,C-00490,P01,Redes sociales,Inversión / renta,75,570000,2026-07-16,2026-08-25,2026-09-12,,perdido,,,reserva cancelada
+L-00490,C-00491,P01,Corredores,Primera vivienda,75,840000,2025-11-26,2025-12-05,,,perdido,,,no continuó
+L-00491,C-00492,P01,Sala de ventas,Primera vivienda,75,610000,2026-01-21,2026-01-26,,,perdido,,,no continuó
+L-00492,C-00493,P01,Sala de ventas,Primera vivienda,55,600000,2025-03-15,2025-03-29,,,perdido,,,no continuó
+L-00493,C-00494,P01,Portales inmobiliarios,Primera vivienda,55,580000,2026-04-26,,,,perdido,,,sin respuesta
+L-00494,C-00495,P01,Publicidad exterior,,95,970000,2025-10-03,,,,perdido,,,sin respuesta
+L-00495,C-00496,P01,Portales inmobiliarios,Primera vivienda,55,510000,2025-06-05,2025-07-06,,,perdido,,,no continuó
+L-00496,C-00497,P01,Feria o evento,Cambio de vivienda,55,540000,2026-09-08,2026-09-20,,,perdido,,,no continuó
+L-00497,C-00498,P01,Sala de ventas,Primera vivienda,75,740000,2026-03-10,,,,perdido,,,sin respuesta
+L-00498,C-00499,P01,Redes sociales,Inversión / renta,95,990000,2025-04-10,,,,perdido,,,sin respuesta
+L-00499,C-00500,P01,Feria o evento,Primera vivienda,55,460000,2025-09-28,2025-10-10,,,perdido,,,no continuó
+L-00500,C-00501,P01,Sala de ventas,Primera vivienda,55,420000,2026-09-15,2026-09-23,,,perdido,,,no continuó
+L-00501,C-00502,P01,Feria o evento,Primera vivienda,95,980000,2025-01-26,,,,perdido,,,sin respuesta
+L-00502,C-00503,P01,Redes sociales,,95,860000,2025-05-07,,,,perdido,,,sin respuesta
+L-00503,C-00504,P01,Redes sociales,Primera vivienda,95,750000,2026-08-30,,,,perdido,,,sin respuesta
+L-00504,C-00505,P01,Portales inmobiliarios,Cambio de vivienda,55,450000,2026-11-24,,,,activo,,,
+L-00505,C-00506,P01,Portales inmobiliarios,Cambio de vivienda,55,640000,2025-01-08,2025-02-08,,,perdido,,,no continuó
+L-00506,C-00507,P01,Portales inmobiliarios,Primera vivienda,75,600000,2026-09-18,,,,perdido,,,sin respuesta
+L-00507,C-00508,P01,Corredores,Primera vivienda,75,800000,2025-08-04,2025-08-09,,,perdido,,,no continuó
+L-00508,C-00509,P01,Portales inmobiliarios,Primera vivienda,55,560000,2025-12-12,2026-01-14,,,perdido,,,no continuó
+L-00509,C-00510,P01,Sala de ventas,Inversión / renta,75,660000,2026-09-23,2026-10-03,,,perdido,,,no continuó
+L-00510,C-00511,P01,Corredores,,75,830000,2025-07-14,,,,perdido,,,sin respuesta
+L-00511,C-00512,P01,Feria o evento,Cambio de vivienda,55,630000,2026-07-05,2026-07-19,,,perdido,,,no continuó
+L-00512,C-00513,P01,Redes sociales,Primera vivienda,95,850000,2025-07-28,,,,perdido,,,sin respuesta
+L-00513,C-00514,P01,Feria o evento,Primera vivienda,75,570000,2026-08-11,,,,perdido,,,sin respuesta
+L-00514,C-00515,P01,Redes sociales,,55,510000,2026-07-31,,,,perdido,,,sin respuesta
+L-00515,C-00516,P01,Referidos,Inversión / renta,55,460000,2026-11-06,,,,perdido,,,sin respuesta
+L-00516,C-00517,P01,Redes sociales,Cambio de vivienda,95,840000,2025-11-13,,,,perdido,,,sin respuesta
+L-00517,C-00518,P01,Referidos,Inversión / renta,55,620000,2025-06-22,,,,perdido,,,sin respuesta
+L-00518,C-00519,P01,Publicidad exterior,Primera vivienda,75,720000,2025-09-13,,,,perdido,,,sin respuesta
+L-00519,C-00520,P01,Sala de ventas,Primera vivienda,95,850000,2024-11-17,2024-11-25,,,perdido,,,no continuó
+L-00520,C-00521,P01,Publicidad exterior,Primera vivienda,95,1120000,2026-07-04,,,,perdido,,,sin respuesta
+L-00521,C-00522,P01,Referidos,Inversión / renta,95,740000,2025-01-19,,,,perdido,,,sin respuesta
+L-00522,C-00523,P01,Corredores,Primera vivienda,95,1070000,2025-01-26,,,,perdido,,,sin respuesta
+L-00523,C-00524,P01,Sala de ventas,Primera vivienda,75,760000,2026-10-23,2026-10-30,,,perdido,,,no continuó
+L-00524,C-00525,P01,Portales inmobiliarios,Inversión / renta,75,760000,2026-11-04,,,,perdido,,,sin respuesta
+L-00525,C-00526,P01,Portales inmobiliarios,Cambio de vivienda,75,610000,2025-01-06,,,,perdido,,,sin respuesta
+L-00526,C-00527,P01,Referidos,Primera vivienda,75,850000,2025-07-16,,,,perdido,,,sin respuesta
+L-00527,C-00528,P01,Corredores,Cambio de vivienda,75,720000,2024-07-10,,,,perdido,,,sin respuesta
+L-00528,C-00529,P01,Feria o evento,Inversión / renta,55,430000,2024-10-29,2024-10-31,,,perdido,,,no continuó
+L-00529,C-00530,P01,Feria o evento,Primera vivienda,95,1020000,2026-12-23,,,,activo,,,
+L-00530,C-00531,P01,Publicidad exterior,Primera vivienda,75,750000,2025-04-16,2025-05-05,,,perdido,,,no continuó
+L-00531,C-00532,P01,Redes sociales,Primera vivienda,55,520000,2026-08-01,,,,perdido,,,sin respuesta
+L-00532,C-00533,P01,Referidos,Primera vivienda,55,640000,2026-03-06,2026-03-24,,,perdido,,,no continuó
+L-00533,C-00534,P01,Redes sociales,Primera vivienda,55,540000,2026-03-26,,,,perdido,,,sin respuesta
+L-00534,C-00535,P01,Redes sociales,Primera vivienda,75,780000,2025-12-06,,,,perdido,,,sin respuesta
+L-00535,C-00536,P01,Feria o evento,Inversión / renta,55,480000,2025-01-22,,,,perdido,,,sin respuesta
+L-00536,C-00537,P01,Redes sociales,Cambio de vivienda,95,1110000,2026-09-11,2026-09-27,,,perdido,,,no continuó
+L-00537,C-00538,P01,Redes sociales,Cambio de vivienda,95,730000,2024-11-23,,,,perdido,,,sin respuesta
+L-00538,C-00539,P01,Sala de ventas,Primera vivienda,55,440000,2026-02-25,2026-03-02,,,perdido,,,no continuó
+L-00539,C-00540,P01,Portales inmobiliarios,Primera vivienda,55,600000,2026-02-08,,,,perdido,,,sin respuesta
+L-00540,C-00541,P01,Publicidad exterior,Inversión / renta,75,640000,2026-06-17,,,,perdido,,,sin respuesta
+L-00541,C-00542,P01,Portales inmobiliarios,Primera vivienda,95,740000,2025-03-03,,,,perdido,,,sin respuesta
+L-00542,C-00543,P01,Corredores,Primera vivienda,75,640000,2025-07-06,2025-08-01,,,perdido,,,no continuó
+L-00543,C-00544,P01,Redes sociales,Primera vivienda,75,590000,2025-02-10,,,,perdido,,,sin respuesta
+L-00544,C-00545,P01,Publicidad exterior,Primera vivienda,55,510000,2026-03-04,2026-04-15,,,perdido,,,no continuó
+L-00545,C-00546,P01,Portales inmobiliarios,Primera vivienda,55,570000,2026-07-25,,,,perdido,,,sin respuesta
+L-00546,C-00547,P01,Sala de ventas,Primera vivienda,55,500000,2025-11-22,2025-12-04,,,perdido,,,no continuó
+L-00547,C-00548,P01,Portales inmobiliarios,Primera vivienda,95,730000,2026-03-21,2026-04-29,2026-05-01,,perdido,,,reserva cancelada
+L-00548,C-00549,P01,Referidos,Cambio de vivienda,75,710000,2024-09-09,2024-09-18,,,perdido,,,no continuó
+L-00549,C-00550,P01,Portales inmobiliarios,,55,490000,2025-01-27,,,,perdido,,,sin respuesta
+L-00550,C-00551,P01,Redes sociales,Primera vivienda,55,560000,2026-11-21,,,,activo,,,
+L-00551,C-00552,P01,Corredores,Inversión / renta,75,780000,2024-10-01,,,,perdido,,,sin respuesta
+L-00552,C-00553,P01,Portales inmobiliarios,Inversión / renta,55,570000,2026-06-04,,,,perdido,,,sin respuesta
+L-00553,C-00554,P01,Corredores,Inversión / renta,75,790000,2025-08-20,,,,perdido,,,sin respuesta
+L-00554,C-00555,P01,Publicidad exterior,,55,500000,2026-06-02,,,,perdido,,,sin respuesta
+L-00555,C-00556,P01,Portales inmobiliarios,Primera vivienda,75,700000,2026-02-27,,,,perdido,,,sin respuesta
+L-00556,C-00557,P01,Redes sociales,Primera vivienda,95,750000,2024-10-25,2024-11-16,,,perdido,,,no continuó
+L-00557,C-00558,P01,Publicidad exterior,Primera vivienda,55,550000,2026-12-07,,,,activo,,,
+L-00558,C-00559,P01,Redes sociales,Inversión / renta,95,980000,2025-09-20,,,,perdido,,,sin respuesta
+L-00559,C-00560,P01,Redes sociales,Primera vivienda,75,800000,2026-02-28,,,,perdido,,,sin respuesta
+L-00560,C-00561,P01,Sala de ventas,Inversión / renta,55,640000,2025-10-07,,,,perdido,,,sin respuesta
+L-00561,C-00562,P01,Referidos,Inversión / renta,95,1040000,2025-05-06,2025-05-16,,,perdido,,,no continuó
+L-00562,C-00563,P01,Referidos,Inversión / renta,75,700000,2026-05-15,2026-05-30,,,perdido,,,no continuó
+L-00563,C-00564,P01,Portales inmobiliarios,,95,900000,2026-08-22,,,,perdido,,,sin respuesta
+L-00564,C-00565,P01,Redes sociales,Inversión / renta,75,710000,2026-11-07,,,,perdido,,,sin respuesta
+L-00565,C-00566,P01,Portales inmobiliarios,,55,540000,2026-07-02,2026-08-06,,,perdido,,,no continuó
+L-00566,C-00567,P01,Portales inmobiliarios,,75,850000,2026-12-25,,,,activo,,,
+L-00567,C-00568,P01,Redes sociales,Cambio de vivienda,95,1030000,2025-10-06,,,,perdido,,,sin respuesta
+L-00568,C-00569,P01,Portales inmobiliarios,Primera vivienda,55,510000,2026-02-20,,,,perdido,,,sin respuesta
+L-00569,C-00570,P01,Redes sociales,Primera vivienda,75,750000,2025-08-11,,,,perdido,,,sin respuesta
+L-00570,C-00571,P01,Referidos,Cambio de vivienda,75,700000,2026-01-04,,,,perdido,,,sin respuesta
+L-00571,C-00572,P01,Redes sociales,Primera vivienda,55,610000,2025-01-30,,,,perdido,,,sin respuesta
+L-00572,C-00573,P01,Redes sociales,Primera vivienda,55,610000,2025-09-26,2025-10-14,2025-10-21,,perdido,,,reserva cancelada
+L-00573,C-00574,P01,Redes sociales,Inversión / renta,55,420000,2026-12-23,,,,activo,,,
+L-00574,C-00575,P01,Redes sociales,Primera vivienda,55,520000,2024-08-19,,,,perdido,,,sin respuesta
+L-00575,C-00576,P01,Portales inmobiliarios,Primera vivienda,75,680000,2025-04-12,2025-04-21,,,perdido,,,no continuó
+L-00576,C-00577,P01,Redes sociales,Primera vivienda,75,700000,2025-12-23,,,,perdido,,,sin respuesta
+L-00577,C-00578,P01,Corredores,Cambio de vivienda,75,700000,2025-12-01,,,,perdido,,,sin respuesta
+L-00578,C-00579,P01,Corredores,Cambio de vivienda,95,790000,2025-09-06,,,,perdido,,,sin respuesta
+L-00579,C-00580,P01,Feria o evento,Cambio de vivienda,75,800000,2024-10-04,,,,perdido,,,sin respuesta
+L-00580,C-00581,P01,Redes sociales,Cambio de vivienda,95,1060000,2024-07-18,,,,perdido,,,sin respuesta
+L-00581,C-00582,P01,Sala de ventas,Primera vivienda,75,630000,2026-07-29,2026-08-08,,,perdido,,,no continuó
+L-00582,C-00583,P01,Sala de ventas,Primera vivienda,75,680000,2026-03-18,,,,perdido,,,sin respuesta
+L-00583,C-00584,P01,Redes sociales,,75,610000,2026-05-06,,,,perdido,,,sin respuesta
+L-00584,C-00585,P01,Redes sociales,Primera vivienda,55,410000,2025-09-30,,,,perdido,,,sin respuesta
+L-00585,C-00586,P01,Referidos,,55,480000,2025-01-17,,,,perdido,,,sin respuesta
+L-00586,C-00587,P01,Redes sociales,Inversión / renta,75,730000,2025-03-18,,,,perdido,,,sin respuesta
+L-00587,C-00588,P01,Corredores,Primera vivienda,55,620000,2025-01-28,,,,perdido,,,sin respuesta
+L-00588,C-00589,P01,Portales inmobiliarios,,75,700000,2026-08-13,,,,perdido,,,sin respuesta
+L-00589,C-00590,P01,Portales inmobiliarios,Primera vivienda,55,610000,2025-04-16,,,,perdido,,,sin respuesta
+L-00590,C-00591,P01,Publicidad exterior,Primera vivienda,75,620000,2025-06-29,2025-07-24,2025-08-09,,perdido,,,reserva cancelada
+L-00591,C-00592,P01,Sala de ventas,Primera vivienda,55,550000,2026-10-01,2026-10-06,,,perdido,,,no continuó
+L-00592,C-00593,P01,Feria o evento,Primera vivienda,55,620000,2026-07-31,2026-08-09,2026-08-20,,perdido,,,reserva cancelada
+L-00593,C-00594,P01,Portales inmobiliarios,Cambio de vivienda,55,420000,2026-06-19,2026-07-12,,,perdido,,,no continuó
+L-00594,C-00595,P01,Redes sociales,,75,800000,2026-11-17,,,,activo,,,
+L-00595,C-00596,P01,Corredores,Primera vivienda,75,710000,2025-09-08,,,,perdido,,,sin respuesta
+L-00596,C-00597,P01,Sala de ventas,Primera vivienda,75,580000,2024-11-25,2024-12-09,,,perdido,,,no continuó
+L-00597,C-00598,P01,Portales inmobiliarios,Primera vivienda,55,430000,2026-07-28,,,,perdido,,,sin respuesta
+L-00598,C-00599,P01,Redes sociales,Inversión / renta,75,780000,2025-08-12,,,,perdido,,,sin respuesta
+L-00599,C-00600,P01,Feria o evento,Inversión / renta,55,600000,2026-10-18,,,,perdido,,,sin respuesta
+L-00600,C-00601,P01,Redes sociales,Cambio de vivienda,75,740000,2026-05-09,,,,perdido,,,sin respuesta
+L-00601,C-00602,P01,Redes sociales,Cambio de vivienda,75,820000,2025-11-29,,,,perdido,,,sin respuesta
+L-00602,C-00603,P01,Sala de ventas,Cambio de vivienda,55,500000,2025-01-31,,,,perdido,,,sin respuesta
+L-00603,C-00604,P01,Redes sociales,Inversión / renta,75,580000,2025-01-27,,,,perdido,,,sin respuesta
+L-00604,C-00605,P01,Referidos,,95,730000,2026-03-15,2026-03-28,,,perdido,,,no continuó
+L-00605,C-00606,P01,Corredores,,75,600000,2026-09-27,2026-10-15,,,perdido,,,no continuó
+L-00606,C-00607,P01,Referidos,Inversión / renta,55,470000,2026-12-21,2026-12-29,,,activo,,,
+L-00607,C-00608,P01,Redes sociales,Inversión / renta,75,560000,2025-02-15,,,,perdido,,,sin respuesta
+L-00608,C-00609,P01,Referidos,Primera vivienda,55,640000,2026-04-07,,,,perdido,,,sin respuesta
+L-00609,C-00610,P01,Redes sociales,Cambio de vivienda,55,490000,2026-11-03,2026-12-03,,,perdido,,,no continuó
+L-00610,C-00611,P01,Feria o evento,Inversión / renta,55,500000,2025-04-15,,,,perdido,,,sin respuesta
+L-00611,C-00612,P01,Publicidad exterior,,55,520000,2026-03-27,,,,perdido,,,sin respuesta
+L-00612,C-00613,P01,Referidos,Primera vivienda,95,740000,2026-11-07,,,,perdido,,,sin respuesta
+L-00613,C-00614,P01,Redes sociales,Primera vivienda,75,790000,2024-10-15,,,,perdido,,,sin respuesta
+L-00614,C-00615,P01,Portales inmobiliarios,Cambio de vivienda,55,480000,2026-02-01,,,,perdido,,,sin respuesta
+L-00615,C-00616,P01,Redes sociales,Primera vivienda,95,930000,2026-09-23,2026-10-14,,,perdido,,,no continuó
+L-00616,C-00617,P01,Feria o evento,Cambio de vivienda,75,770000,2025-11-03,,,,perdido,,,sin respuesta
+L-00617,C-00618,P01,Sala de ventas,Primera vivienda,95,950000,2024-07-21,2024-07-25,,,perdido,,,no continuó
+L-00618,C-00619,P01,Publicidad exterior,Inversión / renta,55,580000,2026-03-26,2026-05-01,,,perdido,,,no continuó
+L-00619,C-00620,P01,Feria o evento,Cambio de vivienda,55,550000,2026-10-16,2026-11-06,,,perdido,,,no continuó
+L-00620,C-00621,P01,Corredores,,75,700000,2026-10-19,,,,perdido,,,sin respuesta
+L-00621,C-00622,P01,Redes sociales,Cambio de vivienda,55,420000,2026-05-29,2026-06-28,2026-07-06,,perdido,,,reserva cancelada
+L-00622,C-00623,P01,Corredores,Inversión / renta,55,590000,2025-03-14,,,,perdido,,,sin respuesta
+L-00623,C-00624,P01,Redes sociales,Primera vivienda,95,1000000,2025-08-30,,,,perdido,,,sin respuesta
+L-00624,C-00625,P01,Feria o evento,Primera vivienda,95,1100000,2025-06-21,,,,perdido,,,sin respuesta
+L-00625,C-00626,P01,Portales inmobiliarios,Inversión / renta,75,830000,2024-10-17,,,,perdido,,,sin respuesta
+L-00626,C-00627,P01,Corredores,Inversión / renta,55,420000,2025-04-22,2025-05-03,,,perdido,,,no continuó
+L-00627,C-00628,P01,Corredores,Primera vivienda,75,650000,2026-05-30,,,,perdido,,,sin respuesta
+L-00628,C-00629,P01,Sala de ventas,Primera vivienda,55,500000,2025-10-27,,,,perdido,,,sin respuesta
+L-00629,C-00630,P01,Redes sociales,Primera vivienda,95,720000,2026-11-10,2026-11-19,,,perdido,,,no continuó
+L-00630,C-00631,P01,Redes sociales,Inversión / renta,75,700000,2026-01-16,,,,perdido,,,sin respuesta
+L-00631,C-00632,P01,Redes sociales,Primera vivienda,75,810000,2025-09-29,2025-10-22,2025-11-02,,perdido,,,reserva cancelada
+L-00632,C-00633,P01,Portales inmobiliarios,Primera vivienda,75,670000,2026-06-07,2026-07-05,,,perdido,,,no continuó
+L-00633,C-00634,P01,Redes sociales,Inversión / renta,95,780000,2026-04-18,,,,perdido,,,sin respuesta
+L-00634,C-00635,P01,Corredores,Inversión / renta,95,930000,2026-12-02,,,,activo,,,
+L-00635,C-00636,P01,Redes sociales,Primera vivienda,75,790000,2026-08-13,,,,perdido,,,sin respuesta
+L-00636,C-00637,P01,Sala de ventas,Inversión / renta,55,500000,2025-06-28,,,,perdido,,,sin respuesta
+L-00637,C-00638,P01,Referidos,Primera vivienda,75,660000,2026-04-16,2026-04-27,,,perdido,,,no continuó
+L-00638,C-00639,P01,Portales inmobiliarios,Primera vivienda,95,770000,2025-07-13,,,,perdido,,,sin respuesta
+L-00639,C-00640,P01,Portales inmobiliarios,Cambio de vivienda,75,660000,2026-12-21,,,,activo,,,
+L-00640,C-00641,P01,Redes sociales,Primera vivienda,95,830000,2024-12-03,2024-12-17,,,perdido,,,no continuó
+L-00641,C-00642,P01,Publicidad exterior,Cambio de vivienda,55,440000,2025-04-16,,,,perdido,,,sin respuesta
+L-00642,C-00643,P01,Redes sociales,Inversión / renta,75,740000,2026-12-25,,,,activo,,,
+L-00643,C-00644,P01,Referidos,Primera vivienda,75,770000,2026-07-12,,,,perdido,,,sin respuesta
+L-00644,C-00645,P01,Redes sociales,Primera vivienda,95,800000,2026-06-28,,,,perdido,,,sin respuesta
+L-00645,C-00646,P01,Redes sociales,Cambio de vivienda,55,450000,2025-10-05,2025-11-07,2025-11-30,,perdido,,,reserva cancelada
+L-00646,C-00647,P01,Corredores,Cambio de vivienda,95,880000,2024-09-28,2024-09-30,,,perdido,,,no continuó
+L-00647,C-00648,P01,Sala de ventas,Inversión / renta,95,890000,2024-11-10,2024-11-14,,,perdido,,,no continuó
+L-00648,C-00649,P01,Feria o evento,Primera vivienda,55,440000,2026-01-10,,,,perdido,,,sin respuesta
+L-00649,C-00650,P01,Portales inmobiliarios,Cambio de vivienda,75,820000,2025-05-25,2025-06-07,,,perdido,,,no continuó
+L-00650,C-00651,P01,Redes sociales,Cambio de vivienda,75,550000,2024-11-17,2024-12-24,,,perdido,,,no continuó
+L-00651,C-00652,P01,Portales inmobiliarios,Primera vivienda,55,630000,2025-12-13,,,,perdido,,,sin respuesta
+L-00652,C-00653,P01,Portales inmobiliarios,Primera vivienda,55,600000,2025-05-04,,,,perdido,,,sin respuesta
+L-00653,C-00654,P01,Publicidad exterior,,95,1030000,2026-04-17,2026-05-23,,,perdido,,,no continuó
+L-00654,C-00655,P01,Redes sociales,Inversión / renta,75,860000,2026-07-14,2026-07-22,,,perdido,,,no continuó
+L-00655,C-00656,P01,Redes sociales,Primera vivienda,55,490000,2024-10-28,,,,perdido,,,sin respuesta
+L-00656,C-00657,P01,Feria o evento,Primera vivienda,75,630000,2025-07-30,,,,perdido,,,sin respuesta
+L-00657,C-00658,P01,Redes sociales,Primera vivienda,95,1070000,2025-10-02,,,,perdido,,,sin respuesta
+L-00658,C-00659,P01,Feria o evento,Primera vivienda,95,710000,2026-12-14,,,,activo,,,
+L-00659,C-00660,P01,Redes sociales,Inversión / renta,55,530000,2026-08-05,,,,perdido,,,sin respuesta
+L-00660,C-00661,P01,Redes sociales,Inversión / renta,55,630000,2026-04-25,,,,perdido,,,sin respuesta
+L-00661,C-00662,P01,Publicidad exterior,Inversión / renta,95,770000,2025-11-12,,,,perdido,,,sin respuesta
+L-00662,C-00663,P01,Publicidad exterior,Primera vivienda,55,590000,2025-03-21,,,,perdido,,,sin respuesta
+L-00663,C-00664,P01,Sala de ventas,Primera vivienda,95,840000,2026-06-17,,,,perdido,,,sin respuesta
+L-00664,C-00665,P01,Corredores,Primera vivienda,95,950000,2026-11-14,2026-12-02,,,perdido,,,no continuó
+L-00665,C-00666,P01,Publicidad exterior,Primera vivienda,55,620000,2026-06-17,,,,perdido,,,sin respuesta
+L-00666,C-00667,P01,Redes sociales,Cambio de vivienda,75,730000,2025-04-15,2025-05-01,,,perdido,,,no continuó
+L-00667,C-00668,P01,Redes sociales,Inversión / renta,95,1000000,2024-12-30,,,,perdido,,,sin respuesta
+L-00668,C-00669,P01,Feria o evento,Primera vivienda,75,770000,2025-06-11,,,,perdido,,,sin respuesta
+L-00669,C-00670,P01,Corredores,Inversión / renta,55,580000,2026-12-09,,,,activo,,,
+L-00670,C-00671,P01,Redes sociales,,75,830000,2026-06-02,,,,perdido,,,sin respuesta
+L-00671,C-00672,P01,Redes sociales,Primera vivienda,75,830000,2026-06-19,,,,perdido,,,sin respuesta
+L-00672,C-00673,P01,Redes sociales,Cambio de vivienda,75,770000,2025-01-03,,,,perdido,,,sin respuesta
+L-00673,C-00674,P01,Portales inmobiliarios,Cambio de vivienda,55,490000,2025-07-16,,,,perdido,,,sin respuesta
+L-00674,C-00675,P01,Redes sociales,Primera vivienda,75,770000,2025-10-06,,,,perdido,,,sin respuesta
+L-00675,C-00676,P01,Portales inmobiliarios,Inversión / renta,55,410000,2025-09-16,,,,perdido,,,sin respuesta
+L-00676,C-00677,P01,Sala de ventas,Primera vivienda,55,580000,2025-03-27,2025-03-31,,,perdido,,,no continuó
+L-00677,C-00678,P01,Redes sociales,Primera vivienda,55,470000,2025-05-30,,,,perdido,,,sin respuesta
+L-00678,C-00679,P01,Portales inmobiliarios,Primera vivienda,55,490000,2026-11-15,,,,activo,,,
+L-00679,C-00680,P01,Referidos,Primera vivienda,95,920000,2025-12-09,,,,perdido,,,sin respuesta
+L-00680,C-00681,P01,Referidos,Cambio de vivienda,75,650000,2025-02-10,,,,perdido,,,sin respuesta
+L-00681,C-00682,P01,Sala de ventas,Primera vivienda,75,570000,2026-12-25,,,,activo,,,
+L-00682,C-00683,P01,Redes sociales,Primera vivienda,55,500000,2025-03-06,2025-03-31,,,perdido,,,no continuó
+L-00683,C-00684,P01,Redes sociales,Primera vivienda,75,660000,2026-09-01,,,,perdido,,,sin respuesta
+L-00684,C-00685,P01,Redes sociales,,75,590000,2024-08-03,,,,perdido,,,sin respuesta
+L-00685,C-00686,P01,Referidos,,75,700000,2025-11-07,2025-11-25,,,perdido,,,no continuó
+L-00686,C-00687,P01,Redes sociales,Primera vivienda,55,570000,2026-07-12,,,,perdido,,,sin respuesta
+L-00687,C-00688,P01,Portales inmobiliarios,Inversión / renta,95,750000,2026-06-19,,,,perdido,,,sin respuesta
+L-00688,C-00689,P01,Redes sociales,Primera vivienda,55,620000,2025-05-06,2025-05-31,,,perdido,,,no continuó
+L-00689,C-00690,P01,Redes sociales,Primera vivienda,95,770000,2025-05-14,2025-06-05,,,perdido,,,no continuó
+L-00690,C-00691,P01,Portales inmobiliarios,,55,590000,2025-08-19,,,,perdido,,,sin respuesta
+L-00691,C-00692,P01,Portales inmobiliarios,Inversión / renta,55,460000,2026-08-29,2026-09-29,,,perdido,,,no continuó
+L-00692,C-00693,P01,Publicidad exterior,Cambio de vivienda,95,790000,2026-10-03,2026-11-02,,,perdido,,,no continuó
+L-00693,C-00694,P01,Referidos,Primera vivienda,95,1000000,2024-10-19,2024-11-01,,,perdido,,,no continuó
+L-00694,C-00695,P01,Corredores,Cambio de vivienda,75,760000,2025-12-18,,,,perdido,,,sin respuesta
+L-00695,C-00696,P01,Publicidad exterior,Primera vivienda,55,420000,2026-02-21,,,,perdido,,,sin respuesta
+L-00696,C-00697,P01,Redes sociales,Inversión / renta,55,430000,2025-03-19,,,,perdido,,,sin respuesta
+L-00697,C-00698,P01,Portales inmobiliarios,Primera vivienda,95,1090000,2026-07-24,,,,perdido,,,sin respuesta
+L-00698,C-00699,P01,Redes sociales,Primera vivienda,55,460000,2025-07-13,,,,perdido,,,sin respuesta
+L-00699,C-00700,P01,Portales inmobiliarios,,75,660000,2024-07-11,,,,perdido,,,sin respuesta
+L-00700,C-00701,P01,Portales inmobiliarios,Primera vivienda,55,640000,2025-03-30,,,,perdido,,,sin respuesta
+L-00701,C-00702,P01,Redes sociales,Cambio de vivienda,55,490000,2025-04-12,,,,perdido,,,sin respuesta
+L-00702,C-00703,P01,Sala de ventas,Primera vivienda,95,930000,2025-10-01,2025-10-03,,,perdido,,,no continuó
+L-00703,C-00704,P01,Corredores,Inversión / renta,95,730000,2025-01-24,,,,perdido,,,sin respuesta
+L-00704,C-00705,P01,Redes sociales,Primera vivienda,95,740000,2025-01-15,2025-01-29,,,perdido,,,no continuó
+L-00705,C-00706,P01,Redes sociales,Cambio de vivienda,55,550000,2025-03-13,,,,perdido,,,sin respuesta
+L-00706,C-00707,P01,Referidos,Primera vivienda,75,880000,2026-03-19,,,,perdido,,,sin respuesta
+L-00707,C-00708,P01,Referidos,Primera vivienda,55,520000,2025-10-27,2025-11-10,,,perdido,,,no continuó
+L-00708,C-00709,P01,Redes sociales,Inversión / renta,55,500000,2026-02-16,,,,perdido,,,sin respuesta
+L-00709,C-00710,P01,Corredores,Primera vivienda,55,590000,2025-01-06,2025-01-09,,,perdido,,,no continuó
+L-00710,C-00711,P01,Publicidad exterior,,75,840000,2025-10-28,,,,perdido,,,sin respuesta
+L-00711,C-00712,P01,Sala de ventas,Primera vivienda,55,440000,2026-11-24,,,,activo,,,
+L-00712,C-00713,P01,Redes sociales,Primera vivienda,55,480000,2026-03-18,,,,perdido,,,sin respuesta
+L-00713,C-00714,P01,Corredores,Primera vivienda,75,760000,2026-10-09,,,,perdido,,,sin respuesta
+L-00714,C-00715,P01,Corredores,Primera vivienda,95,850000,2026-08-06,2026-08-26,,,perdido,,,no continuó
+L-00715,C-00716,P01,Publicidad exterior,Inversión / renta,55,450000,2025-01-28,,,,perdido,,,sin respuesta
+L-00716,C-00717,P01,Feria o evento,Primera vivienda,55,460000,2025-06-06,2025-06-08,,,perdido,,,no continuó
+L-00717,C-00718,P01,Redes sociales,Inversión / renta,75,700000,2025-12-24,2026-01-16,2026-02-10,,perdido,,,reserva cancelada
+L-00718,C-00719,P01,Publicidad exterior,,75,730000,2026-09-04,2026-10-13,,,perdido,,,no continuó
+L-00719,C-00720,P02,Redes sociales,Primera vivienda,55,450000,2026-01-10,,,,perdido,,,sin respuesta
+L-00720,C-00721,P02,Redes sociales,,55,350000,2026-01-04,2026-02-05,,,perdido,,,no continuó
+L-00721,C-00722,P02,Redes sociales,Cambio de vivienda,95,700000,2025-12-23,,,,perdido,,,sin respuesta
+L-00722,C-00723,P02,Portales inmobiliarios,Primera vivienda,95,780000,2025-12-28,2026-01-19,,,perdido,,,no continuó
+L-00723,C-00724,P02,Redes sociales,Primera vivienda,95,670000,2026-10-18,2026-11-29,,,perdido,,,no continuó
+L-00724,C-00725,P02,Referidos,Primera vivienda,95,850000,2026-07-05,2026-07-19,,,perdido,,,no continuó
+L-00725,C-00726,P02,Feria o evento,Cambio de vivienda,75,540000,2026-04-13,,,,perdido,,,sin respuesta
+L-00726,C-00727,P02,Redes sociales,Inversión / renta,55,420000,2025-12-21,,,,perdido,,,sin respuesta
+L-00727,C-00728,P02,Redes sociales,Primera vivienda,75,730000,2026-11-16,2026-12-05,,,activo,,,
+L-00728,C-00729,P02,Publicidad exterior,Cambio de vivienda,75,630000,2025-09-22,,,,perdido,,,sin respuesta
+L-00729,C-00730,P02,Corredores,Cambio de vivienda,55,400000,2026-12-21,,,,activo,,,
+L-00730,C-00731,P02,Portales inmobiliarios,Primera vivienda,55,530000,2025-02-11,,,,perdido,,,sin respuesta
+L-00731,C-00732,P02,Referidos,Cambio de vivienda,75,730000,2026-02-25,,,,perdido,,,sin respuesta
+L-00732,C-00733,P02,Sala de ventas,Inversión / renta,95,890000,2026-11-28,2026-12-10,,,activo,,,
+L-00733,C-00734,P02,Corredores,Inversión / renta,75,540000,2025-06-10,,,,perdido,,,sin respuesta
+L-00734,C-00735,P02,Portales inmobiliarios,Primera vivienda,95,850000,2026-06-04,,,,perdido,,,sin respuesta
+L-00735,C-00736,P02,Corredores,Primera vivienda,55,500000,2024-11-04,,,,perdido,,,sin respuesta
+L-00736,C-00737,P02,Corredores,Primera vivienda,55,360000,2025-11-21,,,,perdido,,,sin respuesta
+L-00737,C-00738,P02,Publicidad exterior,Inversión / renta,55,370000,2025-12-09,,,,perdido,,,sin respuesta
+L-00738,C-00739,P02,Corredores,Inversión / renta,55,410000,2026-03-11,,,,perdido,,,sin respuesta
+L-00739,C-00740,P02,Corredores,Inversión / renta,75,600000,2026-11-06,,,,perdido,,,sin respuesta
+L-00740,C-00741,P02,Portales inmobiliarios,Inversión / renta,75,660000,2025-09-19,,,,perdido,,,sin respuesta
+L-00741,C-00742,P02,Redes sociales,Inversión / renta,75,670000,2026-11-23,,,,activo,,,
+L-00742,C-00743,P02,Portales inmobiliarios,Inversión / renta,95,630000,2025-06-17,,,,perdido,,,sin respuesta
+L-00743,C-00744,P02,Referidos,Primera vivienda,75,590000,2025-11-16,,,,perdido,,,sin respuesta
+L-00744,C-00745,P02,Publicidad exterior,Primera vivienda,55,460000,2025-07-01,2025-07-26,,,perdido,,,no continuó
+L-00745,C-00746,P02,Redes sociales,Primera vivienda,75,620000,2025-09-22,,,,perdido,,,sin respuesta
+L-00746,C-00747,P02,Referidos,Primera vivienda,95,630000,2026-10-19,,,,perdido,,,sin respuesta
+L-00747,C-00748,P02,Portales inmobiliarios,Cambio de vivienda,75,630000,2026-11-11,,,,perdido,,,sin respuesta
+L-00748,C-00749,P02,Redes sociales,Inversión / renta,75,610000,2026-05-08,,,,perdido,,,sin respuesta
+L-00749,C-00750,P02,Sala de ventas,Primera vivienda,75,570000,2026-11-17,,,,activo,,,
+L-00750,C-00751,P02,Redes sociales,Primera vivienda,75,470000,2026-09-29,2026-10-29,2026-11-03,,perdido,,,reserva cancelada
+L-00751,C-00752,P02,Corredores,,95,870000,2025-11-15,,,,perdido,,,sin respuesta
+L-00752,C-00753,P02,Referidos,Inversión / renta,55,530000,2026-01-02,,,,perdido,,,sin respuesta
+L-00753,C-00754,P02,Redes sociales,Primera vivienda,75,690000,2026-01-07,,,,perdido,,,sin respuesta
+L-00754,C-00755,P02,Redes sociales,Primera vivienda,95,870000,2026-05-14,,,,perdido,,,sin respuesta
+L-00755,C-00756,P02,Redes sociales,Primera vivienda,55,380000,2026-01-30,2026-03-01,,,perdido,,,no continuó
+L-00756,C-00757,P02,Corredores,,75,680000,2026-12-07,,,,activo,,,
+L-00757,C-00758,P02,Referidos,Inversión / renta,55,470000,2026-09-29,,,,perdido,,,sin respuesta
+L-00758,C-00759,P02,Feria o evento,Primera vivienda,55,510000,2026-04-24,,,,perdido,,,sin respuesta
+L-00759,C-00760,P02,Feria o evento,Primera vivienda,95,790000,2025-05-02,,,,perdido,,,sin respuesta
+L-00760,C-00761,P02,Redes sociales,Primera vivienda,55,430000,2025-12-14,,,,perdido,,,sin respuesta
+L-00761,C-00762,P02,Referidos,Inversión / renta,55,390000,2026-08-09,,,,perdido,,,sin respuesta
+L-00762,C-00763,P02,Corredores,,55,430000,2026-04-28,,,,perdido,,,sin respuesta
+L-00763,C-00764,P02,Corredores,,95,590000,2025-08-17,,,,perdido,,,sin respuesta
+L-00764,C-00765,P02,Feria o evento,Inversión / renta,95,790000,2026-10-16,,,,perdido,,,sin respuesta
+L-00765,C-00766,P02,Redes sociales,Primera vivienda,55,390000,2025-11-16,,,,perdido,,,sin respuesta
+L-00766,C-00767,P02,Portales inmobiliarios,Primera vivienda,55,400000,2026-09-12,,,,perdido,,,sin respuesta
+L-00767,C-00768,P02,Publicidad exterior,,55,400000,2026-11-21,,,,activo,,,
+L-00768,C-00769,P02,Feria o evento,,75,520000,2026-06-30,2026-07-14,,,perdido,,,no continuó
+L-00769,C-00770,P02,Redes sociales,Inversión / renta,75,640000,2026-08-28,,,,perdido,,,sin respuesta
+L-00770,C-00771,P02,Redes sociales,Inversión / renta,55,410000,2026-08-08,,,,perdido,,,sin respuesta
+L-00771,C-00772,P02,Corredores,Primera vivienda,55,500000,2026-01-03,,,,perdido,,,sin respuesta
+L-00772,C-00773,P02,Portales inmobiliarios,Primera vivienda,55,400000,2026-09-21,,,,perdido,,,sin respuesta
+L-00773,C-00774,P02,Referidos,Inversión / renta,95,930000,2026-11-20,2026-12-07,,,activo,,,
+L-00774,C-00775,P02,Corredores,Cambio de vivienda,55,380000,2026-01-18,,,,perdido,,,sin respuesta
+L-00775,C-00776,P02,Redes sociales,Primera vivienda,75,590000,2026-06-05,2026-07-15,,,perdido,,,no continuó
+L-00776,C-00777,P02,Referidos,Primera vivienda,95,710000,2026-10-15,,,,perdido,,,sin respuesta
+L-00777,C-00778,P02,Publicidad exterior,Inversión / renta,75,540000,2026-10-22,2026-11-10,,,perdido,,,no continuó
+L-00778,C-00779,P02,Referidos,Primera vivienda,55,460000,2025-11-24,2025-12-01,,,perdido,,,no continuó
+L-00779,C-00780,P02,Publicidad exterior,Inversión / renta,75,700000,2025-11-06,,,,perdido,,,sin respuesta
+L-00780,C-00781,P02,Publicidad exterior,Cambio de vivienda,55,530000,2025-09-03,,,,perdido,,,sin respuesta
+L-00781,C-00782,P02,Sala de ventas,Primera vivienda,55,530000,2026-07-06,,,,perdido,,,sin respuesta
+L-00782,C-00783,P02,Redes sociales,Cambio de vivienda,55,420000,2025-05-16,,,,perdido,,,sin respuesta
+L-00783,C-00784,P02,Redes sociales,Primera vivienda,75,630000,2025-09-04,,,,perdido,,,sin respuesta
+L-00784,C-00785,P02,Redes sociales,Cambio de vivienda,75,730000,2026-02-15,2026-03-13,2026-04-10,,perdido,,,reserva cancelada
+L-00785,C-00786,P02,Redes sociales,,95,740000,2026-02-19,,,,perdido,,,sin respuesta
+L-00786,C-00787,P02,Publicidad exterior,Cambio de vivienda,95,680000,2025-12-15,,,,perdido,,,sin respuesta
+L-00787,C-00788,P02,Redes sociales,Primera vivienda,95,820000,2026-11-12,,,,perdido,,,sin respuesta
+L-00788,C-00789,P02,Publicidad exterior,Inversión / renta,95,860000,2026-01-11,2026-01-26,,,perdido,,,no continuó
+L-00789,C-00790,P02,Corredores,Cambio de vivienda,95,680000,2025-01-05,2025-01-24,,,perdido,,,no continuó
+L-00790,C-00791,P02,Redes sociales,Inversión / renta,75,600000,2026-08-13,,,,perdido,,,sin respuesta
+L-00791,C-00792,P02,Referidos,Primera vivienda,55,340000,2026-01-19,,,,perdido,,,sin respuesta
+L-00792,C-00793,P02,Referidos,Cambio de vivienda,55,470000,2026-10-22,,,,perdido,,,sin respuesta
+L-00793,C-00794,P02,Referidos,Cambio de vivienda,75,600000,2024-11-04,,,,perdido,,,sin respuesta
+L-00794,C-00795,P02,Feria o evento,Cambio de vivienda,55,500000,2025-08-16,2025-09-04,,,perdido,,,no continuó
+L-00795,C-00796,P02,Feria o evento,Primera vivienda,75,520000,2026-02-04,,,,perdido,,,sin respuesta
+L-00796,C-00797,P02,Publicidad exterior,Primera vivienda,75,540000,2026-10-05,,,,perdido,,,sin respuesta
+L-00797,C-00798,P02,Redes sociales,Primera vivienda,75,500000,2025-04-24,,,,perdido,,,sin respuesta
+L-00798,C-00799,P02,Publicidad exterior,Cambio de vivienda,55,450000,2025-07-11,,,,perdido,,,sin respuesta
+L-00799,C-00800,P02,Portales inmobiliarios,Primera vivienda,75,560000,2026-02-05,,,,perdido,,,sin respuesta
+L-00800,C-00801,P02,Redes sociales,Cambio de vivienda,55,480000,2026-10-19,,,,perdido,,,sin respuesta
+L-00801,C-00802,P02,Redes sociales,Inversión / renta,55,380000,2024-12-04,2024-12-30,,,perdido,,,no continuó
+L-00802,C-00803,P02,Sala de ventas,Cambio de vivienda,55,450000,2025-08-05,,,,perdido,,,sin respuesta
+L-00803,C-00804,P02,Feria o evento,Primera vivienda,55,510000,2026-05-23,2026-05-25,,,perdido,,,no continuó
+L-00804,C-00805,P02,Redes sociales,Inversión / renta,95,620000,2026-12-02,,,,activo,,,
+L-00805,C-00806,P02,Feria o evento,Cambio de vivienda,95,900000,2026-07-17,2026-07-24,,,perdido,,,no continuó
+L-00806,C-00807,P02,Corredores,Primera vivienda,55,370000,2026-06-08,,,,perdido,,,sin respuesta
+L-00807,C-00808,P02,Redes sociales,,75,700000,2026-01-28,2026-02-23,,,perdido,,,no continuó
+L-00808,C-00809,P02,Sala de ventas,,55,520000,2025-10-29,2025-11-03,,,perdido,,,no continuó
+L-00809,C-00810,P02,Portales inmobiliarios,Primera vivienda,95,750000,2026-07-14,,,,perdido,,,sin respuesta
+L-00810,C-00811,P02,Sala de ventas,Primera vivienda,55,480000,2025-11-15,2025-11-21,,,perdido,,,no continuó
+L-00811,C-00812,P02,Publicidad exterior,Inversión / renta,55,440000,2025-07-12,,,,perdido,,,sin respuesta
+L-00812,C-00813,P02,Publicidad exterior,Primera vivienda,95,880000,2026-08-15,,,,perdido,,,sin respuesta
+L-00813,C-00814,P02,Feria o evento,Primera vivienda,75,490000,2025-09-27,,,,perdido,,,sin respuesta
+L-00814,C-00815,P02,Feria o evento,Inversión / renta,95,730000,2026-08-23,,,,perdido,,,sin respuesta
+L-00815,C-00816,P02,Redes sociales,Primera vivienda,55,380000,2026-01-30,,,,perdido,,,sin respuesta
+L-00816,C-00817,P02,Portales inmobiliarios,Cambio de vivienda,75,690000,2026-10-06,,,,perdido,,,sin respuesta
+L-00817,C-00818,P02,Portales inmobiliarios,Primera vivienda,55,540000,2026-10-24,,,,perdido,,,sin respuesta
+L-00818,C-00819,P02,Redes sociales,Cambio de vivienda,75,570000,2025-06-08,,,,perdido,,,sin respuesta
+L-00819,C-00820,P02,Portales inmobiliarios,Cambio de vivienda,75,580000,2025-12-01,,,,perdido,,,sin respuesta
+L-00820,C-00821,P02,Portales inmobiliarios,Primera vivienda,75,640000,2025-05-23,,,,perdido,,,sin respuesta
+L-00821,C-00822,P02,Corredores,Cambio de vivienda,75,490000,2025-06-03,2025-06-24,,,perdido,,,no continuó
+L-00822,C-00823,P02,Sala de ventas,Primera vivienda,75,610000,2025-02-19,2025-02-23,,,perdido,,,no continuó
+L-00823,C-00824,P02,Referidos,Inversión / renta,55,380000,2025-02-28,2025-03-10,,,perdido,,,no continuó
+L-00824,C-00825,P02,Redes sociales,Cambio de vivienda,55,410000,2026-10-03,2026-10-12,2026-10-20,,perdido,,,reserva cancelada
+L-00825,C-00826,P02,Feria o evento,Inversión / renta,55,410000,2026-06-22,2026-06-26,,,perdido,,,no continuó
+L-00826,C-00827,P02,Referidos,Primera vivienda,95,620000,2025-05-19,,,,perdido,,,sin respuesta
+L-00827,C-00828,P02,Sala de ventas,Inversión / renta,55,490000,2026-06-10,2026-06-12,,,perdido,,,no continuó
+L-00828,C-00829,P02,Referidos,Cambio de vivienda,75,560000,2026-08-27,,,,perdido,,,sin respuesta
+L-00829,C-00830,P02,Redes sociales,Primera vivienda,55,460000,2026-03-10,,,,perdido,,,sin respuesta
+L-00830,C-00831,P02,Redes sociales,Inversión / renta,95,760000,2025-11-13,,,,perdido,,,sin respuesta
+L-00831,C-00832,P02,Referidos,Cambio de vivienda,55,450000,2026-09-30,2026-10-11,,,perdido,,,no continuó
+L-00832,C-00833,P02,Redes sociales,Inversión / renta,75,610000,2026-04-12,,,,perdido,,,sin respuesta
+L-00833,C-00834,P02,Portales inmobiliarios,Primera vivienda,55,460000,2026-07-29,,,,perdido,,,sin respuesta
+L-00834,C-00835,P02,Redes sociales,Cambio de vivienda,95,810000,2026-09-01,2026-09-22,,,perdido,,,no continuó
+L-00835,C-00836,P02,Referidos,Primera vivienda,75,630000,2025-07-14,,,,perdido,,,sin respuesta
+L-00836,C-00837,P02,Redes sociales,Primera vivienda,75,600000,2025-06-09,,,,perdido,,,sin respuesta
+L-00837,C-00838,P02,Redes sociales,Primera vivienda,95,790000,2025-06-30,,,,perdido,,,sin respuesta
+L-00838,C-00839,P02,Portales inmobiliarios,Primera vivienda,75,500000,2026-11-05,,,,perdido,,,sin respuesta
+L-00839,C-00840,P02,Referidos,Primera vivienda,55,350000,2024-10-29,2024-11-15,,,perdido,,,no continuó
+L-00840,C-00841,P02,Portales inmobiliarios,Primera vivienda,55,390000,2025-02-09,,,,perdido,,,sin respuesta
+L-00841,C-00842,P02,Redes sociales,Primera vivienda,75,650000,2026-09-11,,,,perdido,,,sin respuesta
+L-00842,C-00843,P02,Redes sociales,Inversión / renta,75,650000,2026-01-08,,,,perdido,,,sin respuesta
+L-00843,C-00844,P02,Corredores,,75,480000,2025-05-19,,,,perdido,,,sin respuesta
+L-00844,C-00845,P02,Redes sociales,Primera vivienda,55,430000,2025-05-13,,,,perdido,,,sin respuesta
+L-00845,C-00846,P02,Redes sociales,Primera vivienda,75,580000,2026-09-05,,,,perdido,,,sin respuesta
+L-00846,C-00847,P02,Feria o evento,Inversión / renta,55,430000,2025-05-09,2025-05-11,,,perdido,,,no continuó
+L-00847,C-00848,P02,Redes sociales,Primera vivienda,55,390000,2025-07-15,,,,perdido,,,sin respuesta
+L-00848,C-00849,P02,Redes sociales,Primera vivienda,75,530000,2025-06-21,,,,perdido,,,sin respuesta
+L-00849,C-00850,P02,Redes sociales,Primera vivienda,55,510000,2024-11-04,,,,perdido,,,sin respuesta
+L-00850,C-00851,P02,Publicidad exterior,,55,410000,2025-09-14,,,,perdido,,,sin respuesta
+L-00851,C-00852,P02,Feria o evento,Inversión / renta,95,620000,2026-04-05,,,,perdido,,,sin respuesta
+L-00852,C-00853,P02,Corredores,Cambio de vivienda,75,650000,2025-07-29,2025-08-20,,,perdido,,,no continuó
+L-00853,C-00854,P02,Corredores,,55,480000,2024-11-28,,,,perdido,,,sin respuesta
+L-00854,C-00855,P02,Portales inmobiliarios,Primera vivienda,75,650000,2025-03-13,,,,perdido,,,sin respuesta
+L-00855,C-00856,P02,Portales inmobiliarios,Inversión / renta,75,520000,2026-04-29,2026-05-19,2026-05-26,,perdido,,,reserva cancelada
+L-00856,C-00857,P02,Feria o evento,Primera vivienda,75,500000,2026-08-09,,,,perdido,,,sin respuesta
+L-00857,C-00858,P02,Feria o evento,Inversión / renta,75,660000,2025-09-09,,,,perdido,,,sin respuesta
+L-00858,C-00859,P02,Portales inmobiliarios,Inversión / renta,55,430000,2025-10-06,2025-10-12,,,perdido,,,no continuó
+L-00859,C-00860,P02,Referidos,,95,910000,2026-09-02,2026-09-14,,,perdido,,,no continuó
+L-00860,C-00861,P02,Portales inmobiliarios,Primera vivienda,55,370000,2025-10-21,,,,perdido,,,sin respuesta
+L-00861,C-00862,P02,Referidos,Primera vivienda,55,360000,2026-08-11,2026-08-14,2026-08-15,,perdido,,,reserva cancelada
+L-00862,C-00863,P02,Publicidad exterior,Inversión / renta,75,700000,2026-03-13,,,,perdido,,,sin respuesta
+L-00863,C-00864,P02,Redes sociales,Cambio de vivienda,95,830000,2026-12-22,,,,activo,,,
+L-00864,C-00865,P02,Referidos,Cambio de vivienda,55,410000,2025-07-21,2025-07-27,,,perdido,,,no continuó
+L-00865,C-00866,P02,Publicidad exterior,Inversión / renta,55,490000,2026-10-29,,,,perdido,,,sin respuesta
+L-00866,C-00867,P02,Portales inmobiliarios,Primera vivienda,95,750000,2025-10-10,,,,perdido,,,sin respuesta
+L-00867,C-00868,P02,Publicidad exterior,Primera vivienda,75,740000,2025-07-18,,,,perdido,,,sin respuesta
+L-00868,C-00869,P02,Referidos,Primera vivienda,75,680000,2025-08-10,2025-08-26,,,perdido,,,no continuó
+L-00869,C-00870,P02,Referidos,Primera vivienda,75,500000,2025-07-23,,,,perdido,,,sin respuesta
+L-00870,C-00871,P02,Referidos,,55,540000,2026-08-01,,,,perdido,,,sin respuesta
+L-00871,C-00872,P02,Feria o evento,Inversión / renta,75,490000,2026-01-08,,,,perdido,,,sin respuesta
+L-00872,C-00873,P02,Sala de ventas,Primera vivienda,95,700000,2025-07-09,2025-07-22,,,perdido,,,no continuó
+L-00873,C-00874,P02,Portales inmobiliarios,Primera vivienda,95,900000,2025-10-26,,,,perdido,,,sin respuesta
+L-00874,C-00875,P02,Redes sociales,Primera vivienda,75,670000,2026-04-05,,,,perdido,,,sin respuesta
+L-00875,C-00876,P02,Feria o evento,,75,540000,2025-01-06,,,,perdido,,,sin respuesta
+L-00876,C-00877,P02,Publicidad exterior,Cambio de vivienda,75,560000,2026-10-10,,,,perdido,,,sin respuesta
+L-00877,C-00878,P02,Portales inmobiliarios,Cambio de vivienda,55,480000,2026-01-18,2026-02-23,2026-03-13,,perdido,,,reserva cancelada
+L-00878,C-00879,P02,Referidos,Cambio de vivienda,75,500000,2024-11-03,2024-11-10,,,perdido,,,no continuó
+L-00879,C-00880,P02,Sala de ventas,Primera vivienda,75,640000,2025-09-29,2025-10-06,,,perdido,,,no continuó
+L-00880,C-00881,P02,Redes sociales,Cambio de vivienda,55,380000,2026-03-06,,,,perdido,,,sin respuesta
+L-00881,C-00882,P02,Redes sociales,Inversión / renta,55,500000,2026-06-23,,,,perdido,,,sin respuesta
+L-00882,C-00883,P02,Portales inmobiliarios,Cambio de vivienda,55,470000,2026-01-12,,,,perdido,,,sin respuesta
+L-00883,C-00884,P02,Portales inmobiliarios,Primera vivienda,75,600000,2025-10-18,,,,perdido,,,sin respuesta
+L-00884,C-00885,P02,Corredores,Cambio de vivienda,55,460000,2026-12-01,2026-12-10,2026-12-27,,activo,,,
+L-00885,C-00886,P02,Redes sociales,Inversión / renta,55,430000,2025-09-12,,,,perdido,,,sin respuesta
+L-00886,C-00887,P02,Redes sociales,Primera vivienda,95,650000,2024-10-30,,,,perdido,,,sin respuesta
+L-00887,C-00888,P02,Redes sociales,Primera vivienda,55,500000,2026-08-15,,,,perdido,,,sin respuesta
+L-00888,C-00889,P02,Redes sociales,Primera vivienda,95,830000,2026-07-26,,,,perdido,,,sin respuesta
+L-00889,C-00890,P02,Sala de ventas,Inversión / renta,55,370000,2026-10-31,2026-11-12,,,perdido,,,no continuó
+L-00890,C-00891,P02,Redes sociales,Primera vivienda,55,540000,2026-04-04,2026-04-18,2026-04-22,,perdido,,,reserva cancelada
+L-00891,C-00892,P02,Portales inmobiliarios,Cambio de vivienda,55,350000,2026-10-07,,,,perdido,,,sin respuesta
+L-00892,C-00893,P02,Portales inmobiliarios,Primera vivienda,95,810000,2025-01-26,,,,perdido,,,sin respuesta
+L-00893,C-00894,P02,Portales inmobiliarios,Primera vivienda,75,500000,2026-03-10,2026-03-29,2026-04-24,,perdido,,,reserva cancelada
+L-00894,C-00895,P02,Portales inmobiliarios,Primera vivienda,95,820000,2025-02-23,,,,perdido,,,sin respuesta
+L-00895,C-00896,P02,Referidos,Inversión / renta,55,500000,2026-01-06,2026-01-18,,,perdido,,,no continuó
+L-00896,C-00897,P02,Redes sociales,Inversión / renta,95,650000,2025-10-07,,,,perdido,,,sin respuesta
+L-00897,C-00898,P02,Publicidad exterior,Cambio de vivienda,75,720000,2026-12-25,,,,activo,,,
+L-00898,C-00899,P02,Corredores,Primera vivienda,95,920000,2025-12-20,,,,perdido,,,sin respuesta
+L-00899,C-00900,P02,Publicidad exterior,Primera vivienda,55,410000,2026-11-10,2026-12-14,,,perdido,,,no continuó
+L-00900,C-00901,P02,Portales inmobiliarios,Inversión / renta,55,530000,2025-05-26,,,,perdido,,,sin respuesta
+L-00901,C-00902,P02,Sala de ventas,Primera vivienda,75,520000,2026-06-22,2026-07-02,,,perdido,,,no continuó
+L-00902,C-00903,P02,Redes sociales,Primera vivienda,75,690000,2025-04-27,,,,perdido,,,sin respuesta
+L-00903,C-00904,P02,Feria o evento,Primera vivienda,55,450000,2026-07-06,,,,perdido,,,sin respuesta
+L-00904,C-00905,P02,Feria o evento,Cambio de vivienda,75,550000,2024-11-10,2024-11-14,,,perdido,,,no continuó
+L-00905,C-00906,P02,Sala de ventas,Inversión / renta,75,690000,2026-08-31,,,,perdido,,,sin respuesta
+L-00906,C-00907,P02,Corredores,Inversión / renta,75,700000,2025-06-09,,,,perdido,,,sin respuesta
+L-00907,C-00908,P02,Portales inmobiliarios,Primera vivienda,55,530000,2026-09-09,,,,perdido,,,sin respuesta
+L-00908,C-00909,P02,Publicidad exterior,Primera vivienda,95,590000,2026-02-07,,,,perdido,,,sin respuesta
+L-00909,C-00910,P02,Redes sociales,Primera vivienda,55,410000,2026-12-09,,,,activo,,,
+L-00910,C-00911,P02,Portales inmobiliarios,Cambio de vivienda,55,530000,2025-02-26,,,,perdido,,,sin respuesta
+L-00911,C-00912,P02,Sala de ventas,Primera vivienda,75,620000,2025-08-11,2025-08-23,,,perdido,,,no continuó
+L-00912,C-00913,P02,Portales inmobiliarios,Primera vivienda,55,390000,2026-09-12,,,,perdido,,,sin respuesta
+L-00913,C-00914,P02,Sala de ventas,Inversión / renta,55,490000,2026-11-18,,,,activo,,,
+L-00914,C-00915,P02,Corredores,Primera vivienda,55,510000,2026-11-03,2026-11-24,,,perdido,,,no continuó
+L-00915,C-00916,P02,Feria o evento,Primera vivienda,55,380000,2025-09-26,2025-10-06,,,perdido,,,no continuó
+L-00916,C-00917,P02,Feria o evento,Primera vivienda,75,650000,2024-12-15,,,,perdido,,,sin respuesta
+L-00917,C-00918,P02,Sala de ventas,Primera vivienda,75,680000,2026-04-25,2026-05-02,,,perdido,,,no continuó
+L-00918,C-00919,P02,Corredores,Cambio de vivienda,55,370000,2025-12-24,,,,perdido,,,sin respuesta
+L-00919,C-00920,P02,Portales inmobiliarios,Inversión / renta,75,590000,2025-08-20,,,,perdido,,,sin respuesta
+L-00920,C-00921,P02,Portales inmobiliarios,Cambio de vivienda,55,460000,2026-08-12,,,,perdido,,,sin respuesta
+L-00921,C-00922,P02,Corredores,Inversión / renta,55,390000,2026-07-12,2026-07-30,,,perdido,,,no continuó
+L-00922,C-00923,P02,Corredores,Primera vivienda,55,540000,2026-04-22,,,,perdido,,,sin respuesta
+L-00923,C-00924,P02,Redes sociales,Primera vivienda,75,510000,2026-08-17,,,,perdido,,,sin respuesta
+L-00924,C-00925,P02,Sala de ventas,Primera vivienda,95,880000,2025-05-25,,,,perdido,,,sin respuesta
+L-00925,C-00926,P02,Redes sociales,,75,690000,2025-05-03,,,,perdido,,,sin respuesta
+L-00926,C-00927,P02,Redes sociales,Inversión / renta,55,540000,2024-10-07,2024-10-28,,,perdido,,,no continuó
+L-00927,C-00928,P02,Portales inmobiliarios,Cambio de vivienda,55,540000,2026-09-13,2026-10-02,,,perdido,,,no continuó
+L-00928,C-00929,P02,Redes sociales,Inversión / renta,55,510000,2024-10-20,,,,perdido,,,sin respuesta
+L-00929,C-00930,P02,Feria o evento,Cambio de vivienda,75,590000,2025-10-17,2025-10-26,2025-11-02,,perdido,,,reserva cancelada
+L-00930,C-00931,P02,Corredores,Inversión / renta,95,890000,2025-07-14,,,,perdido,,,sin respuesta
+L-00931,C-00932,P02,Feria o evento,Primera vivienda,55,380000,2026-01-07,,,,perdido,,,sin respuesta
+L-00932,C-00933,P02,Corredores,Primera vivienda,75,520000,2026-12-13,,,,activo,,,
+L-00933,C-00934,P02,Portales inmobiliarios,Cambio de vivienda,55,360000,2026-02-25,,,,perdido,,,sin respuesta
+L-00934,C-00935,P02,Feria o evento,Primera vivienda,95,890000,2026-03-10,,,,perdido,,,sin respuesta
+L-00935,C-00936,P02,Referidos,Cambio de vivienda,75,720000,2026-04-22,,,,perdido,,,sin respuesta
+L-00936,C-00937,P02,Referidos,Primera vivienda,75,660000,2025-07-21,,,,perdido,,,sin respuesta
+L-00937,C-00938,P02,Feria o evento,Primera vivienda,55,480000,2026-05-21,,,,perdido,,,sin respuesta
+L-00938,C-00939,P02,Corredores,Inversión / renta,55,500000,2024-11-23,,,,perdido,,,sin respuesta
+L-00939,C-00940,P02,Sala de ventas,Inversión / renta,55,440000,2026-01-22,,,,perdido,,,sin respuesta
+L-00940,C-00941,P02,Sala de ventas,Primera vivienda,75,570000,2026-12-14,2026-12-25,,,activo,,,
+L-00941,C-00942,P02,Publicidad exterior,Inversión / renta,55,520000,2025-11-24,,,,perdido,,,sin respuesta
+L-00942,C-00943,P02,Corredores,,95,770000,2025-08-30,,,,perdido,,,sin respuesta
+L-00943,C-00944,P02,Sala de ventas,Primera vivienda,75,690000,2026-12-28,,,,activo,,,
+L-00944,C-00945,P02,Publicidad exterior,Primera vivienda,55,450000,2026-10-05,,,,perdido,,,sin respuesta
+L-00945,C-00946,P02,Publicidad exterior,Cambio de vivienda,75,630000,2026-10-17,,,,perdido,,,sin respuesta
+L-00946,C-00947,P02,Corredores,Inversión / renta,75,540000,2025-10-03,,,,perdido,,,sin respuesta
+L-00947,C-00948,P02,Feria o evento,Primera vivienda,55,400000,2026-05-03,,,,perdido,,,sin respuesta
+L-00948,C-00949,P02,Publicidad exterior,,55,400000,2025-04-08,,,,perdido,,,sin respuesta
+L-00949,C-00950,P02,Corredores,,95,860000,2025-05-22,,,,perdido,,,sin respuesta
+L-00950,C-00951,P02,Redes sociales,Inversión / renta,95,780000,2026-07-07,,,,perdido,,,sin respuesta
+L-00951,C-00952,P02,Redes sociales,Primera vivienda,95,620000,2026-09-16,,,,perdido,,,sin respuesta
+L-00952,C-00953,P02,Portales inmobiliarios,Primera vivienda,95,820000,2025-01-01,2025-02-05,,,perdido,,,no continuó
+L-00953,C-00954,P02,Redes sociales,Primera vivienda,75,600000,2025-05-29,,,,perdido,,,sin respuesta
+L-00954,C-00955,P02,Portales inmobiliarios,Primera vivienda,75,500000,2026-10-06,,,,perdido,,,sin respuesta
+L-00955,C-00956,P02,Sala de ventas,Inversión / renta,55,500000,2026-04-09,2026-04-14,2026-04-23,,perdido,,,reserva cancelada
+L-00956,C-00957,P02,Portales inmobiliarios,Primera vivienda,55,440000,2026-04-12,,,,perdido,,,sin respuesta
+L-00957,C-00958,P02,Publicidad exterior,Inversión / renta,55,420000,2025-10-28,2025-11-21,,,perdido,,,no continuó
+L-00958,C-00959,P02,Publicidad exterior,Cambio de vivienda,95,710000,2025-12-18,,,,perdido,,,sin respuesta
+L-00959,C-00960,P02,Corredores,Cambio de vivienda,55,470000,2026-10-09,,,,perdido,,,sin respuesta
+L-00960,C-00961,P02,Feria o evento,Cambio de vivienda,75,490000,2026-04-12,,,,perdido,,,sin respuesta
+L-00961,C-00962,P02,Redes sociales,Cambio de vivienda,75,600000,2024-10-14,,,,perdido,,,sin respuesta
+L-00962,C-00963,P02,Redes sociales,Primera vivienda,55,500000,2024-11-20,,,,perdido,,,sin respuesta
+L-00963,C-00964,P02,Feria o evento,Inversión / renta,55,340000,2026-03-29,2026-04-14,,,perdido,,,no continuó
+L-00964,C-00965,P02,Redes sociales,Primera vivienda,75,680000,2025-04-21,,,,perdido,,,sin respuesta
+L-00965,C-00966,P02,Referidos,Primera vivienda,55,350000,2025-12-20,2026-01-02,2026-01-08,,perdido,,,reserva cancelada
+L-00966,C-00967,P02,Portales inmobiliarios,Primera vivienda,55,420000,2025-08-15,,,,perdido,,,sin respuesta
+L-00967,C-00968,P02,Referidos,,75,470000,2025-11-27,,,,perdido,,,sin respuesta
+L-00968,C-00969,P02,Redes sociales,,55,510000,2026-07-15,,,,perdido,,,sin respuesta
+L-00969,C-00970,P02,Portales inmobiliarios,,55,470000,2025-04-28,,,,perdido,,,sin respuesta
+L-00970,C-00971,P02,Portales inmobiliarios,Primera vivienda,75,540000,2025-03-16,,,,perdido,,,sin respuesta
+L-00971,C-00972,P02,Redes sociales,Cambio de vivienda,55,440000,2026-09-29,2026-10-22,,,perdido,,,no continuó
+L-00972,C-00973,P02,Redes sociales,Primera vivienda,75,500000,2026-09-04,,,,perdido,,,sin respuesta
+L-00973,C-00974,P02,Feria o evento,,55,380000,2025-07-15,2025-07-23,,,perdido,,,no continuó
+L-00974,C-00975,P02,Redes sociales,Inversión / renta,75,510000,2025-04-21,2025-06-02,,,perdido,,,no continuó
+L-00975,C-00976,P02,Redes sociales,Primera vivienda,55,430000,2026-05-17,2026-05-26,,,perdido,,,no continuó
+L-00976,C-00977,P02,Redes sociales,Cambio de vivienda,95,680000,2025-07-13,,,,perdido,,,sin respuesta
+L-00977,C-00978,P02,Redes sociales,,95,850000,2025-08-19,,,,perdido,,,sin respuesta
+L-00978,C-00979,P02,Redes sociales,Primera vivienda,95,670000,2026-07-27,,,,perdido,,,sin respuesta
+L-00979,C-00980,P02,Referidos,Primera vivienda,95,720000,2025-03-16,2025-03-26,,,perdido,,,no continuó
+L-00980,C-00981,P02,Redes sociales,Primera vivienda,75,530000,2026-08-21,,,,perdido,,,sin respuesta
+L-00981,C-00982,P02,Sala de ventas,Primera vivienda,75,510000,2026-07-16,,,,perdido,,,sin respuesta
+L-00982,C-00983,P02,Redes sociales,Primera vivienda,55,420000,2026-08-06,,,,perdido,,,sin respuesta
+L-00983,C-00984,P02,Corredores,Primera vivienda,95,910000,2026-03-20,,,,perdido,,,sin respuesta
+L-00984,C-00985,P02,Portales inmobiliarios,Inversión / renta,95,730000,2025-06-13,2025-07-11,2025-07-24,,perdido,,,reserva cancelada
+L-00985,C-00986,P02,Redes sociales,Primera vivienda,75,520000,2026-09-24,,,,perdido,,,sin respuesta
+L-00986,C-00987,P02,Portales inmobiliarios,Inversión / renta,75,580000,2024-12-04,,,,perdido,,,sin respuesta
+L-00987,C-00988,P02,Referidos,Primera vivienda,75,500000,2025-06-29,,,,perdido,,,sin respuesta
+L-00988,C-00989,P02,Redes sociales,Primera vivienda,55,510000,2025-09-23,,,,perdido,,,sin respuesta
+L-00989,C-00990,P02,Portales inmobiliarios,Cambio de vivienda,75,700000,2025-02-13,,,,perdido,,,sin respuesta
+L-00990,C-00991,P02,Referidos,Inversión / renta,55,480000,2026-10-31,,,,perdido,,,sin respuesta
+L-00991,C-00992,P02,Redes sociales,Inversión / renta,75,620000,2026-09-13,,,,perdido,,,sin respuesta
+L-00992,C-00993,P02,Portales inmobiliarios,Primera vivienda,55,350000,2024-11-28,,,,perdido,,,sin respuesta
+L-00993,C-00994,P02,Referidos,Primera vivienda,75,510000,2026-12-17,,,,activo,,,
+L-00994,C-00995,P02,Redes sociales,Primera vivienda,55,430000,2026-05-18,2026-06-03,,,perdido,,,no continuó
+L-00995,C-00996,P02,Redes sociales,Primera vivienda,75,720000,2026-02-01,,,,perdido,,,sin respuesta
+L-00996,C-00997,P02,Publicidad exterior,Cambio de vivienda,55,340000,2026-09-01,,,,perdido,,,sin respuesta
+L-00997,C-00998,P02,Portales inmobiliarios,Cambio de vivienda,55,490000,2025-06-11,,,,perdido,,,sin respuesta
+L-00998,C-00999,P02,Redes sociales,,75,730000,2026-06-04,2026-07-04,,,perdido,,,no continuó
+L-00999,C-01000,P02,Referidos,Inversión / renta,75,620000,2026-09-24,,,,perdido,,,sin respuesta
+L-01000,C-01001,P02,Corredores,Cambio de vivienda,55,380000,2025-11-04,,,,perdido,,,sin respuesta
+L-01001,C-01002,P02,Portales inmobiliarios,Inversión / renta,55,500000,2026-03-10,,,,perdido,,,sin respuesta
+L-01002,C-01003,P02,Sala de ventas,Primera vivienda,75,630000,2026-03-31,2026-04-07,,,perdido,,,no continuó
+L-01003,C-01004,P02,Feria o evento,Inversión / renta,75,570000,2024-11-15,,,,perdido,,,sin respuesta
+L-01004,C-01005,P02,Redes sociales,Primera vivienda,95,740000,2024-12-05,,,,perdido,,,sin respuesta
+L-01005,C-01006,P02,Redes sociales,Cambio de vivienda,55,380000,2025-05-29,,,,perdido,,,sin respuesta
+L-01006,C-01007,P02,Redes sociales,Primera vivienda,55,500000,2026-03-18,,,,perdido,,,sin respuesta
+L-01007,C-01008,P02,Redes sociales,Cambio de vivienda,55,360000,2026-05-24,,,,perdido,,,sin respuesta
+L-01008,C-01009,P02,Portales inmobiliarios,Cambio de vivienda,75,660000,2026-07-23,2026-07-26,,,perdido,,,no continuó
+L-01009,C-01010,P02,Feria o evento,Primera vivienda,75,670000,2025-02-23,,,,perdido,,,sin respuesta
+L-01010,C-01011,P02,Redes sociales,Primera vivienda,95,650000,2024-11-19,,,,perdido,,,sin respuesta
+L-01011,C-01012,P02,Redes sociales,Primera vivienda,55,400000,2026-10-29,,,,perdido,,,sin respuesta
+L-01012,C-01013,P02,Publicidad exterior,Inversión / renta,95,750000,2026-05-21,,,,perdido,,,sin respuesta
+L-01013,C-01014,P02,Redes sociales,Inversión / renta,95,910000,2026-03-18,,,,perdido,,,sin respuesta
+L-01014,C-01015,P02,Sala de ventas,Inversión / renta,55,350000,2026-10-16,,,,perdido,,,sin respuesta
+L-01015,C-01016,P02,Publicidad exterior,Primera vivienda,95,590000,2026-11-15,,,,activo,,,
+L-01016,C-01017,P02,Portales inmobiliarios,Primera vivienda,55,420000,2025-08-23,,,,perdido,,,sin respuesta
+L-01017,C-01018,P02,Redes sociales,Primera vivienda,95,820000,2026-04-20,,,,perdido,,,sin respuesta
+L-01018,C-01019,P02,Redes sociales,Primera vivienda,95,790000,2026-10-17,,,,perdido,,,sin respuesta
+L-01019,C-01020,P02,Feria o evento,Primera vivienda,75,460000,2026-11-23,2026-12-08,,,activo,,,
+L-01020,C-01021,P02,Feria o evento,Primera vivienda,55,360000,2026-05-10,2026-05-22,2026-05-30,,perdido,,,reserva cancelada
+L-01021,C-01022,P02,Sala de ventas,Primera vivienda,75,570000,2025-03-27,,,,perdido,,,sin respuesta
+L-01022,C-01023,P02,Portales inmobiliarios,Primera vivienda,95,740000,2026-03-27,2026-04-09,2026-04-16,,perdido,,,reserva cancelada
+L-01023,C-01024,P02,Redes sociales,Cambio de vivienda,95,690000,2026-11-11,,,,perdido,,,sin respuesta
+L-01024,C-01025,P02,Feria o evento,Primera vivienda,95,660000,2025-02-06,,,,perdido,,,sin respuesta
+L-01025,C-01026,P02,Redes sociales,Primera vivienda,75,710000,2025-09-25,,,,perdido,,,sin respuesta
+L-01026,C-01027,P02,Portales inmobiliarios,,55,450000,2025-01-25,,,,perdido,,,sin respuesta
+L-01027,C-01028,P02,Redes sociales,Primera vivienda,75,720000,2026-08-08,,,,perdido,,,sin respuesta
+L-01028,C-01029,P02,Portales inmobiliarios,Inversión / renta,55,430000,2025-12-21,,,,perdido,,,sin respuesta
+L-01029,C-01030,P02,Corredores,Cambio de vivienda,55,520000,2026-07-25,,,,perdido,,,sin respuesta
+L-01030,C-01031,P02,Portales inmobiliarios,Inversión / renta,95,890000,2026-09-10,,,,perdido,,,sin respuesta
+L-01031,C-01032,P02,Redes sociales,Primera vivienda,55,430000,2025-12-09,,,,perdido,,,sin respuesta
+L-01032,C-01033,P02,Referidos,Primera vivienda,55,360000,2025-06-04,,,,perdido,,,sin respuesta
+L-01033,C-01034,P02,Portales inmobiliarios,Cambio de vivienda,95,710000,2025-04-02,,,,perdido,,,sin respuesta
+L-01034,C-01035,P02,Redes sociales,Inversión / renta,75,530000,2026-07-01,,,,perdido,,,sin respuesta
+L-01035,C-01036,P02,Portales inmobiliarios,Primera vivienda,75,680000,2026-03-11,,,,perdido,,,sin respuesta
+L-01036,C-01037,P02,Portales inmobiliarios,Inversión / renta,75,480000,2025-01-07,,,,perdido,,,sin respuesta
+L-01037,C-01038,P02,Portales inmobiliarios,Cambio de vivienda,75,490000,2026-07-24,,,,perdido,,,sin respuesta
+L-01038,C-01039,P02,Referidos,Inversión / renta,55,350000,2025-08-25,2025-09-09,,,perdido,,,no continuó
+L-01039,C-01040,P02,Referidos,,95,750000,2026-03-04,2026-03-08,,,perdido,,,no continuó
+L-01040,C-01041,P02,Redes sociales,Cambio de vivienda,55,430000,2026-07-16,,,,perdido,,,sin respuesta
+L-01041,C-01042,P02,Redes sociales,Primera vivienda,75,540000,2026-03-04,,,,perdido,,,sin respuesta
+L-01042,C-01043,P02,Publicidad exterior,Primera vivienda,55,540000,2025-02-28,,,,perdido,,,sin respuesta
+L-01043,C-01044,P02,Redes sociales,Primera vivienda,95,590000,2026-06-26,2026-07-07,,,perdido,,,no continuó
+L-01044,C-01045,P02,Portales inmobiliarios,Primera vivienda,55,520000,2026-02-13,,,,perdido,,,sin respuesta
+L-01045,C-01046,P02,Portales inmobiliarios,Primera vivienda,95,690000,2025-01-08,,,,perdido,,,sin respuesta
+L-01046,C-01047,P02,Redes sociales,Inversión / renta,95,860000,2025-12-03,,,,perdido,,,sin respuesta
+L-01047,C-01048,P02,Portales inmobiliarios,Primera vivienda,75,650000,2026-01-24,,,,perdido,,,sin respuesta
+L-01048,C-01049,P02,Portales inmobiliarios,,75,720000,2025-04-30,,,,perdido,,,sin respuesta
+L-01049,C-01050,P02,Feria o evento,,75,620000,2026-01-08,,,,perdido,,,sin respuesta
+L-01050,C-01051,P02,Redes sociales,Inversión / renta,75,570000,2026-12-08,,,,activo,,,
+L-01051,C-01052,P02,Referidos,Primera vivienda,55,510000,2025-11-30,,,,perdido,,,sin respuesta
+L-01052,C-01053,P02,Portales inmobiliarios,Inversión / renta,95,810000,2025-03-03,,,,perdido,,,sin respuesta
+L-01053,C-01054,P02,Referidos,Primera vivienda,95,630000,2025-09-24,2025-09-30,,,perdido,,,no continuó
+L-01054,C-01055,P02,Feria o evento,Primera vivienda,95,900000,2025-11-18,2025-12-08,,,perdido,,,no continuó
+L-01055,C-01056,P02,Portales inmobiliarios,Primera vivienda,95,840000,2026-12-25,,,,activo,,,
+L-01056,C-01057,P02,Corredores,Primera vivienda,75,490000,2026-04-23,2026-05-02,,,perdido,,,no continuó
+L-01057,C-01058,P02,Redes sociales,Cambio de vivienda,75,630000,2026-12-26,,,,activo,,,
+L-01058,C-01059,P02,Feria o evento,Primera vivienda,55,390000,2025-09-28,,,,perdido,,,sin respuesta
+L-01059,C-01060,P02,Portales inmobiliarios,Cambio de vivienda,75,680000,2026-10-25,2026-11-13,2026-12-02,,activo,,,
+L-01060,C-01061,P02,Feria o evento,Inversión / renta,75,470000,2026-07-20,,,,perdido,,,sin respuesta
+L-01061,C-01062,P02,Portales inmobiliarios,Cambio de vivienda,55,360000,2026-12-06,,,,activo,,,
+L-01062,C-01063,P02,Publicidad exterior,Primera vivienda,55,350000,2026-07-19,,,,perdido,,,sin respuesta
+L-01063,C-01064,P02,Referidos,Primera vivienda,55,440000,2026-07-13,,,,perdido,,,sin respuesta
+L-01064,C-01065,P02,Publicidad exterior,,75,650000,2025-05-19,,,,perdido,,,sin respuesta
+L-01065,C-01066,P02,Referidos,Primera vivienda,55,470000,2025-10-14,2025-10-19,,,perdido,,,no continuó
+L-01066,C-01067,P02,Sala de ventas,Primera vivienda,75,560000,2025-08-12,,,,perdido,,,sin respuesta
+L-01067,C-01068,P02,Redes sociales,Inversión / renta,75,690000,2026-04-20,,,,perdido,,,sin respuesta
+L-01068,C-01069,P02,Redes sociales,Inversión / renta,95,910000,2025-04-20,,,,perdido,,,sin respuesta
+L-01069,C-01070,P02,Redes sociales,Primera vivienda,55,390000,2025-11-29,,,,perdido,,,sin respuesta
+L-01070,C-01071,P02,Portales inmobiliarios,Inversión / renta,55,530000,2026-01-31,,,,perdido,,,sin respuesta
+L-01071,C-01072,P02,Corredores,Primera vivienda,75,680000,2025-05-13,2025-05-24,,,perdido,,,no continuó
+L-01072,C-01073,P02,Corredores,Primera vivienda,75,680000,2025-03-04,2025-03-08,,,perdido,,,no continuó
+L-01073,C-01074,P02,Feria o evento,Primera vivienda,95,610000,2025-11-06,2025-11-12,,,perdido,,,no continuó
+L-01074,C-01075,P02,Corredores,Inversión / renta,55,380000,2026-08-07,,,,perdido,,,sin respuesta
+L-01075,C-01076,P02,Portales inmobiliarios,Primera vivienda,95,610000,2026-10-03,,,,perdido,,,sin respuesta
+L-01076,C-01077,P02,Redes sociales,Inversión / renta,55,510000,2026-05-20,,,,perdido,,,sin respuesta
+L-01077,C-01078,P02,Redes sociales,Primera vivienda,55,380000,2024-11-20,2024-12-15,,,perdido,,,no continuó
+L-01078,C-01079,P02,Portales inmobiliarios,Cambio de vivienda,75,720000,2025-01-30,,,,perdido,,,sin respuesta
+L-01079,C-01080,P02,Redes sociales,Inversión / renta,55,530000,2026-11-06,,,,perdido,,,sin respuesta
+L-01080,C-01081,P02,Portales inmobiliarios,Inversión / renta,55,440000,2026-09-22,,,,perdido,,,sin respuesta
+L-01081,C-01082,P02,Corredores,Inversión / renta,75,670000,2024-10-07,,,,perdido,,,sin respuesta
+L-01082,C-01083,P02,Portales inmobiliarios,Primera vivienda,55,380000,2026-11-03,,,,perdido,,,sin respuesta
+L-01083,C-01084,P02,Corredores,Inversión / renta,95,890000,2025-05-09,2025-06-03,,,perdido,,,no continuó
+L-01084,C-01085,P02,Publicidad exterior,Cambio de vivienda,55,520000,2026-01-14,,,,perdido,,,sin respuesta
+L-01085,C-01086,P02,Corredores,Inversión / renta,75,600000,2026-09-17,,,,perdido,,,sin respuesta
+L-01086,C-01087,P02,Redes sociales,Primera vivienda,75,570000,2026-09-29,,,,perdido,,,sin respuesta
+L-01087,C-01088,P02,Portales inmobiliarios,Primera vivienda,95,780000,2026-11-30,,,,activo,,,
+L-01088,C-01089,P02,Publicidad exterior,,55,380000,2024-11-13,,,,perdido,,,sin respuesta
+L-01089,C-01090,P02,Portales inmobiliarios,Cambio de vivienda,75,620000,2025-12-01,,,,perdido,,,sin respuesta
+L-01090,C-01091,P02,Redes sociales,Primera vivienda,55,410000,2026-08-28,,,,perdido,,,sin respuesta
+L-01091,C-01092,P02,Publicidad exterior,,95,800000,2026-03-16,,,,perdido,,,sin respuesta
+L-01092,C-01093,P02,Redes sociales,Inversión / renta,95,620000,2025-05-11,2025-05-18,,,perdido,,,no continuó
+L-01093,C-01094,P02,Feria o evento,Inversión / renta,95,630000,2025-11-30,2025-12-09,2025-12-15,,perdido,,,reserva cancelada
+L-01094,C-01095,P02,Portales inmobiliarios,Primera vivienda,55,460000,2026-08-20,,,,perdido,,,sin respuesta
+L-01095,C-01096,P02,Redes sociales,Primera vivienda,75,500000,2025-12-25,,,,perdido,,,sin respuesta
+L-01096,C-01097,P02,Portales inmobiliarios,Primera vivienda,95,880000,2025-01-31,,,,perdido,,,sin respuesta
+L-01097,C-01098,P02,Redes sociales,Primera vivienda,95,870000,2025-04-19,,,,perdido,,,sin respuesta
+L-01098,C-01099,P02,Redes sociales,Primera vivienda,95,890000,2025-01-15,,,,perdido,,,sin respuesta
+L-01099,C-01100,P02,Feria o evento,Inversión / renta,75,640000,2026-01-05,,,,perdido,,,sin respuesta
+L-01100,C-01101,P02,Redes sociales,Primera vivienda,75,680000,2025-07-10,,,,perdido,,,sin respuesta
+L-01101,C-01102,P02,Feria o evento,,95,850000,2026-10-21,,,,perdido,,,sin respuesta
+L-01102,C-01103,P02,Feria o evento,Primera vivienda,95,920000,2025-08-19,,,,perdido,,,sin respuesta
+L-01103,C-01104,P02,Redes sociales,Inversión / renta,75,500000,2026-02-13,,,,perdido,,,sin respuesta
+L-01104,C-01105,P02,Feria o evento,Primera vivienda,55,450000,2026-11-04,,,,perdido,,,sin respuesta
+L-01105,C-01106,P03,Redes sociales,Inversión / renta,75,630000,2025-12-15,,,,perdido,,,sin respuesta
+L-01106,C-01107,P03,Redes sociales,Inversión / renta,55,570000,2026-02-09,,,,perdido,,,sin respuesta
+L-01107,C-01108,P03,Feria o evento,,75,530000,2026-07-29,,,,perdido,,,sin respuesta
+L-01108,C-01109,P03,Portales inmobiliarios,Primera vivienda,95,810000,2026-05-03,,,,perdido,,,sin respuesta
+L-01109,C-01110,P03,Portales inmobiliarios,Cambio de vivienda,95,990000,2025-12-31,,,,perdido,,,sin respuesta
+L-01110,C-01111,P03,Redes sociales,Inversión / renta,75,560000,2026-01-30,2026-02-18,,,perdido,,,no continuó
+L-01111,C-01112,P03,Publicidad exterior,Inversión / renta,95,780000,2026-11-25,,,,activo,,,
+L-01112,C-01113,P03,Redes sociales,Primera vivienda,95,910000,2025-03-02,,,,perdido,,,sin respuesta
+L-01113,C-01114,P03,Redes sociales,Inversión / renta,75,730000,2025-04-10,,,,perdido,,,sin respuesta
+L-01114,C-01115,P03,Redes sociales,Inversión / renta,95,1000000,2025-10-04,,,,perdido,,,sin respuesta
+L-01115,C-01116,P03,Portales inmobiliarios,Inversión / renta,95,700000,2026-01-23,,,,perdido,,,sin respuesta
+L-01116,C-01117,P03,Portales inmobiliarios,Primera vivienda,75,680000,2026-12-07,2026-12-22,,,activo,,,
+L-01117,C-01118,P03,Redes sociales,Inversión / renta,55,470000,2026-01-26,2026-03-07,,,perdido,,,no continuó
+L-01118,C-01119,P03,Portales inmobiliarios,Primera vivienda,55,500000,2026-05-28,,,,perdido,,,sin respuesta
+L-01119,C-01120,P03,Feria o evento,Primera vivienda,75,670000,2026-05-23,,,,perdido,,,sin respuesta
+L-01120,C-01121,P03,Sala de ventas,Primera vivienda,95,820000,2026-12-18,,,,activo,,,
+L-01121,C-01122,P03,Corredores,Inversión / renta,75,620000,2025-07-20,,,,perdido,,,sin respuesta
+L-01122,C-01123,P03,Feria o evento,Cambio de vivienda,75,590000,2025-08-26,2025-08-31,,,perdido,,,no continuó
+L-01123,C-01124,P03,Redes sociales,Cambio de vivienda,75,500000,2025-06-01,,,,perdido,,,sin respuesta
+L-01124,C-01125,P03,Redes sociales,Primera vivienda,75,650000,2026-07-30,2026-08-13,,,perdido,,,no continuó
+L-01125,C-01126,P03,Portales inmobiliarios,,75,560000,2026-01-01,,,,perdido,,,sin respuesta
+L-01126,C-01127,P03,Corredores,Cambio de vivienda,95,770000,2025-08-17,2025-09-05,2025-09-14,,perdido,,,reserva cancelada
+L-01127,C-01128,P03,Sala de ventas,Cambio de vivienda,55,480000,2026-11-08,,,,perdido,,,sin respuesta
+L-01128,C-01129,P03,Feria o evento,Primera vivienda,55,450000,2026-10-17,,,,perdido,,,sin respuesta
+L-01129,C-01130,P03,Referidos,,55,530000,2025-09-19,2025-09-20,,,perdido,,,no continuó
+L-01130,C-01131,P03,Corredores,Inversión / renta,55,470000,2026-01-21,,,,perdido,,,sin respuesta
+L-01131,C-01132,P03,Corredores,Primera vivienda,75,720000,2026-03-21,2026-04-05,2026-04-22,,perdido,,,reserva cancelada
+L-01132,C-01133,P03,Redes sociales,Primera vivienda,55,530000,2025-10-06,,,,perdido,,,sin respuesta
+L-01133,C-01134,P03,Redes sociales,Inversión / renta,55,500000,2026-11-03,,,,perdido,,,sin respuesta
+L-01134,C-01135,P03,Redes sociales,Primera vivienda,55,560000,2026-09-05,,,,perdido,,,sin respuesta
+L-01135,C-01136,P03,Publicidad exterior,Primera vivienda,75,530000,2026-10-24,,,,perdido,,,sin respuesta
+L-01136,C-01137,P03,Redes sociales,Cambio de vivienda,75,560000,2026-09-15,,,,perdido,,,sin respuesta
+L-01137,C-01138,P03,Portales inmobiliarios,Primera vivienda,55,450000,2026-03-19,,,,perdido,,,sin respuesta
+L-01138,C-01139,P03,Feria o evento,,55,500000,2026-07-06,,,,perdido,,,sin respuesta
+L-01139,C-01140,P03,Referidos,,95,770000,2026-05-24,2026-05-30,,,perdido,,,no continuó
+L-01140,C-01141,P03,Referidos,Inversión / renta,75,650000,2025-12-20,2025-12-28,2026-01-03,,perdido,,,reserva cancelada
+L-01141,C-01142,P03,Redes sociales,Primera vivienda,75,740000,2026-12-27,,,,activo,,,
+L-01142,C-01143,P03,Redes sociales,Cambio de vivienda,75,700000,2026-10-17,,,,perdido,,,sin respuesta
+L-01143,C-01144,P03,Sala de ventas,Inversión / renta,75,720000,2026-05-10,,,,perdido,,,sin respuesta
+L-01144,C-01145,P03,Sala de ventas,Primera vivienda,75,690000,2025-11-06,,,,perdido,,,sin respuesta
+L-01145,C-01146,P03,Feria o evento,,75,540000,2026-08-29,,,,perdido,,,sin respuesta
+L-01146,C-01147,P03,Publicidad exterior,Inversión / renta,55,500000,2026-08-23,,,,perdido,,,sin respuesta
+L-01147,C-01148,P03,Redes sociales,Inversión / renta,55,560000,2026-09-09,2026-10-07,,,perdido,,,no continuó
+L-01148,C-01149,P03,Redes sociales,Cambio de vivienda,95,690000,2025-06-15,,,,perdido,,,sin respuesta
+L-01149,C-01150,P03,Redes sociales,Primera vivienda,55,490000,2026-01-08,,,,perdido,,,sin respuesta
+L-01150,C-01151,P03,Referidos,Primera vivienda,55,370000,2025-11-08,,,,perdido,,,sin respuesta
+L-01151,C-01152,P03,Publicidad exterior,Primera vivienda,55,500000,2026-09-12,,,,perdido,,,sin respuesta
+L-01152,C-01153,P03,Publicidad exterior,Cambio de vivienda,55,400000,2026-12-13,,,,activo,,,
+L-01153,C-01154,P03,Referidos,Primera vivienda,75,780000,2025-11-06,2025-11-15,,,perdido,,,no continuó
+L-01154,C-01155,P03,Referidos,Cambio de vivienda,95,910000,2026-09-21,2026-10-06,2026-10-07,,perdido,,,reserva cancelada
+L-01155,C-01156,P03,Feria o evento,Inversión / renta,75,640000,2025-10-02,2025-10-07,,,perdido,,,no continuó
+L-01156,C-01157,P03,Referidos,Primera vivienda,95,660000,2026-01-25,2026-01-26,,,perdido,,,no continuó
+L-01157,C-01158,P03,Corredores,Primera vivienda,55,400000,2026-02-09,,,,perdido,,,sin respuesta
+L-01158,C-01159,P03,Portales inmobiliarios,Primera vivienda,95,1010000,2026-04-23,,,,perdido,,,sin respuesta
+L-01159,C-01160,P03,Portales inmobiliarios,Cambio de vivienda,95,780000,2025-08-23,,,,perdido,,,sin respuesta
+L-01160,C-01161,P03,Redes sociales,Primera vivienda,55,540000,2026-05-19,2026-06-16,,,perdido,,,no continuó
+L-01161,C-01162,P03,Referidos,,75,510000,2026-08-14,2026-08-20,,,perdido,,,no continuó
+L-01162,C-01163,P03,Portales inmobiliarios,,55,450000,2025-11-22,,,,perdido,,,sin respuesta
+L-01163,C-01164,P03,Feria o evento,Cambio de vivienda,55,580000,2025-07-09,2025-07-25,,,perdido,,,no continuó
+L-01164,C-01165,P03,Referidos,Inversión / renta,75,590000,2025-08-28,2025-08-31,,,perdido,,,no continuó
+L-01165,C-01166,P03,Feria o evento,Primera vivienda,55,420000,2026-10-15,,,,perdido,,,sin respuesta
+L-01166,C-01167,P03,Referidos,Primera vivienda,75,590000,2026-11-29,,,,activo,,,
+L-01167,C-01168,P03,Publicidad exterior,Inversión / renta,55,480000,2026-01-22,,,,perdido,,,sin respuesta
+L-01168,C-01169,P03,Redes sociales,Cambio de vivienda,95,920000,2025-12-08,2025-12-12,,,perdido,,,no continuó
+L-01169,C-01170,P03,Publicidad exterior,Inversión / renta,55,440000,2025-09-07,,,,perdido,,,sin respuesta
+L-01170,C-01171,P03,Sala de ventas,Inversión / renta,55,420000,2026-12-21,2026-12-28,,,activo,,,
+L-01171,C-01172,P03,Sala de ventas,Inversión / renta,75,720000,2026-09-22,2026-10-06,,,perdido,,,no continuó
+L-01172,C-01173,P03,Redes sociales,Primera vivienda,95,670000,2025-09-07,,,,perdido,,,sin respuesta
+L-01173,C-01174,P03,Publicidad exterior,Inversión / renta,75,780000,2026-08-16,2026-08-31,,,perdido,,,no continuó
+L-01174,C-01175,P03,Corredores,Primera vivienda,75,630000,2025-10-27,2025-11-20,2025-11-29,,perdido,,,reserva cancelada
+L-01175,C-01176,P03,Referidos,Primera vivienda,55,370000,2026-12-08,,,,activo,,,
+L-01176,C-01177,P03,Referidos,Primera vivienda,75,700000,2025-10-31,2025-11-14,,,perdido,,,no continuó
+L-01177,C-01178,P03,Redes sociales,Primera vivienda,95,840000,2026-07-26,,,,perdido,,,sin respuesta
+L-01178,C-01179,P03,Redes sociales,Primera vivienda,55,470000,2025-06-01,,,,perdido,,,sin respuesta
+L-01179,C-01180,P03,Referidos,Cambio de vivienda,95,1010000,2025-06-08,,,,perdido,,,sin respuesta
+L-01180,C-01181,P03,Corredores,Cambio de vivienda,75,650000,2025-07-30,2025-08-09,,,perdido,,,no continuó
+L-01181,C-01182,P03,Sala de ventas,Primera vivienda,95,740000,2026-12-13,2026-12-16,,,activo,,,
+L-01182,C-01183,P03,Referidos,Primera vivienda,55,540000,2026-05-11,,,,perdido,,,sin respuesta
+L-01183,C-01184,P03,Referidos,Inversión / renta,75,570000,2026-01-18,2026-01-22,,,perdido,,,no continuó
+L-01184,C-01185,P03,Sala de ventas,Primera vivienda,55,430000,2026-03-23,2026-04-04,,,perdido,,,no continuó
+L-01185,C-01186,P03,Feria o evento,Primera vivienda,75,560000,2026-07-12,,,,perdido,,,sin respuesta
+L-01186,C-01187,P03,Sala de ventas,Primera vivienda,95,940000,2026-09-01,2026-09-06,,,perdido,,,no continuó
+L-01187,C-01188,P03,Referidos,Cambio de vivienda,55,490000,2026-05-02,,,,perdido,,,sin respuesta
+L-01188,C-01189,P03,Portales inmobiliarios,Cambio de vivienda,95,880000,2025-09-27,,,,perdido,,,sin respuesta
+L-01189,C-01190,P03,Portales inmobiliarios,Cambio de vivienda,55,390000,2026-03-28,,,,perdido,,,sin respuesta
+L-01190,C-01191,P03,Redes sociales,Cambio de vivienda,95,790000,2025-12-18,,,,perdido,,,sin respuesta
+L-01191,C-01192,P03,Portales inmobiliarios,Primera vivienda,75,510000,2026-05-24,,,,perdido,,,sin respuesta
+L-01192,C-01193,P03,Referidos,Primera vivienda,95,830000,2025-04-18,2025-04-26,,,perdido,,,no continuó
+L-01193,C-01194,P03,Referidos,Primera vivienda,55,500000,2025-12-07,2025-12-12,,,perdido,,,no continuó
+L-01194,C-01195,P03,Portales inmobiliarios,Inversión / renta,55,570000,2026-06-21,,,,perdido,,,sin respuesta
+L-01195,C-01196,P03,Portales inmobiliarios,,75,720000,2026-04-24,,,,perdido,,,sin respuesta
+L-01196,C-01197,P03,Corredores,Primera vivienda,75,760000,2026-10-07,2026-10-16,,,perdido,,,no continuó
+L-01197,C-01198,P03,Publicidad exterior,Inversión / renta,55,470000,2025-06-11,2025-06-30,,,perdido,,,no continuó
+L-01198,C-01199,P03,Sala de ventas,Primera vivienda,55,420000,2025-06-01,2025-06-04,,,perdido,,,no continuó
+L-01199,C-01200,P03,Sala de ventas,Cambio de vivienda,55,510000,2026-06-02,2026-06-06,,,perdido,,,no continuó
+L-01200,C-01201,P03,Feria o evento,Inversión / renta,55,430000,2026-03-28,,,,perdido,,,sin respuesta
+L-01201,C-01202,P03,Publicidad exterior,Cambio de vivienda,55,520000,2026-01-08,,,,perdido,,,sin respuesta
+L-01202,C-01203,P03,Redes sociales,Primera vivienda,95,900000,2025-07-29,,,,perdido,,,sin respuesta
+L-01203,C-01204,P03,Redes sociales,Primera vivienda,55,460000,2025-07-23,,,,perdido,,,sin respuesta
+L-01204,C-01205,P03,Portales inmobiliarios,Primera vivienda,75,790000,2025-07-05,,,,perdido,,,sin respuesta
+L-01205,C-01206,P03,Portales inmobiliarios,Primera vivienda,95,1010000,2026-08-22,2026-09-28,,,perdido,,,no continuó
+L-01206,C-01207,P03,Portales inmobiliarios,Cambio de vivienda,75,710000,2026-04-03,,,,perdido,,,sin respuesta
+L-01207,C-01208,P03,Portales inmobiliarios,Inversión / renta,55,540000,2025-11-19,,,,perdido,,,sin respuesta
+L-01208,C-01209,P03,Portales inmobiliarios,Cambio de vivienda,95,650000,2025-10-03,,,,perdido,,,sin respuesta
+L-01209,C-01210,P03,Corredores,Primera vivienda,75,800000,2026-07-17,,,,perdido,,,sin respuesta
+L-01210,C-01211,P03,Portales inmobiliarios,Inversión / renta,75,680000,2025-05-05,2025-06-02,2025-06-18,,perdido,,,reserva cancelada
+L-01211,C-01212,P03,Portales inmobiliarios,Primera vivienda,75,680000,2026-03-05,,,,perdido,,,sin respuesta
+L-01212,C-01213,P03,Redes sociales,Cambio de vivienda,55,430000,2026-05-29,,,,perdido,,,sin respuesta
+L-01213,C-01214,P03,Publicidad exterior,Primera vivienda,75,630000,2026-07-09,,,,perdido,,,sin respuesta
+L-01214,C-01215,P03,Portales inmobiliarios,Inversión / renta,55,420000,2026-09-22,2026-10-11,,,perdido,,,no continuó
+L-01215,C-01216,P03,Referidos,Cambio de vivienda,75,780000,2025-10-07,,,,perdido,,,sin respuesta
+L-01216,C-01217,P03,Referidos,Cambio de vivienda,95,670000,2026-08-03,2026-08-16,,,perdido,,,no continuó
+L-01217,C-01218,P03,Redes sociales,Inversión / renta,55,580000,2025-06-04,,,,perdido,,,sin respuesta
+L-01218,C-01219,P03,Redes sociales,Primera vivienda,55,460000,2026-01-22,,,,perdido,,,sin respuesta
+L-01219,C-01220,P03,Corredores,Primera vivienda,55,400000,2025-09-03,,,,perdido,,,sin respuesta
+L-01220,C-01221,P03,Feria o evento,Inversión / renta,75,580000,2025-11-09,,,,perdido,,,sin respuesta
+L-01221,C-01222,P03,Portales inmobiliarios,,55,590000,2025-07-11,2025-08-06,,,perdido,,,no continuó
+L-01222,C-01223,P03,Publicidad exterior,Cambio de vivienda,55,370000,2025-09-03,2025-10-03,,,perdido,,,no continuó
+L-01223,C-01224,P03,Sala de ventas,Primera vivienda,95,650000,2025-10-21,2025-11-02,,,perdido,,,no continuó
+L-01224,C-01225,P03,Feria o evento,Primera vivienda,55,450000,2025-12-06,2025-12-10,,,perdido,,,no continuó
+L-01225,C-01226,P03,Redes sociales,Cambio de vivienda,55,440000,2026-03-23,,,,perdido,,,sin respuesta
+L-01226,C-01227,P03,Referidos,Primera vivienda,55,430000,2025-06-11,,,,perdido,,,sin respuesta
+L-01227,C-01228,P03,Publicidad exterior,Primera vivienda,95,840000,2026-09-20,,,,perdido,,,sin respuesta
+L-01228,C-01229,P03,Redes sociales,Inversión / renta,55,420000,2026-02-06,2026-03-08,,,perdido,,,no continuó
+L-01229,C-01230,P03,Feria o evento,Cambio de vivienda,95,690000,2026-05-05,2026-05-08,,,perdido,,,no continuó
+L-01230,C-01231,P03,Corredores,Inversión / renta,95,910000,2026-01-23,,,,perdido,,,sin respuesta
+L-01231,C-01232,P03,Redes sociales,Cambio de vivienda,75,700000,2025-06-18,,,,perdido,,,sin respuesta
+L-01232,C-01233,P03,Referidos,Primera vivienda,95,950000,2026-11-02,,,,perdido,,,sin respuesta
+L-01233,C-01234,P03,Portales inmobiliarios,Cambio de vivienda,95,890000,2026-12-24,,,,activo,,,
+L-01234,C-01235,P03,Redes sociales,Primera vivienda,55,370000,2026-05-13,,,,perdido,,,sin respuesta
+L-01235,C-01236,P03,Portales inmobiliarios,Primera vivienda,55,540000,2025-09-28,,,,perdido,,,sin respuesta
+L-01236,C-01237,P03,Referidos,Primera vivienda,95,1010000,2025-09-29,2025-10-09,,,perdido,,,no continuó
+L-01237,C-01238,P03,Redes sociales,Cambio de vivienda,55,540000,2026-03-26,,,,perdido,,,sin respuesta
+L-01238,C-01239,P03,Redes sociales,,95,830000,2026-09-04,,,,perdido,,,sin respuesta
+L-01239,C-01240,P03,Corredores,Inversión / renta,75,540000,2025-03-03,,,,perdido,,,sin respuesta
+L-01240,C-01241,P03,Redes sociales,Inversión / renta,75,650000,2025-10-29,,,,perdido,,,sin respuesta
+L-01241,C-01242,P03,Publicidad exterior,Cambio de vivienda,75,700000,2025-12-29,,,,perdido,,,sin respuesta
+L-01242,C-01243,P03,Corredores,Primera vivienda,75,690000,2025-04-10,,,,perdido,,,sin respuesta
+L-01243,C-01244,P03,Portales inmobiliarios,Cambio de vivienda,75,590000,2026-03-02,,,,perdido,,,sin respuesta
+L-01244,C-01245,P03,Corredores,Primera vivienda,95,910000,2026-02-05,2026-02-07,,,perdido,,,no continuó
+L-01245,C-01246,P03,Referidos,Primera vivienda,55,370000,2026-08-19,2026-08-24,,,perdido,,,no continuó
+L-01246,C-01247,P03,Publicidad exterior,Primera vivienda,55,450000,2026-11-27,,,,activo,,,
+L-01247,C-01248,P03,Publicidad exterior,Primera vivienda,75,710000,2025-10-21,,,,perdido,,,sin respuesta
+L-01248,C-01249,P03,Publicidad exterior,Primera vivienda,95,860000,2026-11-04,,,,perdido,,,sin respuesta
+L-01249,C-01250,P03,Portales inmobiliarios,Primera vivienda,55,580000,2025-05-31,,,,perdido,,,sin respuesta
+L-01250,C-01251,P03,Referidos,Inversión / renta,55,450000,2025-10-21,,,,perdido,,,sin respuesta
+L-01251,C-01252,P03,Portales inmobiliarios,Inversión / renta,95,780000,2026-03-13,,,,perdido,,,sin respuesta
+L-01252,C-01253,P03,Redes sociales,Cambio de vivienda,95,910000,2026-11-05,,,,perdido,,,sin respuesta
+L-01253,C-01254,P03,Portales inmobiliarios,Primera vivienda,75,720000,2025-05-10,,,,perdido,,,sin respuesta
+L-01254,C-01255,P03,Portales inmobiliarios,Inversión / renta,95,1000000,2025-09-10,,,,perdido,,,sin respuesta
+L-01255,C-01256,P03,Redes sociales,Cambio de vivienda,55,450000,2025-11-01,,,,perdido,,,sin respuesta
+L-01256,C-01257,P03,Sala de ventas,Inversión / renta,55,470000,2026-05-05,2026-05-13,,,perdido,,,no continuó
+L-01257,C-01258,P03,Portales inmobiliarios,Primera vivienda,75,600000,2026-05-23,,,,perdido,,,sin respuesta
+L-01258,C-01259,P03,Sala de ventas,Inversión / renta,75,510000,2026-01-21,2026-01-23,,,perdido,,,no continuó
+L-01259,C-01260,P03,Referidos,Primera vivienda,75,510000,2026-02-17,2026-02-27,,,perdido,,,no continuó
+L-01260,C-01261,P03,Feria o evento,,55,400000,2025-11-01,,,,perdido,,,sin respuesta
+L-01261,C-01262,P03,Publicidad exterior,Inversión / renta,75,680000,2025-09-27,2025-10-12,,,perdido,,,no continuó
+L-01262,C-01263,P03,Redes sociales,Primera vivienda,95,690000,2025-09-25,,,,perdido,,,sin respuesta
+L-01263,C-01264,P03,Corredores,Inversión / renta,55,580000,2026-04-20,,,,perdido,,,sin respuesta
+L-01264,C-01265,P03,Sala de ventas,Primera vivienda,55,450000,2025-10-25,,,,perdido,,,sin respuesta
+L-01265,C-01266,P03,Corredores,Primera vivienda,55,380000,2025-12-30,,,,perdido,,,sin respuesta
+L-01266,C-01267,P03,Redes sociales,Primera vivienda,55,560000,2026-12-27,,,,activo,,,
+L-01267,C-01268,P03,Publicidad exterior,,75,770000,2025-11-04,,,,perdido,,,sin respuesta
+L-01268,C-01269,P03,Feria o evento,Primera vivienda,75,530000,2025-09-03,,,,perdido,,,sin respuesta
+L-01269,C-01270,P03,Redes sociales,Primera vivienda,55,490000,2026-02-26,,,,perdido,,,sin respuesta
+L-01270,C-01271,P03,Sala de ventas,Primera vivienda,55,530000,2025-03-03,,,,perdido,,,sin respuesta
+L-01271,C-01272,P03,Referidos,Inversión / renta,75,790000,2026-02-04,,,,perdido,,,sin respuesta
+L-01272,C-01273,P03,Sala de ventas,Primera vivienda,95,850000,2025-09-03,2025-09-11,,,perdido,,,no continuó
+L-01273,C-01274,P03,Sala de ventas,,55,440000,2026-03-03,2026-03-13,2026-03-20,,perdido,,,reserva cancelada
+L-01274,C-01275,P03,Redes sociales,Primera vivienda,55,410000,2026-12-28,,,,activo,,,
+L-01275,C-01276,P03,Redes sociales,Inversión / renta,95,1010000,2026-09-29,,,,perdido,,,sin respuesta
+L-01276,C-01277,P03,Publicidad exterior,Cambio de vivienda,55,490000,2026-02-08,,,,perdido,,,sin respuesta
+L-01277,C-01278,P03,Redes sociales,Primera vivienda,55,550000,2025-09-24,2025-10-20,2025-10-22,,perdido,,,reserva cancelada
+L-01278,C-01279,P03,Publicidad exterior,Primera vivienda,75,580000,2026-10-01,,,,perdido,,,sin respuesta
+L-01279,C-01280,P03,Corredores,Primera vivienda,55,510000,2026-07-25,2026-08-08,,,perdido,,,no continuó
+L-01280,C-01281,P03,Publicidad exterior,Primera vivienda,55,510000,2026-03-01,2026-03-20,,,perdido,,,no continuó
+L-01281,C-01282,P03,Redes sociales,Primera vivienda,55,430000,2025-05-04,,,,perdido,,,sin respuesta
+L-01282,C-01283,P03,Publicidad exterior,Primera vivienda,75,680000,2026-09-23,,,,perdido,,,sin respuesta
+L-01283,C-01284,P03,Referidos,,55,470000,2026-11-19,2026-12-04,,,activo,,,
+L-01284,C-01285,P03,Portales inmobiliarios,Primera vivienda,75,530000,2025-04-14,,,,perdido,,,sin respuesta
+L-01285,C-01286,P03,Redes sociales,Primera vivienda,75,550000,2026-05-11,,,,perdido,,,sin respuesta
+L-01286,C-01287,P03,Publicidad exterior,Primera vivienda,55,550000,2026-02-08,,,,perdido,,,sin respuesta
+L-01287,C-01288,P03,Redes sociales,Primera vivienda,55,520000,2026-06-10,,,,perdido,,,sin respuesta
+L-01288,C-01289,P03,Publicidad exterior,Cambio de vivienda,55,550000,2026-10-09,2026-11-20,2026-12-15,,activo,,,
+L-01289,C-01290,P03,Corredores,Primera vivienda,75,750000,2025-09-24,,,,perdido,,,sin respuesta
+L-01290,C-01291,P03,Portales inmobiliarios,Cambio de vivienda,75,690000,2026-12-15,,,,activo,,,
+L-01291,C-01292,P03,Publicidad exterior,,75,730000,2026-02-14,,,,perdido,,,sin respuesta
+L-01292,C-01293,P03,Sala de ventas,Cambio de vivienda,95,780000,2026-07-23,,,,perdido,,,sin respuesta
+L-01293,C-01294,P03,Publicidad exterior,Inversión / renta,95,780000,2026-05-29,2026-07-05,,,perdido,,,no continuó
+L-01294,C-01295,P03,Corredores,Inversión / renta,95,980000,2025-09-01,,,,perdido,,,sin respuesta
+L-01295,C-01296,P03,Portales inmobiliarios,Inversión / renta,95,920000,2025-06-29,2025-07-02,,,perdido,,,no continuó
+L-01296,C-01297,P03,Sala de ventas,Primera vivienda,75,670000,2025-11-26,2025-12-08,,,perdido,,,no continuó
+L-01297,C-01298,P03,Portales inmobiliarios,Primera vivienda,55,410000,2025-04-16,,,,perdido,,,sin respuesta
+L-01298,C-01299,P03,Redes sociales,Inversión / renta,95,960000,2025-09-20,2025-10-09,,,perdido,,,no continuó
+L-01299,C-01300,P03,Redes sociales,,75,570000,2026-03-18,,,,perdido,,,sin respuesta
+L-01300,C-01301,P03,Corredores,Cambio de vivienda,55,430000,2026-12-08,,,,activo,,,
+L-01301,C-01302,P03,Corredores,Primera vivienda,95,950000,2026-10-09,,,,perdido,,,sin respuesta
+L-01302,C-01303,P03,Redes sociales,Primera vivienda,75,570000,2025-06-17,2025-07-08,,,perdido,,,no continuó
+L-01303,C-01304,P03,Portales inmobiliarios,Primera vivienda,55,450000,2026-12-23,,,,activo,,,
+L-01304,C-01305,P03,Redes sociales,Cambio de vivienda,95,650000,2026-03-18,,,,perdido,,,sin respuesta
+L-01305,C-01306,P03,Referidos,Cambio de vivienda,55,440000,2026-09-30,2026-10-07,,,perdido,,,no continuó
+L-01306,C-01307,P03,Referidos,Cambio de vivienda,55,440000,2026-11-16,2026-12-02,,,activo,,,
+L-01307,C-01308,P03,Sala de ventas,Primera vivienda,75,740000,2025-10-07,2025-10-19,,,perdido,,,no continuó
+L-01308,C-01309,P03,Redes sociales,Primera vivienda,55,410000,2025-05-29,,,,perdido,,,sin respuesta
+L-01309,C-01310,P03,Corredores,Primera vivienda,55,490000,2026-08-30,,,,perdido,,,sin respuesta
+L-01310,C-01311,P03,Publicidad exterior,Inversión / renta,75,690000,2026-09-22,,,,perdido,,,sin respuesta
+L-01311,C-01312,P03,Portales inmobiliarios,Primera vivienda,55,510000,2026-05-16,,,,perdido,,,sin respuesta
+L-01312,C-01313,P03,Portales inmobiliarios,Inversión / renta,95,990000,2025-03-10,,,,perdido,,,sin respuesta
+L-01313,C-01314,P03,Publicidad exterior,Cambio de vivienda,75,650000,2025-10-16,2025-11-16,,,perdido,,,no continuó
+L-01314,C-01315,P03,Redes sociales,,55,550000,2025-10-14,2025-10-18,,,perdido,,,no continuó
+L-01315,C-01316,P03,Portales inmobiliarios,Inversión / renta,75,670000,2025-11-27,,,,perdido,,,sin respuesta
+L-01316,C-01317,P03,Publicidad exterior,Primera vivienda,95,810000,2025-10-28,,,,perdido,,,sin respuesta
+L-01317,C-01318,P03,Corredores,Primera vivienda,75,750000,2026-09-13,,,,perdido,,,sin respuesta
+L-01318,C-01319,P03,Feria o evento,Cambio de vivienda,55,510000,2026-07-25,,,,perdido,,,sin respuesta
+L-01319,C-01320,P03,Corredores,Primera vivienda,55,510000,2025-05-18,2025-06-08,2025-06-18,,perdido,,,reserva cancelada
+L-01320,C-01321,P03,Publicidad exterior,,95,880000,2026-05-29,,,,perdido,,,sin respuesta
+L-01321,C-01322,P03,Sala de ventas,Primera vivienda,75,620000,2026-02-20,2026-03-06,,,perdido,,,no continuó
+L-01322,C-01323,P03,Redes sociales,Inversión / renta,75,530000,2025-09-29,,,,perdido,,,sin respuesta
+L-01323,C-01324,P03,Portales inmobiliarios,Cambio de vivienda,95,640000,2026-11-23,,,,activo,,,
+L-01324,C-01325,P03,Referidos,Inversión / renta,95,970000,2026-10-03,,,,perdido,,,sin respuesta
+L-01325,C-01326,P03,Portales inmobiliarios,Primera vivienda,55,510000,2025-11-06,,,,perdido,,,sin respuesta
+L-01326,C-01327,P03,Corredores,Primera vivienda,55,410000,2025-08-18,,,,perdido,,,sin respuesta
+L-01327,C-01328,P03,Corredores,Cambio de vivienda,55,470000,2025-10-01,2025-10-08,,,perdido,,,no continuó
+L-01328,C-01329,P03,Redes sociales,Primera vivienda,75,570000,2025-08-12,,,,perdido,,,sin respuesta
+L-01329,C-01330,P03,Portales inmobiliarios,,75,650000,2026-10-01,,,,perdido,,,sin respuesta
+L-01330,C-01331,P03,Sala de ventas,Primera vivienda,75,680000,2026-04-30,2026-05-06,,,perdido,,,no continuó
+L-01331,C-01332,P03,Redes sociales,Inversión / renta,75,670000,2026-12-07,,,,activo,,,
+L-01332,C-01333,P03,Corredores,Primera vivienda,55,550000,2025-03-17,,,,perdido,,,sin respuesta
+L-01333,C-01334,P03,Sala de ventas,Primera vivienda,95,840000,2026-01-02,2026-01-05,,,perdido,,,no continuó
+L-01334,C-01335,P03,Redes sociales,Cambio de vivienda,95,830000,2025-08-28,,,,perdido,,,sin respuesta
+L-01335,C-01336,P03,Redes sociales,Primera vivienda,75,560000,2026-04-16,2026-04-21,,,perdido,,,no continuó
+L-01336,C-01337,P03,Portales inmobiliarios,Primera vivienda,75,640000,2025-07-20,,,,perdido,,,sin respuesta
+L-01337,C-01338,P03,Corredores,Inversión / renta,55,490000,2025-09-14,2025-09-18,,,perdido,,,no continuó
+L-01338,C-01339,P03,Referidos,Inversión / renta,55,500000,2026-07-28,,,,perdido,,,sin respuesta
+L-01339,C-01340,P03,Portales inmobiliarios,,75,710000,2025-12-27,,,,perdido,,,sin respuesta
+L-01340,C-01341,P03,Redes sociales,Primera vivienda,55,550000,2026-04-18,,,,perdido,,,sin respuesta
+L-01341,C-01342,P03,Referidos,Primera vivienda,75,590000,2026-12-21,,,,activo,,,
+L-01342,C-01343,P03,Redes sociales,Primera vivienda,75,550000,2025-09-28,,,,perdido,,,sin respuesta
+L-01343,C-01344,P03,Sala de ventas,Inversión / renta,55,480000,2025-03-04,2025-03-14,,,perdido,,,no continuó
+L-01344,C-01345,P03,Referidos,Primera vivienda,75,710000,2026-09-30,,,,perdido,,,sin respuesta
+L-01345,C-01346,P03,Redes sociales,Primera vivienda,55,500000,2025-11-05,,,,perdido,,,sin respuesta
+L-01346,C-01347,P03,Corredores,Primera vivienda,95,980000,2025-12-07,2025-12-18,,,perdido,,,no continuó
+L-01347,C-01348,P03,Referidos,Inversión / renta,75,570000,2025-03-30,2025-04-05,,,perdido,,,no continuó
+L-01348,C-01349,P03,Corredores,Cambio de vivienda,75,510000,2026-11-14,,,,perdido,,,sin respuesta
+L-01349,C-01350,P03,Redes sociales,Inversión / renta,55,510000,2026-03-25,,,,perdido,,,sin respuesta
+L-01350,C-01351,P03,Redes sociales,Cambio de vivienda,75,740000,2025-07-19,2025-08-27,,,perdido,,,no continuó
+L-01351,C-01352,P03,Sala de ventas,Primera vivienda,75,550000,2025-03-26,2025-03-28,,,perdido,,,no continuó
+L-01352,C-01353,P03,Portales inmobiliarios,Primera vivienda,75,700000,2025-10-08,,,,perdido,,,sin respuesta
+L-01353,C-01354,P03,Redes sociales,Cambio de vivienda,75,700000,2026-10-08,,,,perdido,,,sin respuesta
+L-01354,C-01355,P03,Feria o evento,Primera vivienda,55,400000,2025-11-09,,,,perdido,,,sin respuesta
+L-01355,C-01356,P03,Corredores,,75,630000,2026-08-06,2026-08-23,,,perdido,,,no continuó
+L-01356,C-01357,P03,Redes sociales,Inversión / renta,55,430000,2025-04-30,,,,perdido,,,sin respuesta
+L-01357,C-01358,P03,Portales inmobiliarios,Primera vivienda,55,410000,2026-06-08,,,,perdido,,,sin respuesta
+L-01358,C-01359,P03,Corredores,Cambio de vivienda,75,790000,2025-03-27,,,,perdido,,,sin respuesta
+L-01359,C-01360,P03,Redes sociales,Inversión / renta,75,540000,2025-09-03,,,,perdido,,,sin respuesta
+L-01360,C-01361,P03,Publicidad exterior,Inversión / renta,75,750000,2026-02-22,,,,perdido,,,sin respuesta
+L-01361,C-01362,P03,Portales inmobiliarios,,55,500000,2026-04-17,,,,perdido,,,sin respuesta
+L-01362,C-01363,P03,Corredores,Cambio de vivienda,55,380000,2025-11-07,,,,perdido,,,sin respuesta
+L-01363,C-01364,P03,Redes sociales,Primera vivienda,75,610000,2026-12-27,,,,activo,,,
+L-01364,C-01365,P03,Referidos,Inversión / renta,75,780000,2026-05-28,,,,perdido,,,sin respuesta
+L-01365,C-01366,P03,Sala de ventas,Inversión / renta,55,540000,2025-07-03,2025-07-18,,,perdido,,,no continuó
+L-01366,C-01367,P03,Sala de ventas,Inversión / renta,55,420000,2026-03-20,,,,perdido,,,sin respuesta
+L-01367,C-01368,P03,Portales inmobiliarios,Primera vivienda,55,510000,2025-10-14,2025-11-14,,,perdido,,,no continuó
+L-01368,C-01369,P03,Referidos,Inversión / renta,95,860000,2025-07-03,,,,perdido,,,sin respuesta
+L-01369,C-01370,P03,Redes sociales,Inversión / renta,95,720000,2026-03-29,,,,perdido,,,sin respuesta
+L-01370,C-01371,P03,Publicidad exterior,Inversión / renta,55,380000,2026-03-22,,,,perdido,,,sin respuesta
+L-01371,C-01372,P03,Sala de ventas,Primera vivienda,75,550000,2025-06-17,2025-06-18,2025-06-23,,perdido,,,reserva cancelada
+L-01372,C-01373,P03,Corredores,Inversión / renta,55,410000,2026-07-06,2026-07-24,2026-07-27,,perdido,,,reserva cancelada
+L-01373,C-01374,P03,Publicidad exterior,,75,530000,2025-08-03,,,,perdido,,,sin respuesta
+L-01374,C-01375,P03,Portales inmobiliarios,Inversión / renta,55,540000,2026-11-14,,,,perdido,,,sin respuesta
+L-01375,C-01376,P03,Publicidad exterior,Inversión / renta,75,680000,2026-05-25,,,,perdido,,,sin respuesta
+L-01376,C-01377,P03,Portales inmobiliarios,Primera vivienda,75,590000,2026-01-16,2026-02-16,2026-03-02,,perdido,,,reserva cancelada
+L-01377,C-01378,P03,Redes sociales,Primera vivienda,95,750000,2026-03-30,,,,perdido,,,sin respuesta
+L-01378,C-01379,P03,Redes sociales,Inversión / renta,55,460000,2026-06-22,,,,perdido,,,sin respuesta
+L-01379,C-01380,P03,Referidos,Primera vivienda,55,420000,2026-11-16,,,,activo,,,
+L-01380,C-01381,P03,Referidos,Cambio de vivienda,55,370000,2026-11-13,2026-11-15,,,perdido,,,no continuó
+L-01381,C-01382,P03,Portales inmobiliarios,Cambio de vivienda,55,520000,2026-02-14,,,,perdido,,,sin respuesta
+L-01382,C-01383,P03,Redes sociales,Primera vivienda,75,620000,2026-08-14,,,,perdido,,,sin respuesta
+L-01383,C-01384,P03,Redes sociales,Inversión / renta,95,640000,2025-10-15,,,,perdido,,,sin respuesta
+L-01384,C-01385,P03,Referidos,Primera vivienda,55,420000,2026-12-03,,,,activo,,,
+L-01385,C-01386,P03,Feria o evento,Primera vivienda,95,950000,2026-04-15,2026-05-01,,,perdido,,,no continuó
+L-01386,C-01387,P03,Redes sociales,Cambio de vivienda,55,460000,2025-03-18,2025-04-09,,,perdido,,,no continuó
+L-01387,C-01388,P03,Redes sociales,Primera vivienda,55,400000,2026-04-27,,,,perdido,,,sin respuesta
+L-01388,C-01389,P03,Redes sociales,Inversión / renta,75,550000,2026-03-11,2026-03-16,2026-04-04,,perdido,,,reserva cancelada
+L-01389,C-01390,P03,Portales inmobiliarios,Cambio de vivienda,55,510000,2026-04-29,,,,perdido,,,sin respuesta
+L-01390,C-01391,P03,Corredores,,95,800000,2026-05-26,2026-06-01,,,perdido,,,no continuó
+L-01391,C-01392,P03,Referidos,Inversión / renta,95,680000,2026-08-28,,,,perdido,,,sin respuesta
+L-01392,C-01393,P03,Portales inmobiliarios,Inversión / renta,95,880000,2026-11-03,,,,perdido,,,sin respuesta
+L-01393,C-01394,P03,Publicidad exterior,Primera vivienda,75,630000,2025-08-16,2025-09-28,,,perdido,,,no continuó
+L-01394,C-01395,P03,Corredores,Primera vivienda,55,450000,2026-10-14,2026-11-09,,,perdido,,,no continuó
+L-01395,C-01396,P03,Redes sociales,Cambio de vivienda,75,750000,2025-09-04,,,,perdido,,,sin respuesta
+L-01396,C-01397,P03,Referidos,Primera vivienda,55,410000,2026-12-02,,,,activo,,,
+L-01397,C-01398,P03,Corredores,Cambio de vivienda,75,640000,2025-11-22,,,,perdido,,,sin respuesta
+L-01398,C-01399,P03,Referidos,Primera vivienda,75,560000,2025-05-04,2025-05-18,,,perdido,,,no continuó
+L-01399,C-01400,P03,Portales inmobiliarios,Inversión / renta,55,440000,2026-12-10,,,,activo,,,
+L-01400,C-01401,P03,Redes sociales,Inversión / renta,95,700000,2026-11-13,,,,perdido,,,sin respuesta
+L-01401,C-01402,P03,Portales inmobiliarios,Primera vivienda,75,580000,2025-08-26,2025-09-14,,,perdido,,,no continuó
+L-01402,C-01403,P03,Corredores,Inversión / renta,95,800000,2026-12-22,,,,activo,,,
+L-01403,C-01404,P03,Redes sociales,Primera vivienda,95,650000,2026-07-16,,,,perdido,,,sin respuesta
+L-01404,C-01405,P03,Corredores,Inversión / renta,75,610000,2025-10-10,2025-10-21,,,perdido,,,no continuó
+L-01405,C-01406,P03,Redes sociales,Cambio de vivienda,75,540000,2025-09-14,,,,perdido,,,sin respuesta
+L-01406,C-01407,P03,Publicidad exterior,Inversión / renta,75,780000,2026-12-28,,,,activo,,,
+L-01407,C-01408,P03,Feria o evento,Primera vivienda,55,460000,2026-02-18,,,,perdido,,,sin respuesta
+L-01408,C-01409,P03,Feria o evento,Cambio de vivienda,75,780000,2026-08-03,2026-08-08,,,perdido,,,no continuó
+L-01409,C-01410,P03,Corredores,Cambio de vivienda,55,500000,2026-03-29,,,,perdido,,,sin respuesta
+L-01410,C-01411,P03,Redes sociales,Inversión / renta,75,610000,2025-12-10,2026-01-12,,,perdido,,,no continuó
+L-01411,C-01412,P03,Corredores,Inversión / renta,75,610000,2026-08-30,,,,perdido,,,sin respuesta
+L-01412,C-01413,P03,Referidos,Inversión / renta,55,420000,2025-07-17,,,,perdido,,,sin respuesta
+L-01413,C-01414,P03,Publicidad exterior,,95,830000,2026-04-27,2026-06-11,,,perdido,,,no continuó
+L-01414,C-01415,P03,Referidos,,95,710000,2026-12-03,,,,activo,,,
+L-01415,C-01416,P03,Redes sociales,Primera vivienda,75,530000,2025-10-17,,,,perdido,,,sin respuesta
+L-01416,C-01417,P03,Corredores,Primera vivienda,55,510000,2026-11-12,,,,perdido,,,sin respuesta
+L-01417,C-01418,P03,Redes sociales,Primera vivienda,55,390000,2026-02-01,2026-02-05,,,perdido,,,no continuó
+L-01418,C-01419,P03,Referidos,Primera vivienda,95,1010000,2026-12-14,2026-12-22,,,activo,,,
+L-01419,C-01420,P03,Redes sociales,Primera vivienda,95,770000,2026-10-01,2026-10-06,,,perdido,,,no continuó
+L-01420,C-01421,P03,Portales inmobiliarios,Cambio de vivienda,75,520000,2026-11-13,,,,perdido,,,sin respuesta
+L-01421,C-01422,P03,Portales inmobiliarios,Primera vivienda,55,580000,2026-06-21,,,,perdido,,,sin respuesta
+L-01422,C-01423,P03,Corredores,Primera vivienda,55,390000,2025-05-14,2025-05-19,,,perdido,,,no continuó
+L-01423,C-01424,P03,Portales inmobiliarios,Inversión / renta,95,770000,2026-02-23,,,,perdido,,,sin respuesta
+L-01424,C-01425,P03,Referidos,Inversión / renta,95,920000,2026-02-09,,,,perdido,,,sin respuesta
+L-01425,C-01426,P03,Redes sociales,Primera vivienda,95,980000,2026-09-19,,,,perdido,,,sin respuesta
+L-01426,C-01427,P03,Sala de ventas,Cambio de vivienda,75,610000,2025-10-14,,,,perdido,,,sin respuesta
+L-01427,C-01428,P03,Redes sociales,Inversión / renta,55,400000,2026-06-30,,,,perdido,,,sin respuesta
+L-01428,C-01429,P03,Portales inmobiliarios,Cambio de vivienda,75,740000,2026-09-10,2026-09-15,,,perdido,,,no continuó
+L-01429,C-01430,P03,Portales inmobiliarios,Inversión / renta,75,640000,2025-09-06,,,,perdido,,,sin respuesta
+L-01430,C-01431,P03,Redes sociales,Cambio de vivienda,55,550000,2026-03-15,,,,perdido,,,sin respuesta
+L-01431,C-01432,P03,Sala de ventas,Inversión / renta,95,770000,2026-12-03,2026-12-12,,,activo,,,
+L-01432,C-01433,P03,Publicidad exterior,Inversión / renta,55,460000,2025-09-15,,,,perdido,,,sin respuesta
+L-01433,C-01434,P03,Redes sociales,Primera vivienda,55,580000,2026-07-07,,,,perdido,,,sin respuesta
+L-01434,C-01435,P03,Portales inmobiliarios,Cambio de vivienda,55,580000,2026-07-10,,,,perdido,,,sin respuesta
+L-01435,C-01436,P03,Redes sociales,Primera vivienda,75,710000,2026-01-01,,,,perdido,,,sin respuesta
+L-01436,C-01437,P03,Feria o evento,Primera vivienda,95,830000,2026-10-06,,,,perdido,,,sin respuesta
+L-01437,C-01438,P03,Corredores,Primera vivienda,95,810000,2026-04-26,2026-04-29,,,perdido,,,no continuó
+L-01438,C-01439,P03,Redes sociales,Primera vivienda,95,980000,2026-01-02,2026-01-23,,,perdido,,,no continuó
+L-01439,C-01440,P03,Publicidad exterior,Inversión / renta,55,560000,2025-08-15,2025-09-02,,,perdido,,,no continuó
+L-01440,C-01441,P03,Redes sociales,Inversión / renta,55,400000,2026-03-01,,,,perdido,,,sin respuesta
+L-01441,C-01442,P03,Redes sociales,,75,770000,2026-12-09,,,,activo,,,
+L-01442,C-01443,P03,Redes sociales,Primera vivienda,55,550000,2025-12-05,,,,perdido,,,sin respuesta
+L-01443,C-01444,P03,Feria o evento,Primera vivienda,55,550000,2026-11-17,2026-12-05,,,activo,,,
+L-01444,C-01445,P03,Referidos,Cambio de vivienda,95,910000,2026-12-21,2026-12-24,,,activo,,,
+L-01445,C-01446,P03,Portales inmobiliarios,Primera vivienda,95,910000,2025-06-02,2025-06-08,,,perdido,,,no continuó
+L-01446,C-01447,P03,Redes sociales,Cambio de vivienda,55,380000,2026-10-07,,,,perdido,,,sin respuesta
+L-01447,C-01448,P03,Redes sociales,Cambio de vivienda,75,570000,2026-09-04,,,,perdido,,,sin respuesta
+L-01448,C-01449,P03,Redes sociales,Inversión / renta,95,730000,2025-04-21,,,,perdido,,,sin respuesta
+L-01449,C-01450,P03,Redes sociales,Primera vivienda,55,440000,2026-04-19,,,,perdido,,,sin respuesta
+L-01450,C-01451,P03,Portales inmobiliarios,Cambio de vivienda,55,540000,2025-05-08,,,,perdido,,,sin respuesta
+L-01451,C-01452,P03,Redes sociales,Primera vivienda,55,470000,2025-12-10,,,,perdido,,,sin respuesta
+L-01452,C-01453,P03,Redes sociales,Primera vivienda,75,650000,2026-03-27,,,,perdido,,,sin respuesta
+L-01453,C-01454,P03,Referidos,Primera vivienda,95,690000,2025-06-28,2025-07-05,,,perdido,,,no continuó
+L-01454,C-01455,P03,Feria o evento,Primera vivienda,55,580000,2026-04-21,,,,perdido,,,sin respuesta
+L-01455,C-01456,P03,Portales inmobiliarios,Primera vivienda,55,430000,2026-08-01,,,,perdido,,,sin respuesta
+L-01456,C-01457,P03,Publicidad exterior,Cambio de vivienda,55,560000,2026-07-19,,,,perdido,,,sin respuesta
+L-01457,C-01458,P03,Redes sociales,Primera vivienda,55,580000,2026-07-10,,,,perdido,,,sin respuesta
+L-01458,C-01459,P03,Publicidad exterior,Inversión / renta,95,950000,2026-10-24,,,,perdido,,,sin respuesta
+L-01459,C-01460,P03,Portales inmobiliarios,Inversión / renta,55,570000,2026-05-29,,,,perdido,,,sin respuesta
+L-01460,C-01461,P03,Publicidad exterior,Cambio de vivienda,55,490000,2025-09-10,,,,perdido,,,sin respuesta
+L-01461,C-01462,P03,Publicidad exterior,Cambio de vivienda,75,660000,2025-05-13,2025-05-25,,,perdido,,,no continuó
+L-01462,C-01463,P03,Portales inmobiliarios,,95,820000,2026-04-23,,,,perdido,,,sin respuesta
+L-01463,C-01464,P03,Referidos,Primera vivienda,55,580000,2026-11-20,,,,activo,,,
+L-01464,C-01465,P03,Feria o evento,Primera vivienda,95,870000,2025-03-06,,,,perdido,,,sin respuesta
+L-01465,C-01466,P03,Portales inmobiliarios,Inversión / renta,75,640000,2026-12-26,,,,activo,,,
+L-01466,C-01467,P03,Referidos,Primera vivienda,75,730000,2025-05-29,2025-06-02,,,perdido,,,no continuó
+L-01467,C-01468,P03,Redes sociales,Primera vivienda,55,560000,2025-05-26,,,,perdido,,,sin respuesta
+L-01468,C-01469,P03,Portales inmobiliarios,Primera vivienda,55,410000,2026-04-06,2026-04-21,,,perdido,,,no continuó
+L-01469,C-01470,P03,Corredores,,75,700000,2025-05-19,,,,perdido,,,sin respuesta
+L-01470,C-01471,P03,Portales inmobiliarios,,75,790000,2025-12-24,,,,perdido,,,sin respuesta
+L-01471,C-01472,P03,Redes sociales,Primera vivienda,55,580000,2026-07-19,,,,perdido,,,sin respuesta
+L-01472,C-01473,P03,Portales inmobiliarios,Cambio de vivienda,55,390000,2026-05-26,,,,perdido,,,sin respuesta
+L-01473,C-01474,P03,Corredores,Inversión / renta,75,670000,2026-04-05,,,,perdido,,,sin respuesta
+L-01474,C-01475,P03,Referidos,Cambio de vivienda,95,820000,2026-04-14,2026-04-23,,,perdido,,,no continuó
+L-01475,C-01476,P03,Sala de ventas,Primera vivienda,95,750000,2026-09-05,2026-09-06,2026-09-10,,perdido,,,reserva cancelada
+L-01476,C-01477,P03,Referidos,Cambio de vivienda,95,890000,2025-07-17,2025-07-22,,,perdido,,,no continuó
+L-01477,C-01478,P03,Feria o evento,Primera vivienda,95,1010000,2025-12-29,,,,perdido,,,sin respuesta
+L-01478,C-01479,P03,Sala de ventas,Primera vivienda,55,490000,2026-12-06,,,,activo,,,
+L-01479,C-01480,P03,Publicidad exterior,Inversión / renta,55,490000,2026-02-10,,,,perdido,,,sin respuesta
+L-01480,C-01481,P03,Referidos,,95,910000,2026-06-17,,,,perdido,,,sin respuesta
+L-01481,C-01482,P03,Portales inmobiliarios,,75,770000,2026-11-13,,,,perdido,,,sin respuesta
+L-01482,C-01483,P03,Portales inmobiliarios,,75,770000,2026-08-28,,,,perdido,,,sin respuesta
+L-01483,C-01484,P03,Portales inmobiliarios,Primera vivienda,55,470000,2025-11-13,,,,perdido,,,sin respuesta
+L-01484,C-01485,P03,Corredores,Primera vivienda,95,900000,2026-06-28,,,,perdido,,,sin respuesta
+L-01485,C-01486,P03,Redes sociales,Primera vivienda,95,950000,2025-07-11,,,,perdido,,,sin respuesta
+L-01486,C-01487,P03,Referidos,Cambio de vivienda,75,660000,2025-08-21,,,,perdido,,,sin respuesta
+L-01487,C-01488,P03,Referidos,Inversión / renta,75,780000,2025-06-19,,,,perdido,,,sin respuesta
+L-01488,C-01489,P03,Publicidad exterior,Primera vivienda,55,570000,2025-11-27,,,,perdido,,,sin respuesta
+L-01489,C-01490,P03,Corredores,Primera vivienda,75,680000,2026-10-15,,,,perdido,,,sin respuesta
+L-01490,C-01491,P03,Portales inmobiliarios,Inversión / renta,95,970000,2025-06-10,,,,perdido,,,sin respuesta
+L-01491,C-01492,P03,Publicidad exterior,Inversión / renta,55,470000,2026-11-13,,,,perdido,,,sin respuesta
+L-01492,C-01493,P03,Portales inmobiliarios,Cambio de vivienda,75,630000,2025-05-01,,,,perdido,,,sin respuesta
+L-01493,C-01494,P03,Publicidad exterior,,95,720000,2026-05-11,2026-06-22,,,perdido,,,no continuó
+L-01494,C-01495,P03,Redes sociales,Primera vivienda,55,420000,2025-12-05,,,,perdido,,,sin respuesta
+L-01495,C-01496,P03,Corredores,Primera vivienda,55,500000,2026-11-19,2026-12-08,,,activo,,,
+L-01496,C-01497,P03,Redes sociales,Primera vivienda,75,530000,2026-05-21,,,,perdido,,,sin respuesta
+L-01497,C-01498,P03,Redes sociales,Inversión / renta,55,500000,2026-04-18,,,,perdido,,,sin respuesta
+L-01498,C-01499,P03,Feria o evento,Inversión / renta,75,510000,2026-02-06,,,,perdido,,,sin respuesta
+L-01499,C-01500,P03,Feria o evento,Inversión / renta,55,490000,2026-08-08,2026-08-11,,,perdido,,,no continuó
+L-01500,C-01501,P03,Sala de ventas,Primera vivienda,75,650000,2025-10-07,2025-10-18,,,perdido,,,no continuó
+L-01501,C-01502,P03,Portales inmobiliarios,Primera vivienda,95,790000,2026-11-07,,,,perdido,,,sin respuesta
+L-01502,C-01503,P03,Redes sociales,Primera vivienda,95,750000,2025-05-28,,,,perdido,,,sin respuesta
+L-01503,C-01504,P03,Corredores,Cambio de vivienda,75,710000,2026-11-02,,,,perdido,,,sin respuesta
+L-01504,C-01505,P03,Redes sociales,Inversión / renta,55,400000,2026-05-18,2026-06-03,,,perdido,,,no continuó
+L-01505,C-01506,P03,Redes sociales,Primera vivienda,55,420000,2025-12-01,,,,perdido,,,sin respuesta
+L-01506,C-01507,P03,Referidos,Cambio de vivienda,75,730000,2026-04-04,,,,perdido,,,sin respuesta
+L-01507,C-01508,P03,Corredores,Cambio de vivienda,95,760000,2026-12-15,,,,activo,,,
+L-01508,C-01509,P03,Redes sociales,Primera vivienda,55,520000,2026-06-03,,,,perdido,,,sin respuesta
+L-01509,C-01510,P03,Referidos,Inversión / renta,55,440000,2025-04-04,,,,perdido,,,sin respuesta
+L-01510,C-01511,P03,Portales inmobiliarios,Cambio de vivienda,75,750000,2026-10-24,,,,perdido,,,sin respuesta
+L-01511,C-01512,P03,Referidos,Primera vivienda,55,390000,2026-03-21,2026-03-24,,,perdido,,,no continuó
+L-01512,C-01513,P03,Redes sociales,Primera vivienda,55,370000,2025-11-21,,,,perdido,,,sin respuesta
+L-01513,C-01514,P03,Redes sociales,Inversión / renta,55,520000,2025-12-04,2026-01-15,,,perdido,,,no continuó
+L-01514,C-01515,P03,Publicidad exterior,Primera vivienda,95,720000,2026-01-08,,,,perdido,,,sin respuesta
+L-01515,C-01516,P03,Redes sociales,,75,730000,2026-04-30,,,,perdido,,,sin respuesta
+L-01516,C-01517,P03,Portales inmobiliarios,Primera vivienda,55,440000,2025-12-15,,,,perdido,,,sin respuesta
+L-01517,C-01518,P03,Corredores,Primera vivienda,75,520000,2026-02-13,,,,perdido,,,sin respuesta
+L-01518,C-01519,P03,Referidos,Inversión / renta,55,560000,2026-03-16,2026-03-19,,,perdido,,,no continuó
+L-01519,C-01520,P03,Redes sociales,Primera vivienda,75,700000,2025-07-09,,,,perdido,,,sin respuesta
+L-01520,C-01521,P03,Redes sociales,Primera vivienda,75,710000,2026-01-09,,,,perdido,,,sin respuesta
+L-01521,C-01522,P03,Portales inmobiliarios,Primera vivienda,75,550000,2025-10-05,2025-10-18,,,perdido,,,no continuó
+L-01522,C-01523,P03,Portales inmobiliarios,Inversión / renta,75,760000,2025-09-11,,,,perdido,,,sin respuesta
+L-01523,C-01524,P03,Sala de ventas,Primera vivienda,95,760000,2026-11-19,2026-11-24,,,activo,,,
+L-01524,C-01525,P03,Portales inmobiliarios,Primera vivienda,55,500000,2025-09-24,,,,perdido,,,sin respuesta
+L-01525,C-01526,P03,Feria o evento,Inversión / renta,75,750000,2025-08-21,2025-08-29,,,perdido,,,no continuó
+L-01526,C-01527,P03,Referidos,Cambio de vivienda,95,1000000,2026-10-29,2026-11-05,,,perdido,,,no continuó
+L-01527,C-01528,P03,Redes sociales,Inversión / renta,55,520000,2026-05-15,,,,perdido,,,sin respuesta
+L-01528,C-01529,P03,Referidos,Primera vivienda,95,950000,2026-09-02,,,,perdido,,,sin respuesta
+L-01529,C-01530,P03,Redes sociales,Primera vivienda,55,490000,2025-07-28,2025-08-02,,,perdido,,,no continuó
+L-01530,C-01531,P03,Redes sociales,Cambio de vivienda,55,570000,2025-07-12,,,,perdido,,,sin respuesta

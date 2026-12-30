@@ -1,0 +1,13 @@
+persona_id,role_id,full_name,org_id,project_id,unit_id,customer_id,resident_id
+buyer_pre,comprador_preentrega,Mariana Estrada Cifuentes,ORG-D1,P01,P01-TN-804,C-00001,
+owner,propietario,Andrés Barrios Lemus,ORG-D1,P01,P01-TN-704,C-00002,R-0027
+tenant,inquilino,Valeria Monzón Pineda,ORG-D1,P01,P01-TN-302,C-00003,R-0009
+developer,desarrolladora,Lucía Ortega Dávila,ORG-D1,P01,,,
+supervisor,supervisor,Roberto Chávez Juárez,ORG-D1,P01,,,
+inspector,inspector,Paola Reyes Maldonado,ORG-D1,P01,,,
+admin,administracion,Gabriela Soto Najarro,ORG-A1,P01,,,
+security,seguridad,Daniel Pérez Ovalle,ORG-A1,P01,,,
+supplier,proveedor,Esteban Cabrera Figueroa,ORG-S02,P01,,,
+coordinator,coordinador_servicios,Karla Méndez Recinos,ORG-ROOMI,P01,,,
+technician,tecnico,Luis Pop Tzoc,ORG-ROOMI,P01,,,
+superadmin,superadmin,Equipo ROOMI,ORG-ROOMI,P01,,,

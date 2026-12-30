@@ -1,0 +1,566 @@
+{
+ "staging": [
+  {
+   "check": "unicidad:stg_units.unit_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_sales.sale_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_sales.unit_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_leads.lead_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_payments.payment_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_amenity_bookings.booking_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_access_passes.pass_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_work_orders.work_order_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_customers.customer_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_customers.email",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_incidents.incident_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_move_requests.move_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_products.product_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_order_lines.line_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_residents.resident_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_observations.observation_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_construction_events.event_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "unicidad:stg_parking_spaces.space_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_towers.project_id->stg_projects.project_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_units.tower_id->stg_towers.tower_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_units.unit_type_id->stg_unit_types.unit_type_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_sales.unit_id->stg_units.unit_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_sales.lead_id->stg_leads.lead_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_sales.customer_id->stg_customers.customer_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_leads.customer_id->stg_customers.customer_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_payments.sale_id->stg_sales.sale_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_residents.unit_id->stg_units.unit_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_residents.customer_id->stg_customers.customer_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_construction_progress.unit_id->stg_units.unit_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_inspections.unit_id->stg_units.unit_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_observations.inspection_id->stg_inspections.inspection_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_amenity_bookings.amenity_id->stg_amenities.amenity_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_amenity_bookings.resident_id->stg_residents.resident_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_access_passes.resident_id->stg_residents.resident_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_access_events.pass_id->stg_access_passes.pass_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_move_requests.resident_id->stg_residents.resident_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_incidents.resident_id->stg_residents.resident_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_incident_events.incident_id->stg_incidents.incident_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_products.supplier_id->stg_suppliers.supplier_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_order_lines.order_id->stg_orders.order_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_order_lines.product_id->stg_products.product_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_orders.unit_id->stg_units.unit_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_work_orders.service_code->stg_services_catalog.service_code",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_work_orders.technician_id->stg_technicians.technician_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_work_orders.resident_id->stg_residents.resident_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_supplier_projects.supplier_id->stg_suppliers.supplier_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_group_buys.product_id->stg_products.product_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "integridad:stg_personas.unit_id->stg_units.unit_id",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "rango:avance 0-100",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "rango:pesos de partidas suman 100",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "rango:satisfacción 1-5",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "rango:calificación servicio 1-5",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "rango:inspección conforme+observado+na = items",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "rango:comisión 0-15%",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "montos:precios positivos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "montos:cuotas suman enganche",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "montos:pagado <= debido y coherente con estado",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "montos:líneas de orden = qty*precio*(1-desc)",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "montos:total de orden = suma de líneas",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "montos:margen de servicio con costos definidos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:pagos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:pagos futuros no pagados antes de hoy",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:pases",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:eventos de acceso solo pases válidos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:mudanzas",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:incidentes resueltos tienen fecha",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:incidentes sin tiempos negativos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:reservas",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:reservas pasadas no confirmadas",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:parqueos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:órdenes de trabajo con técnico desde asignación",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:entregadas tienen avance 100",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:entrega no futura",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "estados:avance real no decrece",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:embudo (compra ⊂ reserva ⊂ visita)",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:lead comprado ↔ venta",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:venta antes de entrega",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:unidades entregadas vendidas",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "proyectos:venta/unidad",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "proyectos:unidad/torre",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "proyectos:reservas amenidad/unidad",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "proyectos:pases/unidad",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "proyectos:mudanzas/unidad",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "proyectos:órdenes de trabajo/unidad",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "proyectos:órdenes compra/unidad",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "proyectos:incidentes/unidad",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "proyectos:productos solo en proyectos con oferta",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:residente en unidad entregada",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:aforo de amenidades",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:parqueos por proyecto",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:unidad 804 central",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:804 enganche pagado Q60,000 de Q100,000",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "coherencia:avance de unidades = ponderado del corte",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "privacidad:correos sintéticos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "privacidad:teléfonos sintéticos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "privacidad:documentos enmascarados",
+   "violations": 0,
+   "passed": true
+  }
+ ],
+ "marts": [
+  {
+   "check": "marts:fact_sales = ventas origen",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:fact_sales_funnel = leads",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:fact_payments = pagos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:fact_services = órdenes",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:fact_orders = líneas",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:fact_incidents = incidentes",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:fact_bookings = reservas",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:fact_construction_progress = snapshots",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:fact_access_events = eventos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:cube_funnel suma leads",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:cube_sales suma ingresos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:cube_orders suma GMV",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:cube_services suma órdenes",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:cube_incidents suma",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:claves nulas en hechos",
+   "violations": 0,
+   "passed": true
+  },
+  {
+   "check": "marts:kpi compras = ventas",
+   "violations": 0,
+   "passed": true
+  }
+ ]
+}

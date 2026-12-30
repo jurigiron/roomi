@@ -1,0 +1,19 @@
+amenity_id,project_id,name,kind,booking_mode,capacity,open_time,close_time,slot_minutes,max_hours,advance_days,requires_deposit,rules
+P01-AM1,P01,Gimnasio,gimnasio,shared,10,06:00,21:00,60,1,7,false,Uso con toalla y calzado deportivo. Menores de 14 años acompañados.
+P01-AM2,P01,Rooftop,rooftop,exclusive,30,10:00,22:00,60,3,30,true,Música hasta las 21:00. Limpieza incluida. Depósito reembolsable simulado.
+P01-AM3,P01,Piscina,piscina,shared,20,08:00,20:00,60,2,7,false,Ducha previa obligatoria. Menores siempre acompañados.
+P01-AM4,P01,Salón social,salon,exclusive,40,09:00,23:00,60,4,30,true,Eventos hasta las 22:00. Depósito reembolsable simulado.
+P01-AM5,P01,Coworking,coworking,shared,8,07:00,21:00,60,4,7,false,Espacio silencioso. Llamadas en cabinas.
+P01-AM6,P01,Área infantil,infantil,shared,12,09:00,19:00,60,2,7,false,Menores de 10 años con adulto responsable.
+P02-AM1,P02,Gimnasio,gimnasio,shared,10,06:00,21:00,60,1,7,false,Uso con toalla y calzado deportivo. Menores de 14 años acompañados.
+P02-AM2,P02,Rooftop,rooftop,exclusive,30,10:00,22:00,60,3,30,true,Música hasta las 21:00. Limpieza incluida. Depósito reembolsable simulado.
+P02-AM3,P02,Piscina,piscina,shared,20,08:00,20:00,60,2,7,false,Ducha previa obligatoria. Menores siempre acompañados.
+P02-AM4,P02,Salón social,salon,exclusive,40,09:00,23:00,60,4,30,true,Eventos hasta las 22:00. Depósito reembolsable simulado.
+P02-AM5,P02,Coworking,coworking,shared,8,07:00,21:00,60,4,7,false,Espacio silencioso. Llamadas en cabinas.
+P02-AM6,P02,Área infantil,infantil,shared,12,09:00,19:00,60,2,7,false,Menores de 10 años con adulto responsable.
+P03-AM1,P03,Gimnasio,gimnasio,shared,10,06:00,21:00,60,1,7,false,Uso con toalla y calzado deportivo. Menores de 14 años acompañados.
+P03-AM2,P03,Rooftop,rooftop,exclusive,30,10:00,22:00,60,3,30,true,Música hasta las 21:00. Limpieza incluida. Depósito reembolsable simulado.
+P03-AM3,P03,Piscina,piscina,shared,20,08:00,20:00,60,2,7,false,Ducha previa obligatoria. Menores siempre acompañados.
+P03-AM4,P03,Salón social,salon,exclusive,40,09:00,23:00,60,4,30,true,Eventos hasta las 22:00. Depósito reembolsable simulado.
+P03-AM5,P03,Coworking,coworking,shared,8,07:00,21:00,60,4,7,false,Espacio silencioso. Llamadas en cabinas.
+P03-AM6,P03,Área infantil,infantil,shared,12,09:00,19:00,60,2,7,false,Menores de 10 años con adulto responsable.

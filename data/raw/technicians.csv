@@ -1,0 +1,9 @@
+technician_id,full_name,specialty,skills,hourly_cost_gtq,rating,weekly_capacity_hours,active
+T01,Luis Pop Tzoc,plomeria,plomeria|calentador,70,4.8,40,true
+T02,Kevin Morales Aguilar,electricidad,electricidad|calentador|electrodomestico,75,4.7,40,true
+T03,Mario Tzoc Batz,carpinteria,carpinteria|general|cortinas,65,4.6,40,true
+T04,Javier Colindres Ruiz,general,general|cortinas|television|electrodomestico|microondas,60,4.5,40,true
+T05,Rosa Choc Estrada,electrodomesticos,electrodomestico|microondas|television|calentador,70,4.9,40,true
+T06,Óscar Batz Villatoro,plomeria,plomeria|calentador|general,70,4.4,40,true
+T07,Diego Alvarado Paz,electricidad,electricidad|television|microondas,75,4.6,40,true
+T08,Henry Ajú Cabrera,general,general|television|cortinas|carpinteria,60,4.7,40,true

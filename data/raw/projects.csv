@@ -1,0 +1,4 @@
+project_id,name,developer_org_id,admin_org_id,municipality,zone,address,launch_date,planned_final_delivery,visitor_parking_spaces
+P01,Alameda 15,ORG-D1,ORG-A1,Guatemala,Zona 15,Boulevard Vista Hermosa 18-40,2024-07-01,2027-12-15,12
+P02,Bosques de San Cristóbal,ORG-D1,ORG-A2,Mixco,San Cristóbal,Calzada San Cristóbal 4-12,2024-10-01,2027-11-30,12
+P03,Parque Ceiba,ORG-D2,ORG-A3,Santa Catarina Pinula,Km 14,Ruta a El Salvador Km 14.5,2025-03-01,2028-06-30,16

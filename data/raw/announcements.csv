@@ -1,0 +1,22 @@
+announcement_id,project_id,type,title,body,publish_at,status,author,pinned
+AN-0001,P01,mantenimiento,Mantenimiento de ascensores,Se realizará mantenimiento preventivo de ascensores el próximo martes de 09:00 a 13:00. Se mantendrá un ascensor en servicio.,2026-12-26 09:00:00,publicado,Administración,true
+AN-0002,P01,corte_servicio,Corte programado de agua,Habrá un corte de agua por limpieza de cisternas el jueves de 08:00 a 12:00.,2026-12-23 09:00:00,publicado,Administración,false
+AN-0003,P01,reunion,Reunión de vecinos de enero,Revisaremos presupuesto de mantenimiento y turnos de seguridad. Se transmitirá el acta.,2027-01-06 09:00:00,programado,Administración,false
+AN-0004,P01,evento,Convivio de fin de año en el rooftop,Te esperamos el 30 de diciembre a las 18:00. Cada vecino puede llevar un platillo.,2026-12-19 09:00:00,publicado,Administración,false
+AN-0005,P01,asamblea,Asamblea ordinaria,Convocatoria a asamblea ordinaria de propietarios. Agenda disponible en el pasaporte digital.,2027-01-13 09:00:00,programado,Administración,false
+AN-0006,P01,reglamento,Actualización del horario de mudanzas,A partir de enero las mudanzas se programan de lunes a sábado entre 08:00 y 17:00.,2026-12-15 09:00:00,publicado,Administración,false
+AN-0007,P01,mantenimiento,Revisión de bombas de presión,El equipo técnico revisará las bombas el viernes por la mañana.,2027-01-01 09:00:00,borrador,Administración,false
+AN-0008,P02,mantenimiento,Mantenimiento de ascensores,Se realizará mantenimiento preventivo de ascensores el próximo martes de 09:00 a 13:00. Se mantendrá un ascensor en servicio.,2026-12-26 09:00:00,publicado,Administración,true
+AN-0009,P02,corte_servicio,Corte programado de agua,Habrá un corte de agua por limpieza de cisternas el jueves de 08:00 a 12:00.,2026-12-23 09:00:00,publicado,Administración,false
+AN-0010,P02,reunion,Reunión de vecinos de enero,Revisaremos presupuesto de mantenimiento y turnos de seguridad. Se transmitirá el acta.,2027-01-06 09:00:00,programado,Administración,false
+AN-0011,P02,evento,Convivio de fin de año en el rooftop,Te esperamos el 30 de diciembre a las 18:00. Cada vecino puede llevar un platillo.,2026-12-19 09:00:00,publicado,Administración,false
+AN-0012,P02,asamblea,Asamblea ordinaria,Convocatoria a asamblea ordinaria de propietarios. Agenda disponible en el pasaporte digital.,2027-01-13 09:00:00,programado,Administración,false
+AN-0013,P02,reglamento,Actualización del horario de mudanzas,A partir de enero las mudanzas se programan de lunes a sábado entre 08:00 y 17:00.,2026-12-15 09:00:00,publicado,Administración,false
+AN-0014,P02,mantenimiento,Revisión de bombas de presión,El equipo técnico revisará las bombas el viernes por la mañana.,2027-01-01 09:00:00,borrador,Administración,false
+AN-0015,P03,mantenimiento,Mantenimiento de ascensores,Se realizará mantenimiento preventivo de ascensores el próximo martes de 09:00 a 13:00. Se mantendrá un ascensor en servicio.,2026-12-26 09:00:00,publicado,Administración,true
+AN-0016,P03,corte_servicio,Corte programado de agua,Habrá un corte de agua por limpieza de cisternas el jueves de 08:00 a 12:00.,2026-12-23 09:00:00,publicado,Administración,false
+AN-0017,P03,reunion,Reunión de vecinos de enero,Revisaremos presupuesto de mantenimiento y turnos de seguridad. Se transmitirá el acta.,2027-01-06 09:00:00,programado,Administración,false
+AN-0018,P03,evento,Convivio de fin de año en el rooftop,Te esperamos el 30 de diciembre a las 18:00. Cada vecino puede llevar un platillo.,2026-12-19 09:00:00,publicado,Administración,false
+AN-0019,P03,asamblea,Asamblea ordinaria,Convocatoria a asamblea ordinaria de propietarios. Agenda disponible en el pasaporte digital.,2027-01-13 09:00:00,programado,Administración,false
+AN-0020,P03,reglamento,Actualización del horario de mudanzas,A partir de enero las mudanzas se programan de lunes a sábado entre 08:00 y 17:00.,2026-12-15 09:00:00,publicado,Administración,false
+AN-0021,P03,mantenimiento,Revisión de bombas de presión,El equipo técnico revisará las bombas el viernes por la mañana.,2027-01-01 09:00:00,borrador,Administración,false

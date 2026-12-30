@@ -1,0 +1,31 @@
+listing_id,project_id,seller_resident_id,unit_id,title,description,category,price_gtq,condition,status,created_at,motif
+LS-0001,P01,R-0001,P01-TN-101,Mesa auxiliar,"Mesa auxiliar en buen estado. Entrega en el edificio, trato directo entre vecinos.",Muebles,350,Buen estado,disponible,2026-12-26 11:42:00,mesa
+LS-0002,P01,R-0004,P01-TN-201,Cortinas sin uso,"Cortinas sin uso en nuevo. Entrega en el edificio, trato directo entre vecinos.",Hogar,400,Nuevo,disponible,2026-12-19 11:42:00,cortina
+LS-0003,P01,R-0007,P01-TN-204,Silla de escritorio,"Silla de escritorio en buen estado. Entrega en el edificio, trato directo entre vecinos.",Muebles,275,Buen estado,reservado,2026-12-12 11:42:00,silla
+LS-0004,P01,R-0010,P01-TN-303,Cajas de mudanza,"Cajas de mudanza en usado. Entrega en el edificio, trato directo entre vecinos.",Donación,0,Usado,disponible,2026-11-30 11:42:00,cajas
+LS-0005,P01,R-0013,P01-TN-402,Lámpara de pie,"Lámpara de pie en buen estado. Entrega en el edificio, trato directo entre vecinos.",Iluminación,220,Buen estado,vendido,2026-12-10 11:42:00,lampara
+LS-0006,P01,R-0016,P01-TN-501,Bicicleta de montaña,"Bicicleta de montaña en usado. Entrega en el edificio, trato directo entre vecinos.",Deportes,1200,Usado,disponible,2026-12-15 11:42:00,bici
+LS-0007,P01,R-0019,P01-TN-504,Cuna convertible,"Cuna convertible en buen estado. Entrega en el edificio, trato directo entre vecinos.",Infantil,900,Buen estado,reservado,2026-12-19 11:42:00,cuna
+LS-0008,P01,R-0030,P01-TS-103,Microondas compacto,"Microondas compacto en buen estado. Entrega en el edificio, trato directo entre vecinos.",Electrodomésticos,450,Buen estado,disponible,2026-12-11 11:42:00,micro
+LS-0009,P01,R-0033,P01-TS-202,Espejo de pared,"Espejo de pared en nuevo. Entrega en el edificio, trato directo entre vecinos.",Decoración,180,Nuevo,disponible,2026-12-21 11:42:00,espejo
+LS-0010,P01,R-0039,P01-TS-401,Librero de madera,"Librero de madera en usado. Entrega en el edificio, trato directo entre vecinos.",Muebles,600,Usado,reservado,2026-12-02 11:42:00,librero
+LS-0011,P02,R-0043,P02-T1-101,Mesa auxiliar,"Mesa auxiliar en buen estado. Entrega en el edificio, trato directo entre vecinos.",Muebles,350,Buen estado,vendido,2026-12-09 11:42:00,mesa
+LS-0012,P02,R-0046,P02-T1-104,Cortinas sin uso,"Cortinas sin uso en nuevo. Entrega en el edificio, trato directo entre vecinos.",Hogar,400,Nuevo,vendido,2026-11-23 11:42:00,cortina
+LS-0013,P02,R-0049,P02-T1-203,Silla de escritorio,"Silla de escritorio en buen estado. Entrega en el edificio, trato directo entre vecinos.",Muebles,275,Buen estado,reservado,2026-12-05 11:42:00,silla
+LS-0014,P02,R-0052,P02-T1-302,Cajas de mudanza,"Cajas de mudanza en usado. Entrega en el edificio, trato directo entre vecinos.",Donación,0,Usado,reservado,2026-11-23 11:42:00,cajas
+LS-0015,P02,R-0055,P02-T1-401,Lámpara de pie,"Lámpara de pie en buen estado. Entrega en el edificio, trato directo entre vecinos.",Iluminación,220,Buen estado,disponible,2026-11-30 11:42:00,lampara
+LS-0016,P02,R-0058,P02-T1-501,Bicicleta de montaña,"Bicicleta de montaña en usado. Entrega en el edificio, trato directo entre vecinos.",Deportes,1200,Usado,disponible,2026-12-26 11:42:00,bici
+LS-0017,P02,R-0061,P02-T1-504,Cuna convertible,"Cuna convertible en buen estado. Entrega en el edificio, trato directo entre vecinos.",Infantil,900,Buen estado,reservado,2026-12-20 11:42:00,cuna
+LS-0018,P02,R-0064,P02-T1-603,Microondas compacto,"Microondas compacto en buen estado. Entrega en el edificio, trato directo entre vecinos.",Electrodomésticos,450,Buen estado,disponible,2026-12-16 11:42:00,micro
+LS-0019,P02,R-0071,P02-T2-203,Espejo de pared,"Espejo de pared en nuevo. Entrega en el edificio, trato directo entre vecinos.",Decoración,180,Nuevo,disponible,2026-12-24 11:42:00,espejo
+LS-0020,P02,R-0075,P02-T2-303,Librero de madera,"Librero de madera en usado. Entrega en el edificio, trato directo entre vecinos.",Muebles,600,Usado,disponible,2026-12-20 11:42:00,librero
+LS-0021,P03,R-0077,P03-TA-101,Mesa auxiliar,"Mesa auxiliar en buen estado. Entrega en el edificio, trato directo entre vecinos.",Muebles,350,Buen estado,disponible,2026-12-25 11:42:00,mesa
+LS-0022,P03,R-0077,P03-TA-101,Cortinas sin uso,"Cortinas sin uso en nuevo. Entrega en el edificio, trato directo entre vecinos.",Hogar,400,Nuevo,vendido,2026-12-12 11:42:00,cortina
+LS-0023,P03,R-0077,P03-TA-101,Silla de escritorio,"Silla de escritorio en buen estado. Entrega en el edificio, trato directo entre vecinos.",Muebles,275,Buen estado,disponible,2026-12-10 11:42:00,silla
+LS-0024,P03,R-0077,P03-TA-101,Cajas de mudanza,"Cajas de mudanza en usado. Entrega en el edificio, trato directo entre vecinos.",Donación,0,Usado,reservado,2026-11-25 11:42:00,cajas
+LS-0025,P03,R-0077,P03-TA-101,Lámpara de pie,"Lámpara de pie en buen estado. Entrega en el edificio, trato directo entre vecinos.",Iluminación,220,Buen estado,disponible,2026-12-18 11:42:00,lampara
+LS-0026,P03,R-0077,P03-TA-101,Bicicleta de montaña,"Bicicleta de montaña en usado. Entrega en el edificio, trato directo entre vecinos.",Deportes,1200,Usado,disponible,2026-12-27 11:42:00,bici
+LS-0027,P03,R-0077,P03-TA-101,Cuna convertible,"Cuna convertible en buen estado. Entrega en el edificio, trato directo entre vecinos.",Infantil,900,Buen estado,disponible,2026-12-01 11:42:00,cuna
+LS-0028,P03,R-0077,P03-TA-101,Microondas compacto,"Microondas compacto en buen estado. Entrega en el edificio, trato directo entre vecinos.",Electrodomésticos,450,Buen estado,disponible,2026-12-13 11:42:00,micro
+LS-0029,P03,R-0077,P03-TA-101,Espejo de pared,"Espejo de pared en nuevo. Entrega en el edificio, trato directo entre vecinos.",Decoración,180,Nuevo,disponible,2026-12-05 11:42:00,espejo
+LS-0030,P03,R-0077,P03-TA-101,Librero de madera,"Librero de madera en usado. Entrega en el edificio, trato directo entre vecinos.",Muebles,600,Usado,reservado,2026-11-21 11:42:00,librero

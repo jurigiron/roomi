@@ -1,0 +1,514 @@
+observation_id,inspection_id,unit_id,category,room,description,severity,opened_date,closed_date,status,responsible,kind
+OBS-00001,INS-00001,P01-TN-101,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,menor,2026-06-24,2026-06-30,cerrada,Subcontratista plomería,entrega
+OBS-00002,INS-00001,P01-TN-101,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-06-24,2026-07-03,cerrada,Subcontratista eléctrico,entrega
+OBS-00003,INS-00001,P01-TN-101,Puertas,Dormitorio 2,Observación de puertas detectada en inspección de entrega.,moderada,2026-06-24,2026-07-12,cerrada,Carpintería de obra,entrega
+OBS-00004,INS-00001,P01-TN-101,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-06-24,2026-07-02,cerrada,Carpintería de obra,entrega
+OBS-00005,INS-00001,P01-TN-101,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-06-24,2026-06-30,cerrada,Cuadrilla de acabados,entrega
+OBS-00006,INS-00003,P01-TN-102,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-06-24,2026-07-03,cerrada,Subcontratista eléctrico,entrega
+OBS-00007,INS-00003,P01-TN-102,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-06-24,2026-07-04,cerrada,Cuadrilla de acabados,entrega
+OBS-00008,INS-00003,P01-TN-102,Puertas,Dormitorio 2,Observación de puertas detectada en inspección de entrega.,moderada,2026-06-24,2026-06-29,cerrada,Subcontratista eléctrico,entrega
+OBS-00009,INS-00003,P01-TN-102,Puertas,Dormitorio principal,Observación de puertas detectada en inspección de entrega.,menor,2026-06-24,2026-07-03,cerrada,Subcontratista plomería,entrega
+OBS-00010,INS-00003,P01-TN-102,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-06-24,2026-07-02,cerrada,Subcontratista plomería,entrega
+OBS-00011,INS-00003,P01-TN-102,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,mayor,2026-06-24,2026-07-08,cerrada,Subcontratista eléctrico,entrega
+OBS-00012,INS-00003,P01-TN-102,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-06-24,2026-06-30,cerrada,Subcontratista eléctrico,entrega
+OBS-00013,INS-00003,P01-TN-102,Iluminación,Dormitorio 2,Observación de iluminación detectada en inspección de entrega.,menor,2026-06-24,2026-06-30,cerrada,Carpintería de obra,entrega
+OBS-00014,INS-00003,P01-TN-102,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-06-24,2026-07-02,cerrada,Subcontratista plomería,entrega
+OBS-00015,INS-00003,P01-TN-102,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-06-24,2026-07-07,cerrada,Carpintería de obra,entrega
+OBS-00016,INS-00003,P01-TN-102,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,menor,2026-06-24,2026-06-28,cerrada,Subcontratista eléctrico,entrega
+OBS-00017,INS-00003,P01-TN-102,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,mayor,2026-06-24,2026-07-21,cerrada,Cuadrilla de acabados,entrega
+OBS-00018,INS-00005,P01-TN-103,Puertas,Dormitorio principal,Observación de puertas detectada en inspección de entrega.,mayor,2026-06-23,2026-07-20,cerrada,Subcontratista eléctrico,entrega
+OBS-00019,INS-00005,P01-TN-103,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-06-23,2026-06-30,cerrada,Subcontratista plomería,entrega
+OBS-00020,INS-00005,P01-TN-103,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-06-23,2026-06-29,cerrada,Carpintería de obra,entrega
+OBS-00021,INS-00007,P01-TN-104,Pisos,Sala-comedor,Observación de pisos detectada en inspección de entrega.,menor,2026-06-21,2026-06-26,cerrada,Subcontratista plomería,entrega
+OBS-00022,INS-00007,P01-TN-104,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-06-21,2026-07-02,cerrada,Subcontratista plomería,entrega
+OBS-00023,INS-00007,P01-TN-104,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-06-21,2026-06-30,cerrada,Carpintería de obra,entrega
+OBS-00024,INS-00007,P01-TN-104,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-06-21,2026-07-02,cerrada,Cuadrilla de acabados,entrega
+OBS-00025,INS-00009,P01-TN-201,Pisos,Sala-comedor,Observación de pisos detectada en inspección de entrega.,menor,2026-06-22,2026-06-28,cerrada,Subcontratista plomería,entrega
+OBS-00026,INS-00009,P01-TN-201,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-06-22,2026-06-29,cerrada,Subcontratista plomería,entrega
+OBS-00027,INS-00009,P01-TN-201,Ventanas,Dormitorio 2,Observación de ventanas detectada en inspección de entrega.,menor,2026-06-22,2026-06-24,cerrada,Subcontratista plomería,entrega
+OBS-00028,INS-00009,P01-TN-201,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-06-22,2026-06-26,cerrada,Cuadrilla de acabados,entrega
+OBS-00029,INS-00009,P01-TN-201,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,mayor,2026-06-22,2026-07-16,cerrada,Subcontratista eléctrico,entrega
+OBS-00030,INS-00011,P01-TN-202,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-06-26,2026-07-02,cerrada,Carpintería de obra,entrega
+OBS-00031,INS-00011,P01-TN-202,Ventanas,Sala-comedor,Observación de ventanas detectada en inspección de entrega.,menor,2026-06-26,2026-07-05,cerrada,Carpintería de obra,entrega
+OBS-00032,INS-00011,P01-TN-202,Ventanas,Dormitorio principal,Observación de ventanas detectada en inspección de entrega.,menor,2026-06-26,2026-06-29,cerrada,Subcontratista eléctrico,entrega
+OBS-00033,INS-00011,P01-TN-202,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-06-26,2026-07-05,cerrada,Cuadrilla de acabados,entrega
+OBS-00034,INS-00011,P01-TN-202,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,moderada,2026-06-26,2026-07-03,cerrada,Subcontratista plomería,entrega
+OBS-00035,INS-00011,P01-TN-202,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-06-26,,abierta,Subcontratista eléctrico,entrega
+OBS-00036,INS-00011,P01-TN-202,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,mayor,2026-06-26,2026-07-12,cerrada,Subcontratista plomería,entrega
+OBS-00037,INS-00011,P01-TN-202,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-06-26,2026-06-28,cerrada,Carpintería de obra,entrega
+OBS-00038,INS-00011,P01-TN-202,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,moderada,2026-06-26,2026-07-13,cerrada,Subcontratista eléctrico,entrega
+OBS-00039,INS-00011,P01-TN-202,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-06-26,2026-07-01,cerrada,Subcontratista eléctrico,entrega
+OBS-00040,INS-00013,P01-TN-203,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-06-15,2026-06-21,cerrada,Carpintería de obra,entrega
+OBS-00041,INS-00013,P01-TN-203,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-06-15,2026-06-17,cerrada,Carpintería de obra,entrega
+OBS-00042,INS-00013,P01-TN-203,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-06-15,2026-06-22,cerrada,Subcontratista plomería,entrega
+OBS-00043,INS-00013,P01-TN-203,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-06-15,2026-06-17,cerrada,Carpintería de obra,entrega
+OBS-00044,INS-00015,P01-TN-204,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-06-12,2026-06-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00045,INS-00015,P01-TN-204,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-06-12,,abierta,Carpintería de obra,entrega
+OBS-00046,INS-00015,P01-TN-204,Ventanas,Dormitorio principal,Observación de ventanas detectada en inspección de entrega.,menor,2026-06-12,2026-06-18,cerrada,Cuadrilla de acabados,entrega
+OBS-00047,INS-00015,P01-TN-204,Puertas,Dormitorio 2,Observación de puertas detectada en inspección de entrega.,menor,2026-06-12,2026-06-15,cerrada,Subcontratista plomería,entrega
+OBS-00048,INS-00015,P01-TN-204,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-06-12,2026-06-20,cerrada,Carpintería de obra,entrega
+OBS-00049,INS-00015,P01-TN-204,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-06-12,2026-06-20,cerrada,Subcontratista plomería,entrega
+OBS-00050,INS-00015,P01-TN-204,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-06-12,2026-06-17,cerrada,Subcontratista eléctrico,entrega
+OBS-00051,INS-00015,P01-TN-204,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-06-12,2026-06-26,cerrada,Subcontratista eléctrico,entrega
+OBS-00052,INS-00015,P01-TN-204,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,menor,2026-06-12,2026-06-15,cerrada,Subcontratista eléctrico,entrega
+OBS-00053,INS-00015,P01-TN-204,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,menor,2026-06-12,2026-06-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00054,INS-00017,P01-TN-301,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,menor,2026-06-21,2026-06-26,cerrada,Subcontratista plomería,entrega
+OBS-00055,INS-00018,P01-TN-302,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-06-23,2026-06-27,cerrada,Subcontratista eléctrico,entrega
+OBS-00056,INS-00018,P01-TN-302,Grifos y sanitarios,Sala-comedor,Observación de grifos y sanitarios detectada en inspección de entrega.,moderada,2026-06-23,,abierta,Cuadrilla de acabados,entrega
+OBS-00057,INS-00018,P01-TN-302,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,moderada,2026-06-23,2026-06-30,cerrada,Subcontratista plomería,entrega
+OBS-00058,INS-00018,P01-TN-302,Iluminación,Sala-comedor,Observación de iluminación detectada en inspección de entrega.,menor,2026-06-23,2026-06-29,cerrada,Cuadrilla de acabados,entrega
+OBS-00059,INS-00018,P01-TN-302,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-06-23,2026-06-28,cerrada,Cuadrilla de acabados,entrega
+OBS-00060,INS-00018,P01-TN-302,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,menor,2026-06-23,2026-06-27,cerrada,Subcontratista eléctrico,entrega
+OBS-00061,INS-00018,P01-TN-302,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,menor,2026-06-23,2026-07-01,cerrada,Carpintería de obra,entrega
+OBS-00062,INS-00020,P01-TN-303,Puertas,Dormitorio principal,Observación de puertas detectada en inspección de entrega.,moderada,2026-06-22,2026-07-04,cerrada,Subcontratista plomería,entrega
+OBS-00063,INS-00020,P01-TN-303,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-06-22,2026-06-27,cerrada,Carpintería de obra,entrega
+OBS-00064,INS-00020,P01-TN-303,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-06-22,2026-06-26,cerrada,Carpintería de obra,entrega
+OBS-00065,INS-00022,P01-TN-304,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-06-24,2026-07-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00066,INS-00022,P01-TN-304,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-06-24,2026-07-01,cerrada,Subcontratista plomería,entrega
+OBS-00067,INS-00022,P01-TN-304,Puertas,Baño principal,Observación de puertas detectada en inspección de entrega.,menor,2026-06-24,2026-06-28,cerrada,Carpintería de obra,entrega
+OBS-00068,INS-00022,P01-TN-304,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-06-24,2026-07-01,cerrada,Carpintería de obra,entrega
+OBS-00069,INS-00022,P01-TN-304,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-06-24,2026-07-07,cerrada,Cuadrilla de acabados,entrega
+OBS-00070,INS-00024,P01-TN-401,Pisos,Sala-comedor,Observación de pisos detectada en inspección de entrega.,menor,2026-09-06,2026-09-13,cerrada,Carpintería de obra,entrega
+OBS-00071,INS-00024,P01-TN-401,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-09-06,2026-09-12,cerrada,Carpintería de obra,entrega
+OBS-00072,INS-00024,P01-TN-401,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-09-06,2026-09-08,cerrada,Subcontratista plomería,entrega
+OBS-00073,INS-00024,P01-TN-401,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,moderada,2026-09-06,2026-09-16,cerrada,Subcontratista plomería,entrega
+OBS-00074,INS-00024,P01-TN-401,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-09-06,,abierta,Subcontratista plomería,entrega
+OBS-00075,INS-00024,P01-TN-401,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-09-06,2026-09-10,cerrada,Cuadrilla de acabados,entrega
+OBS-00076,INS-00024,P01-TN-401,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-09-06,2026-09-23,cerrada,Carpintería de obra,entrega
+OBS-00077,INS-00024,P01-TN-401,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,mayor,2026-09-06,2026-09-28,cerrada,Cuadrilla de acabados,entrega
+OBS-00078,INS-00024,P01-TN-401,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,menor,2026-09-06,2026-09-12,cerrada,Carpintería de obra,entrega
+OBS-00079,INS-00026,P01-TN-402,Pisos,Cocina,Observación de pisos detectada en inspección de entrega.,moderada,2026-09-02,2026-09-07,cerrada,Cuadrilla de acabados,entrega
+OBS-00080,INS-00026,P01-TN-402,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-09-02,2026-09-09,cerrada,Cuadrilla de acabados,entrega
+OBS-00081,INS-00026,P01-TN-402,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,mayor,2026-09-02,2026-09-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00082,INS-00026,P01-TN-402,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-09-02,2026-09-04,cerrada,Cuadrilla de acabados,entrega
+OBS-00083,INS-00026,P01-TN-402,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-09-02,2026-09-11,cerrada,Carpintería de obra,entrega
+OBS-00084,INS-00026,P01-TN-402,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-09-02,2026-09-11,cerrada,Cuadrilla de acabados,entrega
+OBS-00085,INS-00026,P01-TN-402,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-09-02,2026-09-09,cerrada,Cuadrilla de acabados,entrega
+OBS-00086,INS-00026,P01-TN-402,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-09-02,2026-09-09,cerrada,Subcontratista plomería,entrega
+OBS-00087,INS-00026,P01-TN-402,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,menor,2026-09-02,2026-09-05,cerrada,Subcontratista eléctrico,entrega
+OBS-00088,INS-00028,P01-TN-403,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,menor,2026-09-06,2026-09-09,cerrada,Carpintería de obra,entrega
+OBS-00089,INS-00028,P01-TN-403,Iluminación,Sala-comedor,Observación de iluminación detectada en inspección de entrega.,moderada,2026-09-06,2026-09-24,cerrada,Carpintería de obra,entrega
+OBS-00090,INS-00028,P01-TN-403,Iluminación,Baño principal,Observación de iluminación detectada en inspección de entrega.,menor,2026-09-06,2026-09-15,cerrada,Cuadrilla de acabados,entrega
+OBS-00091,INS-00028,P01-TN-403,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,menor,2026-09-06,2026-09-10,cerrada,Cuadrilla de acabados,entrega
+OBS-00092,INS-00030,P01-TN-404,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-09-08,2026-09-20,cerrada,Cuadrilla de acabados,entrega
+OBS-00093,INS-00030,P01-TN-404,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-09-08,2026-09-16,cerrada,Subcontratista plomería,entrega
+OBS-00094,INS-00030,P01-TN-404,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-09-08,2026-09-15,cerrada,Subcontratista eléctrico,entrega
+OBS-00095,INS-00030,P01-TN-404,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-09-08,2026-09-17,cerrada,Carpintería de obra,entrega
+OBS-00096,INS-00030,P01-TN-404,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,mayor,2026-09-08,2026-10-02,cerrada,Subcontratista plomería,entrega
+OBS-00097,INS-00030,P01-TN-404,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,menor,2026-09-08,2026-09-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00098,INS-00030,P01-TN-404,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,mayor,2026-09-08,2026-09-27,cerrada,Cuadrilla de acabados,entrega
+OBS-00099,INS-00030,P01-TN-404,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,moderada,2026-09-08,2026-09-19,cerrada,Subcontratista eléctrico,entrega
+OBS-00100,INS-00032,P01-TN-501,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-09-07,2026-09-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00101,INS-00032,P01-TN-501,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-09-07,2026-09-19,cerrada,Carpintería de obra,entrega
+OBS-00102,INS-00032,P01-TN-501,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-09-07,2026-09-15,cerrada,Subcontratista plomería,entrega
+OBS-00103,INS-00032,P01-TN-501,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,menor,2026-09-07,2026-09-10,cerrada,Carpintería de obra,entrega
+OBS-00104,INS-00032,P01-TN-501,Iluminación,Sala-comedor,Observación de iluminación detectada en inspección de entrega.,moderada,2026-09-07,2026-09-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00105,INS-00032,P01-TN-501,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-09-07,2026-09-09,cerrada,Cuadrilla de acabados,entrega
+OBS-00106,INS-00032,P01-TN-501,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-09-07,2026-09-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00107,INS-00032,P01-TN-501,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-09-07,2026-09-15,cerrada,Subcontratista plomería,entrega
+OBS-00108,INS-00032,P01-TN-501,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,menor,2026-09-07,2026-09-10,cerrada,Cuadrilla de acabados,entrega
+OBS-00109,INS-00034,P01-TN-502,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,mayor,2026-09-08,2026-10-02,cerrada,Subcontratista eléctrico,entrega
+OBS-00110,INS-00034,P01-TN-502,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-09-08,2026-09-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00111,INS-00034,P01-TN-502,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-09-08,,abierta,Carpintería de obra,entrega
+OBS-00112,INS-00034,P01-TN-502,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-09-08,2026-09-13,cerrada,Carpintería de obra,entrega
+OBS-00113,INS-00034,P01-TN-502,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-09-08,2026-09-13,cerrada,Carpintería de obra,entrega
+OBS-00114,INS-00034,P01-TN-502,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-09-08,2026-09-16,cerrada,Subcontratista eléctrico,entrega
+OBS-00115,INS-00034,P01-TN-502,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,menor,2026-09-08,2026-09-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00116,INS-00034,P01-TN-502,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-09-08,2026-09-18,cerrada,Cuadrilla de acabados,entrega
+OBS-00117,INS-00034,P01-TN-502,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,menor,2026-09-08,2026-09-17,cerrada,Subcontratista plomería,entrega
+OBS-00118,INS-00036,P01-TN-503,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-09-08,2026-09-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00119,INS-00036,P01-TN-503,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-09-08,2026-09-17,cerrada,Carpintería de obra,entrega
+OBS-00120,INS-00036,P01-TN-503,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,mayor,2026-09-08,2026-10-02,cerrada,Cuadrilla de acabados,entrega
+OBS-00121,INS-00036,P01-TN-503,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,mayor,2026-09-08,2026-10-04,cerrada,Cuadrilla de acabados,entrega
+OBS-00122,INS-00036,P01-TN-503,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-09-08,2026-09-21,cerrada,Subcontratista eléctrico,entrega
+OBS-00123,INS-00036,P01-TN-503,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,menor,2026-09-08,2026-09-10,cerrada,Subcontratista plomería,entrega
+OBS-00124,INS-00038,P01-TN-504,Puertas,Sala-comedor,Observación de puertas detectada en inspección de entrega.,moderada,2026-09-09,2026-09-21,cerrada,Cuadrilla de acabados,entrega
+OBS-00125,INS-00038,P01-TN-504,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,moderada,2026-09-09,2026-09-27,cerrada,Subcontratista plomería,entrega
+OBS-00126,INS-00038,P01-TN-504,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-09-09,2026-09-13,cerrada,Carpintería de obra,entrega
+OBS-00127,INS-00038,P01-TN-504,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,moderada,2026-09-09,2026-09-25,cerrada,Cuadrilla de acabados,entrega
+OBS-00128,INS-00040,P01-TN-601,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-03,2026-12-12,cerrada,Subcontratista plomería,entrega
+OBS-00129,INS-00040,P01-TN-601,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,mayor,2026-12-03,2026-12-18,cerrada,Cuadrilla de acabados,entrega
+OBS-00130,INS-00040,P01-TN-601,Puertas,Baño principal,Observación de puertas detectada en inspección de entrega.,moderada,2026-12-03,2026-12-18,cerrada,Cuadrilla de acabados,entrega
+OBS-00131,INS-00040,P01-TN-601,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-12-03,2026-12-06,cerrada,Cuadrilla de acabados,entrega
+OBS-00132,INS-00040,P01-TN-601,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,menor,2026-12-03,2026-12-10,cerrada,Subcontratista eléctrico,entrega
+OBS-00133,INS-00042,P01-TN-602,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-01,2026-12-07,cerrada,Carpintería de obra,entrega
+OBS-00134,INS-00042,P01-TN-602,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-01,2026-12-08,cerrada,Subcontratista eléctrico,entrega
+OBS-00135,INS-00042,P01-TN-602,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-01,2026-12-07,cerrada,Carpintería de obra,entrega
+OBS-00136,INS-00042,P01-TN-602,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-01,2026-12-05,cerrada,Subcontratista eléctrico,entrega
+OBS-00137,INS-00042,P01-TN-602,Ventanas,Dormitorio principal,Observación de ventanas detectada en inspección de entrega.,moderada,2026-12-01,2026-12-18,cerrada,Subcontratista plomería,entrega
+OBS-00138,INS-00042,P01-TN-602,Grifos y sanitarios,Sala-comedor,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-12-01,2026-12-07,cerrada,Subcontratista plomería,entrega
+OBS-00139,INS-00042,P01-TN-602,Grifos y sanitarios,Sala-comedor,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-12-01,2026-12-08,cerrada,Carpintería de obra,entrega
+OBS-00140,INS-00042,P01-TN-602,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-12-01,2026-12-04,cerrada,Cuadrilla de acabados,entrega
+OBS-00141,INS-00042,P01-TN-602,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-12-01,2026-12-18,cerrada,Cuadrilla de acabados,entrega
+OBS-00142,INS-00042,P01-TN-602,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,mayor,2026-12-01,,abierta,Carpintería de obra,entrega
+OBS-00143,INS-00042,P01-TN-602,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,moderada,2026-12-01,2026-12-06,cerrada,Carpintería de obra,entrega
+OBS-00144,INS-00044,P01-TN-603,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-04,2026-12-08,cerrada,Carpintería de obra,entrega
+OBS-00145,INS-00044,P01-TN-603,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-04,2026-12-07,cerrada,Subcontratista eléctrico,entrega
+OBS-00146,INS-00044,P01-TN-603,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,mayor,2026-12-04,,abierta,Cuadrilla de acabados,entrega
+OBS-00147,INS-00044,P01-TN-603,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-12-04,2026-12-13,cerrada,Cuadrilla de acabados,entrega
+OBS-00148,INS-00044,P01-TN-603,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-12-04,2026-12-11,cerrada,Subcontratista plomería,entrega
+OBS-00149,INS-00044,P01-TN-603,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,menor,2026-12-04,2026-12-11,cerrada,Carpintería de obra,entrega
+OBS-00150,INS-00046,P01-TN-604,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-28,2026-12-07,cerrada,Cuadrilla de acabados,entrega
+OBS-00151,INS-00048,P01-TN-701,Pisos,Dormitorio 2,Observación de pisos detectada en inspección de entrega.,moderada,2026-11-26,2026-12-01,cerrada,Cuadrilla de acabados,entrega
+OBS-00152,INS-00048,P01-TN-701,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-26,2026-12-02,cerrada,Subcontratista plomería,entrega
+OBS-00153,INS-00048,P01-TN-701,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-26,2026-11-29,cerrada,Subcontratista eléctrico,entrega
+OBS-00154,INS-00048,P01-TN-701,Ventanas,Dormitorio principal,Observación de ventanas detectada en inspección de entrega.,moderada,2026-11-26,,abierta,Carpintería de obra,entrega
+OBS-00155,INS-00048,P01-TN-701,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-26,2026-12-05,cerrada,Subcontratista eléctrico,entrega
+OBS-00156,INS-00048,P01-TN-701,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-11-26,2026-12-04,cerrada,Carpintería de obra,entrega
+OBS-00157,INS-00050,P01-TN-702,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-27,2026-12-04,cerrada,Subcontratista eléctrico,entrega
+OBS-00158,INS-00050,P01-TN-702,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-27,2026-12-05,cerrada,Subcontratista eléctrico,entrega
+OBS-00159,INS-00050,P01-TN-702,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-27,2026-12-01,cerrada,Subcontratista eléctrico,entrega
+OBS-00160,INS-00050,P01-TN-702,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,mayor,2026-11-27,2026-12-25,cerrada,Subcontratista plomería,entrega
+OBS-00161,INS-00050,P01-TN-702,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-11-27,2026-12-06,cerrada,Subcontratista plomería,entrega
+OBS-00162,INS-00050,P01-TN-702,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,menor,2026-11-27,2026-11-29,cerrada,Subcontratista plomería,entrega
+OBS-00163,INS-00053,P01-TN-704,Pisos,Dormitorio principal,Observación de pisos detectada en inspección de entrega.,moderada,2026-12-04,2026-12-20,cerrada,Carpintería de obra,entrega
+OBS-00164,INS-00053,P01-TN-704,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-04,2026-12-11,cerrada,Carpintería de obra,entrega
+OBS-00165,INS-00053,P01-TN-704,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-12-04,2026-12-08,cerrada,Subcontratista plomería,entrega
+OBS-00166,INS-00053,P01-TN-704,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,menor,2026-12-04,2026-12-06,cerrada,Subcontratista eléctrico,entrega
+OBS-00167,INS-00053,P01-TN-704,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,moderada,2026-12-04,2026-12-14,cerrada,Subcontratista plomería,entrega
+OBS-00168,INS-00055,P01-TN-801,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-24,,abierta,Subcontratista plomería,entrega
+OBS-00169,INS-00055,P01-TN-801,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-12-24,,abierta,Cuadrilla de acabados,entrega
+OBS-00170,INS-00055,P01-TN-801,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,mayor,2026-12-24,,abierta,Carpintería de obra,entrega
+OBS-00171,INS-00056,P01-TS-101,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-08-22,2026-08-28,cerrada,Carpintería de obra,entrega
+OBS-00172,INS-00056,P01-TS-101,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-08-22,2026-08-31,cerrada,Subcontratista eléctrico,entrega
+OBS-00173,INS-00056,P01-TS-101,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,mayor,2026-08-22,2026-09-18,cerrada,Carpintería de obra,entrega
+OBS-00174,INS-00056,P01-TS-101,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-08-22,2026-08-28,cerrada,Subcontratista plomería,entrega
+OBS-00175,INS-00056,P01-TS-101,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-08-22,2026-08-28,cerrada,Cuadrilla de acabados,entrega
+OBS-00176,INS-00056,P01-TS-101,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,menor,2026-08-22,2026-08-26,cerrada,Cuadrilla de acabados,entrega
+OBS-00177,INS-00056,P01-TS-101,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,menor,2026-08-22,2026-08-24,cerrada,Subcontratista plomería,entrega
+OBS-00178,INS-00058,P01-TS-102,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,moderada,2026-08-22,,abierta,Subcontratista eléctrico,entrega
+OBS-00179,INS-00058,P01-TS-102,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-08-22,2026-08-28,cerrada,Carpintería de obra,entrega
+OBS-00180,INS-00058,P01-TS-102,Ventanas,Cocina,Observación de ventanas detectada en inspección de entrega.,menor,2026-08-22,2026-08-25,cerrada,Subcontratista plomería,entrega
+OBS-00181,INS-00058,P01-TS-102,Puertas,Dormitorio 2,Observación de puertas detectada en inspección de entrega.,menor,2026-08-22,2026-08-26,cerrada,Carpintería de obra,entrega
+OBS-00182,INS-00058,P01-TS-102,Iluminación,Dormitorio 2,Observación de iluminación detectada en inspección de entrega.,menor,2026-08-22,2026-08-30,cerrada,Cuadrilla de acabados,entrega
+OBS-00183,INS-00058,P01-TS-102,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,menor,2026-08-22,2026-08-24,cerrada,Carpintería de obra,entrega
+OBS-00184,INS-00058,P01-TS-102,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-08-22,2026-08-27,cerrada,Cuadrilla de acabados,entrega
+OBS-00185,INS-00058,P01-TS-102,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,menor,2026-08-22,2026-08-31,cerrada,Subcontratista eléctrico,entrega
+OBS-00186,INS-00058,P01-TS-102,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,moderada,2026-08-22,2026-08-29,cerrada,Carpintería de obra,entrega
+OBS-00187,INS-00060,P01-TS-103,Pisos,Sala-comedor,Observación de pisos detectada en inspección de entrega.,menor,2026-08-24,2026-08-26,cerrada,Subcontratista plomería,entrega
+OBS-00188,INS-00060,P01-TS-103,Pisos,Dormitorio principal,Observación de pisos detectada en inspección de entrega.,menor,2026-08-24,2026-08-26,cerrada,Subcontratista eléctrico,entrega
+OBS-00189,INS-00060,P01-TS-103,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-08-24,2026-08-29,cerrada,Subcontratista eléctrico,entrega
+OBS-00190,INS-00060,P01-TS-103,Puertas,Dormitorio principal,Observación de puertas detectada en inspección de entrega.,menor,2026-08-24,,abierta,Subcontratista plomería,entrega
+OBS-00191,INS-00060,P01-TS-103,Iluminación,Dormitorio principal,Observación de iluminación detectada en inspección de entrega.,mayor,2026-08-24,2026-09-25,cerrada,Subcontratista eléctrico,entrega
+OBS-00192,INS-00062,P01-TS-104,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-08-25,2026-09-05,cerrada,Subcontratista plomería,entrega
+OBS-00193,INS-00062,P01-TS-104,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-08-25,2026-08-29,cerrada,Subcontratista plomería,entrega
+OBS-00194,INS-00062,P01-TS-104,Puertas,Sala-comedor,Observación de puertas detectada en inspección de entrega.,moderada,2026-08-25,2026-09-06,cerrada,Cuadrilla de acabados,entrega
+OBS-00195,INS-00062,P01-TS-104,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-08-25,2026-09-01,cerrada,Subcontratista plomería,entrega
+OBS-00196,INS-00062,P01-TS-104,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-08-25,2026-09-12,cerrada,Carpintería de obra,entrega
+OBS-00197,INS-00062,P01-TS-104,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-08-25,2026-08-27,cerrada,Cuadrilla de acabados,entrega
+OBS-00198,INS-00064,P01-TS-201,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-08-27,2026-09-05,cerrada,Subcontratista plomería,entrega
+OBS-00199,INS-00064,P01-TS-201,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-08-27,2026-09-05,cerrada,Carpintería de obra,entrega
+OBS-00200,INS-00064,P01-TS-201,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-08-27,2026-09-05,cerrada,Subcontratista eléctrico,entrega
+OBS-00201,INS-00064,P01-TS-201,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-08-27,2026-09-05,cerrada,Subcontratista plomería,entrega
+OBS-00202,INS-00064,P01-TS-201,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,menor,2026-08-27,2026-09-02,cerrada,Subcontratista plomería,entrega
+OBS-00203,INS-00064,P01-TS-201,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,menor,2026-08-27,2026-09-01,cerrada,Subcontratista eléctrico,entrega
+OBS-00204,INS-00066,P01-TS-202,Pisos,Dormitorio 2,Observación de pisos detectada en inspección de entrega.,mayor,2026-08-20,2026-09-04,cerrada,Subcontratista eléctrico,entrega
+OBS-00205,INS-00066,P01-TS-202,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,menor,2026-08-20,2026-08-24,cerrada,Subcontratista eléctrico,entrega
+OBS-00206,INS-00066,P01-TS-202,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,menor,2026-08-20,2026-08-28,cerrada,Subcontratista plomería,entrega
+OBS-00207,INS-00066,P01-TS-202,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-08-20,2026-09-07,cerrada,Carpintería de obra,entrega
+OBS-00208,INS-00066,P01-TS-202,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-08-20,2026-08-28,cerrada,Subcontratista eléctrico,entrega
+OBS-00209,INS-00066,P01-TS-202,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,mayor,2026-08-20,2026-09-05,cerrada,Carpintería de obra,entrega
+OBS-00210,INS-00066,P01-TS-202,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-08-20,2026-08-26,cerrada,Subcontratista eléctrico,entrega
+OBS-00211,INS-00066,P01-TS-202,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-08-20,2026-08-23,cerrada,Subcontratista eléctrico,entrega
+OBS-00212,INS-00066,P01-TS-202,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-08-20,2026-08-27,cerrada,Cuadrilla de acabados,entrega
+OBS-00213,INS-00066,P01-TS-202,Iluminación,Dormitorio 2,Observación de iluminación detectada en inspección de entrega.,menor,2026-08-20,2026-08-24,cerrada,Carpintería de obra,entrega
+OBS-00214,INS-00066,P01-TS-202,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-08-20,2026-08-29,cerrada,Cuadrilla de acabados,entrega
+OBS-00215,INS-00066,P01-TS-202,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,mayor,2026-08-20,2026-09-04,cerrada,Cuadrilla de acabados,entrega
+OBS-00216,INS-00066,P01-TS-202,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-08-20,2026-08-22,cerrada,Cuadrilla de acabados,entrega
+OBS-00217,INS-00066,P01-TS-202,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,mayor,2026-08-20,2026-09-14,cerrada,Subcontratista plomería,entrega
+OBS-00218,INS-00068,P01-TS-203,Pisos,Sala-comedor,Observación de pisos detectada en inspección de entrega.,menor,2026-08-16,2026-08-23,cerrada,Carpintería de obra,entrega
+OBS-00219,INS-00068,P01-TS-203,Pisos,Dormitorio 2,Observación de pisos detectada en inspección de entrega.,mayor,2026-08-16,2026-09-11,cerrada,Subcontratista eléctrico,entrega
+OBS-00220,INS-00068,P01-TS-203,Grifos y sanitarios,Sala-comedor,Observación de grifos y sanitarios detectada en inspección de entrega.,mayor,2026-08-16,2026-09-11,cerrada,Cuadrilla de acabados,entrega
+OBS-00221,INS-00068,P01-TS-203,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,menor,2026-08-16,2026-08-23,cerrada,Subcontratista plomería,entrega
+OBS-00222,INS-00068,P01-TS-203,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-08-16,2026-08-23,cerrada,Subcontratista eléctrico,entrega
+OBS-00223,INS-00068,P01-TS-203,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,mayor,2026-08-16,2026-08-26,cerrada,Carpintería de obra,entrega
+OBS-00224,INS-00068,P01-TS-203,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,menor,2026-08-16,2026-08-25,cerrada,Cuadrilla de acabados,entrega
+OBS-00225,INS-00068,P01-TS-203,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,menor,2026-08-16,2026-08-22,cerrada,Carpintería de obra,entrega
+OBS-00226,INS-00070,P01-TS-204,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-08-18,2026-08-24,cerrada,Carpintería de obra,entrega
+OBS-00227,INS-00070,P01-TS-204,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-08-18,2026-08-24,cerrada,Carpintería de obra,entrega
+OBS-00228,INS-00070,P01-TS-204,Ventanas,Dormitorio principal,Observación de ventanas detectada en inspección de entrega.,menor,2026-08-18,2026-08-21,cerrada,Subcontratista eléctrico,entrega
+OBS-00229,INS-00070,P01-TS-204,Puertas,Sala-comedor,Observación de puertas detectada en inspección de entrega.,menor,2026-08-18,2026-08-27,cerrada,Subcontratista eléctrico,entrega
+OBS-00230,INS-00070,P01-TS-204,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-08-18,2026-09-01,cerrada,Subcontratista eléctrico,entrega
+OBS-00231,INS-00070,P01-TS-204,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-08-18,2026-08-25,cerrada,Subcontratista plomería,entrega
+OBS-00232,INS-00070,P01-TS-204,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-08-18,2026-08-26,cerrada,Cuadrilla de acabados,entrega
+OBS-00233,INS-00070,P01-TS-204,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,menor,2026-08-18,2026-08-21,cerrada,Cuadrilla de acabados,entrega
+OBS-00234,INS-00070,P01-TS-204,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,menor,2026-08-18,2026-08-27,cerrada,Subcontratista eléctrico,entrega
+OBS-00235,INS-00072,P01-TS-301,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-19,2026-11-28,cerrada,Subcontratista plomería,entrega
+OBS-00236,INS-00072,P01-TS-301,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-19,,abierta,Subcontratista plomería,entrega
+OBS-00237,INS-00072,P01-TS-301,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-19,2026-11-24,cerrada,Subcontratista eléctrico,entrega
+OBS-00238,INS-00072,P01-TS-301,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-19,2026-11-28,cerrada,Subcontratista plomería,entrega
+OBS-00239,INS-00072,P01-TS-301,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-19,2026-11-21,cerrada,Subcontratista eléctrico,entrega
+OBS-00240,INS-00072,P01-TS-301,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,mayor,2026-11-19,2026-12-04,cerrada,Subcontratista eléctrico,entrega
+OBS-00241,INS-00074,P01-TS-302,Pisos,Cocina,Observación de pisos detectada en inspección de entrega.,moderada,2026-11-17,2026-12-05,cerrada,Subcontratista eléctrico,entrega
+OBS-00242,INS-00074,P01-TS-302,Pisos,Dormitorio 2,Observación de pisos detectada en inspección de entrega.,menor,2026-11-17,2026-11-26,cerrada,Cuadrilla de acabados,entrega
+OBS-00243,INS-00074,P01-TS-302,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-17,,abierta,Subcontratista plomería,entrega
+OBS-00244,INS-00074,P01-TS-302,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-17,2026-11-22,cerrada,Subcontratista eléctrico,entrega
+OBS-00245,INS-00074,P01-TS-302,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-17,2026-11-26,cerrada,Subcontratista plomería,entrega
+OBS-00246,INS-00074,P01-TS-302,Puertas,Cocina,Observación de puertas detectada en inspección de entrega.,menor,2026-11-17,2026-11-24,cerrada,Carpintería de obra,entrega
+OBS-00247,INS-00074,P01-TS-302,Iluminación,Dormitorio principal,Observación de iluminación detectada en inspección de entrega.,mayor,2026-11-17,2026-12-02,cerrada,Subcontratista eléctrico,entrega
+OBS-00248,INS-00074,P01-TS-302,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-17,2026-11-24,cerrada,Subcontratista eléctrico,entrega
+OBS-00249,INS-00076,P01-TS-303,Pisos,Dormitorio principal,Observación de pisos detectada en inspección de entrega.,menor,2026-11-13,2026-11-19,cerrada,Subcontratista eléctrico,entrega
+OBS-00250,INS-00076,P01-TS-303,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-13,2026-11-15,cerrada,Cuadrilla de acabados,entrega
+OBS-00251,INS-00076,P01-TS-303,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-13,2026-11-27,cerrada,Subcontratista eléctrico,entrega
+OBS-00252,INS-00076,P01-TS-303,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-13,2026-11-17,cerrada,Subcontratista eléctrico,entrega
+OBS-00253,INS-00076,P01-TS-303,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-13,2026-11-18,cerrada,Carpintería de obra,entrega
+OBS-00254,INS-00076,P01-TS-303,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-13,2026-11-16,cerrada,Subcontratista plomería,entrega
+OBS-00255,INS-00076,P01-TS-303,Tomacorrientes,Dormitorio 2,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-13,2026-11-18,cerrada,Subcontratista eléctrico,entrega
+OBS-00256,INS-00076,P01-TS-303,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-11-13,2026-12-01,cerrada,Carpintería de obra,entrega
+OBS-00257,INS-00076,P01-TS-303,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,menor,2026-11-13,2026-11-21,cerrada,Subcontratista eléctrico,entrega
+OBS-00258,INS-00078,P01-TS-304,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,mayor,2026-11-13,2026-12-12,cerrada,Carpintería de obra,entrega
+OBS-00259,INS-00078,P01-TS-304,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-13,2026-11-15,cerrada,Cuadrilla de acabados,entrega
+OBS-00260,INS-00078,P01-TS-304,Ventanas,Dormitorio 2,Observación de ventanas detectada en inspección de entrega.,menor,2026-11-13,2026-11-22,cerrada,Cuadrilla de acabados,entrega
+OBS-00261,INS-00078,P01-TS-304,Ventanas,Sala-comedor,Observación de ventanas detectada en inspección de entrega.,menor,2026-11-13,2026-11-16,cerrada,Subcontratista plomería,entrega
+OBS-00262,INS-00078,P01-TS-304,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-13,2026-11-21,cerrada,Cuadrilla de acabados,entrega
+OBS-00263,INS-00078,P01-TS-304,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-13,2026-11-22,cerrada,Cuadrilla de acabados,entrega
+OBS-00264,INS-00078,P01-TS-304,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-11-13,,abierta,Carpintería de obra,entrega
+OBS-00265,INS-00078,P01-TS-304,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,menor,2026-11-13,2026-11-19,cerrada,Cuadrilla de acabados,entrega
+OBS-00266,INS-00078,P01-TS-304,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,moderada,2026-11-13,2026-11-19,cerrada,Subcontratista eléctrico,entrega
+OBS-00267,INS-00078,P01-TS-304,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,menor,2026-11-13,2026-11-19,cerrada,Cuadrilla de acabados,entrega
+OBS-00268,INS-00080,P01-TS-401,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-09,2026-11-17,cerrada,Subcontratista eléctrico,entrega
+OBS-00269,INS-00080,P01-TS-401,Ventanas,Baño principal,Observación de ventanas detectada en inspección de entrega.,menor,2026-11-09,,abierta,Cuadrilla de acabados,entrega
+OBS-00270,INS-00080,P01-TS-401,Tomacorrientes,Dormitorio 2,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-09,2026-11-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00271,INS-00082,P01-TS-402,Pisos,Sala-comedor,Observación de pisos detectada en inspección de entrega.,menor,2026-11-12,2026-11-14,cerrada,Subcontratista plomería,entrega
+OBS-00272,INS-00082,P01-TS-402,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-12,2026-11-14,cerrada,Subcontratista plomería,entrega
+OBS-00273,INS-00082,P01-TS-402,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,mayor,2026-11-12,2026-11-29,cerrada,Cuadrilla de acabados,entrega
+OBS-00274,INS-00082,P01-TS-402,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-12,2026-11-26,cerrada,Carpintería de obra,entrega
+OBS-00275,INS-00082,P01-TS-402,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-12,2026-11-15,cerrada,Subcontratista plomería,entrega
+OBS-00276,INS-00082,P01-TS-402,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,mayor,2026-11-12,,abierta,Carpintería de obra,entrega
+OBS-00277,INS-00082,P01-TS-402,Iluminación,Sala-comedor,Observación de iluminación detectada en inspección de entrega.,menor,2026-11-12,2026-11-21,cerrada,Subcontratista eléctrico,entrega
+OBS-00278,INS-00082,P01-TS-402,Iluminación,Baño principal,Observación de iluminación detectada en inspección de entrega.,mayor,2026-11-12,2026-12-09,cerrada,Subcontratista eléctrico,entrega
+OBS-00279,INS-00082,P01-TS-402,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-11-12,2026-11-18,cerrada,Subcontratista plomería,entrega
+OBS-00280,INS-00082,P01-TS-402,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-12,2026-11-15,cerrada,Carpintería de obra,entrega
+OBS-00281,INS-00084,P01-TS-403,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,menor,2026-11-17,2026-11-26,cerrada,Cuadrilla de acabados,entrega
+OBS-00282,INS-00084,P01-TS-403,Pisos,Sala-comedor,Observación de pisos detectada en inspección de entrega.,moderada,2026-11-17,,abierta,Cuadrilla de acabados,entrega
+OBS-00283,INS-00084,P01-TS-403,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,mayor,2026-11-17,2026-12-10,cerrada,Carpintería de obra,entrega
+OBS-00284,INS-00084,P01-TS-403,Puertas,Dormitorio principal,Observación de puertas detectada en inspección de entrega.,mayor,2026-11-17,2026-12-03,cerrada,Subcontratista plomería,entrega
+OBS-00285,INS-00084,P01-TS-403,Iluminación,Dormitorio 2,Observación de iluminación detectada en inspección de entrega.,menor,2026-11-17,2026-11-25,cerrada,Subcontratista plomería,entrega
+OBS-00286,INS-00084,P01-TS-403,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-17,,abierta,Cuadrilla de acabados,entrega
+OBS-00287,INS-00086,P01-TS-404,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-13,2026-11-23,cerrada,Subcontratista plomería,entrega
+OBS-00288,INS-00086,P01-TS-404,Iluminación,Baño principal,Observación de iluminación detectada en inspección de entrega.,menor,2026-11-13,2026-11-20,cerrada,Carpintería de obra,entrega
+OBS-00289,INS-00086,P01-TS-404,Iluminación,Sala-comedor,Observación de iluminación detectada en inspección de entrega.,menor,2026-11-13,2026-11-16,cerrada,Carpintería de obra,entrega
+OBS-00290,INS-00086,P01-TS-404,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-11-13,2026-11-27,cerrada,Subcontratista eléctrico,entrega
+OBS-00291,INS-00086,P01-TS-404,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-13,2026-11-21,cerrada,Cuadrilla de acabados,entrega
+OBS-00292,INS-00086,P01-TS-404,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-11-13,2026-11-18,cerrada,Carpintería de obra,entrega
+OBS-00293,INS-00086,P01-TS-404,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,menor,2026-11-13,2026-11-19,cerrada,Subcontratista eléctrico,entrega
+OBS-00294,INS-00088,P02-T1-101,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,mayor,2026-05-06,2026-05-31,cerrada,Carpintería de obra,entrega
+OBS-00295,INS-00088,P02-T1-101,Puertas,Baño principal,Observación de puertas detectada en inspección de entrega.,menor,2026-05-06,2026-05-15,cerrada,Carpintería de obra,entrega
+OBS-00296,INS-00088,P02-T1-101,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-05-06,2026-05-14,cerrada,Subcontratista eléctrico,entrega
+OBS-00297,INS-00088,P02-T1-101,Iluminación,Dormitorio principal,Observación de iluminación detectada en inspección de entrega.,menor,2026-05-06,2026-05-11,cerrada,Carpintería de obra,entrega
+OBS-00298,INS-00088,P02-T1-101,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,menor,2026-05-06,2026-05-10,cerrada,Subcontratista eléctrico,entrega
+OBS-00299,INS-00088,P02-T1-101,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,mayor,2026-05-06,2026-05-30,cerrada,Subcontratista plomería,entrega
+OBS-00300,INS-00088,P02-T1-101,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-05-06,2026-05-11,cerrada,Cuadrilla de acabados,entrega
+OBS-00301,INS-00090,P02-T1-102,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-09,2026-05-12,cerrada,Carpintería de obra,entrega
+OBS-00302,INS-00090,P02-T1-102,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-05-09,2026-05-18,cerrada,Subcontratista eléctrico,entrega
+OBS-00303,INS-00090,P02-T1-102,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-09,,abierta,Carpintería de obra,entrega
+OBS-00304,INS-00090,P02-T1-102,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-09,2026-05-13,cerrada,Carpintería de obra,entrega
+OBS-00305,INS-00090,P02-T1-102,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,moderada,2026-05-09,2026-05-15,cerrada,Subcontratista eléctrico,entrega
+OBS-00306,INS-00090,P02-T1-102,Iluminación,Dormitorio principal,Observación de iluminación detectada en inspección de entrega.,menor,2026-05-09,2026-05-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00307,INS-00090,P02-T1-102,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,menor,2026-05-09,2026-05-12,cerrada,Subcontratista plomería,entrega
+OBS-00308,INS-00090,P02-T1-102,Tomacorrientes,Dormitorio 2,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-05-09,2026-05-16,cerrada,Subcontratista eléctrico,entrega
+OBS-00309,INS-00090,P02-T1-102,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-05-09,,abierta,Subcontratista plomería,entrega
+OBS-00310,INS-00090,P02-T1-102,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-05-09,2026-05-18,cerrada,Subcontratista eléctrico,entrega
+OBS-00311,INS-00090,P02-T1-102,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,menor,2026-05-09,2026-05-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00312,INS-00092,P02-T1-103,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,moderada,2026-05-06,2026-05-21,cerrada,Carpintería de obra,entrega
+OBS-00313,INS-00092,P02-T1-103,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-05-06,2026-05-15,cerrada,Cuadrilla de acabados,entrega
+OBS-00314,INS-00092,P02-T1-103,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-06,2026-05-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00315,INS-00092,P02-T1-103,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-05-06,2026-05-08,cerrada,Subcontratista plomería,entrega
+OBS-00316,INS-00092,P02-T1-103,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-05-06,2026-05-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00317,INS-00092,P02-T1-103,Iluminación,Dormitorio 2,Observación de iluminación detectada en inspección de entrega.,menor,2026-05-06,2026-05-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00318,INS-00092,P02-T1-103,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,menor,2026-05-06,2026-05-09,cerrada,Subcontratista plomería,entrega
+OBS-00319,INS-00094,P02-T1-104,Pisos,Dormitorio principal,Observación de pisos detectada en inspección de entrega.,mayor,2026-05-05,2026-05-25,cerrada,Subcontratista eléctrico,entrega
+OBS-00320,INS-00094,P02-T1-104,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-05,2026-05-08,cerrada,Cuadrilla de acabados,entrega
+OBS-00321,INS-00094,P02-T1-104,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-05,2026-05-10,cerrada,Cuadrilla de acabados,entrega
+OBS-00322,INS-00094,P02-T1-104,Puertas,Cocina,Observación de puertas detectada en inspección de entrega.,menor,2026-05-05,2026-05-10,cerrada,Subcontratista eléctrico,entrega
+OBS-00323,INS-00094,P02-T1-104,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,moderada,2026-05-05,2026-05-19,cerrada,Subcontratista plomería,entrega
+OBS-00324,INS-00094,P02-T1-104,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-05-05,2026-05-13,cerrada,Subcontratista plomería,entrega
+OBS-00325,INS-00094,P02-T1-104,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-05-05,2026-05-09,cerrada,Subcontratista plomería,entrega
+OBS-00326,INS-00094,P02-T1-104,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,moderada,2026-05-05,2026-05-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00327,INS-00096,P02-T1-201,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-03,2026-05-07,cerrada,Subcontratista plomería,entrega
+OBS-00328,INS-00096,P02-T1-201,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-05-03,,abierta,Subcontratista eléctrico,entrega
+OBS-00329,INS-00096,P02-T1-201,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-05-03,2026-05-10,cerrada,Carpintería de obra,entrega
+OBS-00330,INS-00098,P02-T1-202,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-06,2026-05-13,cerrada,Subcontratista plomería,entrega
+OBS-00331,INS-00098,P02-T1-202,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-06,2026-05-13,cerrada,Carpintería de obra,entrega
+OBS-00332,INS-00098,P02-T1-202,Puertas,Cocina,Observación de puertas detectada en inspección de entrega.,mayor,2026-05-06,2026-05-30,cerrada,Carpintería de obra,entrega
+OBS-00333,INS-00098,P02-T1-202,Iluminación,Dormitorio 2,Observación de iluminación detectada en inspección de entrega.,menor,2026-05-06,2026-05-12,cerrada,Carpintería de obra,entrega
+OBS-00334,INS-00100,P02-T1-203,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-03,2026-05-05,cerrada,Cuadrilla de acabados,entrega
+OBS-00335,INS-00100,P02-T1-203,Puertas,Baño principal,Observación de puertas detectada en inspección de entrega.,menor,2026-05-03,,abierta,Subcontratista plomería,entrega
+OBS-00336,INS-00100,P02-T1-203,Iluminación,Dormitorio principal,Observación de iluminación detectada en inspección de entrega.,moderada,2026-05-03,2026-05-20,cerrada,Subcontratista plomería,entrega
+OBS-00337,INS-00100,P02-T1-203,Tomacorrientes,Dormitorio 2,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-05-03,2026-05-10,cerrada,Carpintería de obra,entrega
+OBS-00338,INS-00100,P02-T1-203,Tomacorrientes,Dormitorio 2,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-05-03,2026-05-06,cerrada,Carpintería de obra,entrega
+OBS-00339,INS-00100,P02-T1-203,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-05-03,2026-05-08,cerrada,Subcontratista eléctrico,entrega
+OBS-00340,INS-00102,P02-T1-204,Ventanas,Baño principal,Observación de ventanas detectada en inspección de entrega.,moderada,2026-05-02,2026-05-10,cerrada,Carpintería de obra,entrega
+OBS-00341,INS-00102,P02-T1-204,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,moderada,2026-05-02,2026-05-19,cerrada,Subcontratista eléctrico,entrega
+OBS-00342,INS-00102,P02-T1-204,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-05-02,2026-05-04,cerrada,Subcontratista plomería,entrega
+OBS-00343,INS-00102,P02-T1-204,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,moderada,2026-05-02,2026-05-17,cerrada,Carpintería de obra,entrega
+OBS-00344,INS-00104,P02-T1-301,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,moderada,2026-05-03,2026-05-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00345,INS-00104,P02-T1-301,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-05-03,2026-05-05,cerrada,Cuadrilla de acabados,entrega
+OBS-00346,INS-00104,P02-T1-301,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-05-03,2026-05-21,cerrada,Cuadrilla de acabados,entrega
+OBS-00347,INS-00106,P02-T1-302,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-05-09,2026-05-16,cerrada,Subcontratista eléctrico,entrega
+OBS-00348,INS-00108,P02-T1-303,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,mayor,2026-05-05,2026-05-26,cerrada,Subcontratista plomería,entrega
+OBS-00349,INS-00108,P02-T1-303,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-05,2026-05-10,cerrada,Subcontratista eléctrico,entrega
+OBS-00350,INS-00108,P02-T1-303,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-05,2026-05-07,cerrada,Carpintería de obra,entrega
+OBS-00351,INS-00108,P02-T1-303,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-05,2026-05-13,cerrada,Carpintería de obra,entrega
+OBS-00352,INS-00108,P02-T1-303,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-05-05,2026-05-11,cerrada,Carpintería de obra,entrega
+OBS-00353,INS-00108,P02-T1-303,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,moderada,2026-05-05,2026-05-11,cerrada,Subcontratista eléctrico,entrega
+OBS-00354,INS-00108,P02-T1-303,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-05-05,2026-05-12,cerrada,Carpintería de obra,entrega
+OBS-00355,INS-00108,P02-T1-303,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-05-05,2026-05-08,cerrada,Carpintería de obra,entrega
+OBS-00356,INS-00110,P02-T1-304,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-05-06,2026-05-13,cerrada,Subcontratista eléctrico,entrega
+OBS-00357,INS-00110,P02-T1-304,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-05-06,2026-05-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00358,INS-00110,P02-T1-304,Iluminación,Baño principal,Observación de iluminación detectada en inspección de entrega.,menor,2026-05-06,2026-05-08,cerrada,Subcontratista plomería,entrega
+OBS-00359,INS-00110,P02-T1-304,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,menor,2026-05-06,2026-05-12,cerrada,Carpintería de obra,entrega
+OBS-00360,INS-00112,P02-T1-401,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-07,2026-10-10,cerrada,Subcontratista plomería,entrega
+OBS-00361,INS-00112,P02-T1-401,Iluminación,Dormitorio principal,Observación de iluminación detectada en inspección de entrega.,moderada,2026-10-07,2026-10-25,cerrada,Subcontratista eléctrico,entrega
+OBS-00362,INS-00112,P02-T1-401,Tomacorrientes,Dormitorio 2,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-10-07,2026-10-09,cerrada,Subcontratista plomería,entrega
+OBS-00363,INS-00112,P02-T1-401,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,menor,2026-10-07,2026-10-14,cerrada,Subcontratista eléctrico,entrega
+OBS-00364,INS-00112,P02-T1-401,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,menor,2026-10-07,2026-10-16,cerrada,Subcontratista eléctrico,entrega
+OBS-00365,INS-00114,P02-T1-402,Pisos,Cocina,Observación de pisos detectada en inspección de entrega.,menor,2026-10-11,2026-10-17,cerrada,Subcontratista plomería,entrega
+OBS-00366,INS-00114,P02-T1-402,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-11,2026-10-15,cerrada,Subcontratista plomería,entrega
+OBS-00367,INS-00114,P02-T1-402,Puertas,Sala-comedor,Observación de puertas detectada en inspección de entrega.,menor,2026-10-11,2026-10-18,cerrada,Subcontratista plomería,entrega
+OBS-00368,INS-00114,P02-T1-402,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-10-11,2026-10-20,cerrada,Carpintería de obra,entrega
+OBS-00369,INS-00114,P02-T1-402,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-10-11,2026-10-16,cerrada,Subcontratista plomería,entrega
+OBS-00370,INS-00114,P02-T1-402,Iluminación,Sala-comedor,Observación de iluminación detectada en inspección de entrega.,menor,2026-10-11,2026-10-18,cerrada,Subcontratista eléctrico,entrega
+OBS-00371,INS-00114,P02-T1-402,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-10-11,2026-10-19,cerrada,Subcontratista eléctrico,entrega
+OBS-00372,INS-00114,P02-T1-402,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,menor,2026-10-11,2026-10-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00373,INS-00114,P02-T1-402,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,mayor,2026-10-11,2026-11-10,cerrada,Subcontratista plomería,entrega
+OBS-00374,INS-00114,P02-T1-402,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-10-11,2026-10-22,cerrada,Cuadrilla de acabados,entrega
+OBS-00375,INS-00116,P02-T1-403,Puertas,Sala-comedor,Observación de puertas detectada en inspección de entrega.,menor,2026-10-03,2026-10-09,cerrada,Carpintería de obra,entrega
+OBS-00376,INS-00116,P02-T1-403,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-10-03,2026-10-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00377,INS-00116,P02-T1-403,Tomacorrientes,Dormitorio 2,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-10-03,2026-10-17,cerrada,Subcontratista plomería,entrega
+OBS-00378,INS-00116,P02-T1-403,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-10-03,2026-10-11,cerrada,Cuadrilla de acabados,entrega
+OBS-00379,INS-00116,P02-T1-403,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,menor,2026-10-03,2026-10-09,cerrada,Subcontratista eléctrico,entrega
+OBS-00380,INS-00118,P02-T1-404,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-10-01,2026-10-05,cerrada,Carpintería de obra,entrega
+OBS-00381,INS-00118,P02-T1-404,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-10-01,2026-10-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00382,INS-00118,P02-T1-404,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-10-01,2026-10-07,cerrada,Cuadrilla de acabados,entrega
+OBS-00383,INS-00120,P02-T1-501,Pisos,Dormitorio 2,Observación de pisos detectada en inspección de entrega.,mayor,2026-10-13,2026-11-09,cerrada,Carpintería de obra,entrega
+OBS-00384,INS-00120,P02-T1-501,Pisos,Cocina,Observación de pisos detectada en inspección de entrega.,menor,2026-10-13,,abierta,Cuadrilla de acabados,entrega
+OBS-00385,INS-00120,P02-T1-501,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-13,2026-10-16,cerrada,Subcontratista plomería,entrega
+OBS-00386,INS-00122,P02-T1-502,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-10-03,2026-10-15,cerrada,Cuadrilla de acabados,entrega
+OBS-00387,INS-00122,P02-T1-502,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-10-03,2026-10-17,cerrada,Cuadrilla de acabados,entrega
+OBS-00388,INS-00122,P02-T1-502,Puertas,Dormitorio 2,Observación de puertas detectada en inspección de entrega.,menor,2026-10-03,2026-10-09,cerrada,Cuadrilla de acabados,entrega
+OBS-00389,INS-00122,P02-T1-502,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,mayor,2026-10-03,2026-10-30,cerrada,Subcontratista plomería,entrega
+OBS-00390,INS-00122,P02-T1-502,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-10-03,2026-10-11,cerrada,Cuadrilla de acabados,entrega
+OBS-00391,INS-00122,P02-T1-502,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-10-03,2026-10-07,cerrada,Cuadrilla de acabados,entrega
+OBS-00392,INS-00122,P02-T1-502,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,mayor,2026-10-03,2026-10-21,cerrada,Subcontratista plomería,entrega
+OBS-00393,INS-00122,P02-T1-502,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,menor,2026-10-03,2026-10-06,cerrada,Subcontratista plomería,entrega
+OBS-00394,INS-00124,P02-T1-503,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-10,2026-10-15,cerrada,Carpintería de obra,entrega
+OBS-00395,INS-00124,P02-T1-503,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-10,2026-10-15,cerrada,Subcontratista eléctrico,entrega
+OBS-00396,INS-00124,P02-T1-503,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-10-10,2026-10-15,cerrada,Cuadrilla de acabados,entrega
+OBS-00397,INS-00124,P02-T1-503,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-10-10,2026-10-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00398,INS-00124,P02-T1-503,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,menor,2026-10-10,2026-10-14,cerrada,Cuadrilla de acabados,entrega
+OBS-00399,INS-00125,P02-T1-504,Puertas,Cocina,Observación de puertas detectada en inspección de entrega.,mayor,2026-10-05,2026-11-02,cerrada,Subcontratista plomería,entrega
+OBS-00400,INS-00125,P02-T1-504,Iluminación,Sala-comedor,Observación de iluminación detectada en inspección de entrega.,mayor,2026-10-05,,abierta,Carpintería de obra,entrega
+OBS-00401,INS-00125,P02-T1-504,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,moderada,2026-10-05,2026-10-21,cerrada,Cuadrilla de acabados,entrega
+OBS-00402,INS-00127,P02-T1-601,Pisos,Dormitorio principal,Observación de pisos detectada en inspección de entrega.,menor,2026-10-03,2026-10-11,cerrada,Cuadrilla de acabados,entrega
+OBS-00403,INS-00127,P02-T1-601,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-03,2026-10-05,cerrada,Carpintería de obra,entrega
+OBS-00404,INS-00127,P02-T1-601,Puertas,Dormitorio principal,Observación de puertas detectada en inspección de entrega.,moderada,2026-10-03,2026-10-21,cerrada,Cuadrilla de acabados,entrega
+OBS-00405,INS-00127,P02-T1-601,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,menor,2026-10-03,2026-10-05,cerrada,Cuadrilla de acabados,entrega
+OBS-00406,INS-00129,P02-T1-602,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-08,2026-10-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00407,INS-00129,P02-T1-602,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-08,2026-10-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00408,INS-00129,P02-T1-602,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-10-08,2026-10-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00409,INS-00129,P02-T1-602,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-10-08,2026-10-14,cerrada,Subcontratista plomería,entrega
+OBS-00410,INS-00129,P02-T1-602,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-10-08,2026-10-17,cerrada,Carpintería de obra,entrega
+OBS-00411,INS-00129,P02-T1-602,Acabados,Sala-comedor,Observación de acabados detectada en inspección de entrega.,moderada,2026-10-08,2026-10-15,cerrada,Subcontratista eléctrico,entrega
+OBS-00412,INS-00131,P02-T1-603,Pisos,Dormitorio principal,Observación de pisos detectada en inspección de entrega.,menor,2026-10-12,2026-10-14,cerrada,Carpintería de obra,entrega
+OBS-00413,INS-00131,P02-T1-603,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,moderada,2026-10-12,2026-10-21,cerrada,Carpintería de obra,entrega
+OBS-00414,INS-00131,P02-T1-603,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-10-12,2026-10-19,cerrada,Subcontratista eléctrico,entrega
+OBS-00415,INS-00131,P02-T1-603,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-10-12,2026-10-19,cerrada,Subcontratista eléctrico,entrega
+OBS-00416,INS-00131,P02-T1-603,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-10-12,2026-10-18,cerrada,Subcontratista eléctrico,entrega
+OBS-00417,INS-00133,P02-T1-604,Pisos,Sala-comedor,Observación de pisos detectada en inspección de entrega.,menor,2026-10-08,2026-10-10,cerrada,Subcontratista eléctrico,entrega
+OBS-00418,INS-00133,P02-T1-604,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-08,2026-10-17,cerrada,Subcontratista eléctrico,entrega
+OBS-00419,INS-00133,P02-T1-604,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-08,2026-10-11,cerrada,Subcontratista eléctrico,entrega
+OBS-00420,INS-00133,P02-T1-604,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-08,2026-10-11,cerrada,Cuadrilla de acabados,entrega
+OBS-00421,INS-00133,P02-T1-604,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-10-08,2026-10-16,cerrada,Carpintería de obra,entrega
+OBS-00422,INS-00133,P02-T1-604,Ventanas,Baño principal,Observación de ventanas detectada en inspección de entrega.,moderada,2026-10-08,2026-10-16,cerrada,Carpintería de obra,entrega
+OBS-00423,INS-00133,P02-T1-604,Puertas,Cocina,Observación de puertas detectada en inspección de entrega.,menor,2026-10-08,2026-10-11,cerrada,Subcontratista eléctrico,entrega
+OBS-00424,INS-00133,P02-T1-604,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-10-08,2026-10-13,cerrada,Subcontratista plomería,entrega
+OBS-00425,INS-00133,P02-T1-604,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-10-08,2026-10-16,cerrada,Cuadrilla de acabados,entrega
+OBS-00426,INS-00133,P02-T1-604,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-10-08,,abierta,Subcontratista eléctrico,entrega
+OBS-00427,INS-00133,P02-T1-604,Tomacorrientes,Dormitorio 2,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-10-08,2026-10-17,cerrada,Carpintería de obra,entrega
+OBS-00428,INS-00133,P02-T1-604,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-10-08,2026-10-24,cerrada,Subcontratista plomería,entrega
+OBS-00429,INS-00133,P02-T1-604,Acabados,Dormitorio 2,Observación de acabados detectada en inspección de entrega.,menor,2026-10-08,2026-10-10,cerrada,Subcontratista eléctrico,entrega
+OBS-00430,INS-00133,P02-T1-604,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,menor,2026-10-08,2026-10-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00431,INS-00135,P02-T2-101,Grifos y sanitarios,Dormitorio principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-26,,abierta,Subcontratista eléctrico,entrega
+OBS-00432,INS-00135,P02-T2-101,Iluminación,Dormitorio principal,Observación de iluminación detectada en inspección de entrega.,moderada,2026-11-26,2026-12-03,cerrada,Carpintería de obra,entrega
+OBS-00433,INS-00135,P02-T2-101,Iluminación,Dormitorio 2,Observación de iluminación detectada en inspección de entrega.,moderada,2026-11-26,2026-12-01,cerrada,Subcontratista plomería,entrega
+OBS-00434,INS-00135,P02-T2-101,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-26,,abierta,Carpintería de obra,entrega
+OBS-00435,INS-00137,P02-T2-102,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-29,2026-12-10,cerrada,Subcontratista plomería,entrega
+OBS-00436,INS-00137,P02-T2-102,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-29,2026-12-05,cerrada,Subcontratista plomería,entrega
+OBS-00437,INS-00137,P02-T2-102,Grifos y sanitarios,Sala-comedor,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-29,2026-12-04,cerrada,Cuadrilla de acabados,entrega
+OBS-00438,INS-00137,P02-T2-102,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-29,,abierta,Cuadrilla de acabados,entrega
+OBS-00439,INS-00137,P02-T2-102,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-11-29,2026-12-08,cerrada,Subcontratista eléctrico,entrega
+OBS-00440,INS-00137,P02-T2-102,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,menor,2026-11-29,2026-12-02,cerrada,Cuadrilla de acabados,entrega
+OBS-00441,INS-00137,P02-T2-102,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,mayor,2026-11-29,2026-12-27,cerrada,Subcontratista plomería,entrega
+OBS-00442,INS-00139,P02-T2-103,Muros y pintura,Sala-comedor,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-23,2026-12-07,cerrada,Subcontratista eléctrico,entrega
+OBS-00443,INS-00139,P02-T2-103,Puertas,Dormitorio 2,Observación de puertas detectada en inspección de entrega.,moderada,2026-11-23,2026-11-30,cerrada,Subcontratista eléctrico,entrega
+OBS-00444,INS-00139,P02-T2-103,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-23,2026-12-01,cerrada,Cuadrilla de acabados,entrega
+OBS-00445,INS-00139,P02-T2-103,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-11-23,2026-12-03,cerrada,Cuadrilla de acabados,entrega
+OBS-00446,INS-00139,P02-T2-103,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,menor,2026-11-23,2026-11-29,cerrada,Cuadrilla de acabados,entrega
+OBS-00447,INS-00141,P02-T2-104,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,menor,2026-11-26,2026-11-29,cerrada,Subcontratista eléctrico,entrega
+OBS-00448,INS-00141,P02-T2-104,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-26,,abierta,Subcontratista plomería,entrega
+OBS-00449,INS-00141,P02-T2-104,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-26,,abierta,Carpintería de obra,entrega
+OBS-00450,INS-00141,P02-T2-104,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-26,2026-12-02,cerrada,Cuadrilla de acabados,entrega
+OBS-00451,INS-00141,P02-T2-104,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,mayor,2026-11-26,2026-12-23,cerrada,Subcontratista eléctrico,entrega
+OBS-00452,INS-00141,P02-T2-104,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-26,2026-11-28,cerrada,Subcontratista eléctrico,entrega
+OBS-00453,INS-00141,P02-T2-104,Grifos y sanitarios,Baño principal,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-26,2026-12-05,cerrada,Subcontratista plomería,entrega
+OBS-00454,INS-00141,P02-T2-104,Iluminación,Dormitorio 2,Observación de iluminación detectada en inspección de entrega.,menor,2026-11-26,2026-11-30,cerrada,Subcontratista eléctrico,entrega
+OBS-00455,INS-00141,P02-T2-104,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-26,2026-12-03,cerrada,Carpintería de obra,entrega
+OBS-00456,INS-00141,P02-T2-104,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,menor,2026-11-26,2026-12-04,cerrada,Subcontratista plomería,entrega
+OBS-00457,INS-00141,P02-T2-104,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,menor,2026-11-26,2026-12-04,cerrada,Cuadrilla de acabados,entrega
+OBS-00458,INS-00143,P02-T2-201,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-26,2026-12-04,cerrada,Carpintería de obra,entrega
+OBS-00459,INS-00143,P02-T2-201,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-26,2026-12-04,cerrada,Subcontratista plomería,entrega
+OBS-00460,INS-00143,P02-T2-201,Tomacorrientes,Dormitorio principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-26,2026-12-05,cerrada,Subcontratista eléctrico,entrega
+OBS-00461,INS-00145,P02-T2-202,Pisos,Cocina,Observación de pisos detectada en inspección de entrega.,menor,2026-11-15,2026-11-22,cerrada,Carpintería de obra,entrega
+OBS-00462,INS-00145,P02-T2-202,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-15,2026-11-18,cerrada,Subcontratista eléctrico,entrega
+OBS-00463,INS-00145,P02-T2-202,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-15,2026-11-17,cerrada,Cuadrilla de acabados,entrega
+OBS-00464,INS-00145,P02-T2-202,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-11-15,2026-11-21,cerrada,Subcontratista plomería,entrega
+OBS-00465,INS-00147,P02-T2-203,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-24,2026-11-30,cerrada,Carpintería de obra,entrega
+OBS-00466,INS-00147,P02-T2-203,Gabinetes,Dormitorio principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-11-24,2026-12-01,cerrada,Subcontratista plomería,entrega
+OBS-00467,INS-00147,P02-T2-203,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,menor,2026-11-24,2026-11-26,cerrada,Carpintería de obra,entrega
+OBS-00468,INS-00147,P02-T2-203,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,menor,2026-11-24,,abierta,Subcontratista eléctrico,entrega
+OBS-00469,INS-00149,P02-T2-204,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-11-15,2026-11-23,cerrada,Carpintería de obra,entrega
+OBS-00470,INS-00151,P02-T2-301,Iluminación,Sala-comedor,Observación de iluminación detectada en inspección de entrega.,moderada,2026-11-15,2026-11-29,cerrada,Subcontratista eléctrico,entrega
+OBS-00471,INS-00151,P02-T2-301,Tomacorrientes,Cocina,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-11-15,2026-12-03,cerrada,Cuadrilla de acabados,entrega
+OBS-00472,INS-00151,P02-T2-301,Acabados,Cocina,Observación de acabados detectada en inspección de entrega.,mayor,2026-11-15,2026-12-14,cerrada,Subcontratista eléctrico,entrega
+OBS-00473,INS-00153,P02-T2-302,Pisos,Cocina,Observación de pisos detectada en inspección de entrega.,mayor,2026-11-24,2026-12-24,cerrada,Subcontratista plomería,entrega
+OBS-00474,INS-00153,P02-T2-302,Pisos,Dormitorio 2,Observación de pisos detectada en inspección de entrega.,menor,2026-11-24,2026-11-30,cerrada,Cuadrilla de acabados,entrega
+OBS-00475,INS-00153,P02-T2-302,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-24,2026-12-10,cerrada,Cuadrilla de acabados,entrega
+OBS-00476,INS-00153,P02-T2-302,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-24,2026-11-27,cerrada,Subcontratista eléctrico,entrega
+OBS-00477,INS-00153,P02-T2-302,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-11-24,2026-12-12,cerrada,Carpintería de obra,entrega
+OBS-00478,INS-00155,P02-T2-303,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-25,2026-12-01,cerrada,Subcontratista plomería,entrega
+OBS-00479,INS-00155,P02-T2-303,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-25,2026-12-10,cerrada,Subcontratista eléctrico,entrega
+OBS-00480,INS-00155,P02-T2-303,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,menor,2026-11-25,,abierta,Subcontratista plomería,entrega
+OBS-00481,INS-00155,P02-T2-303,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,menor,2026-11-25,2026-11-28,cerrada,Cuadrilla de acabados,entrega
+OBS-00482,INS-00157,P02-T2-304,Muros y pintura,Dormitorio principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-11-17,2026-11-25,cerrada,Carpintería de obra,entrega
+OBS-00483,INS-00157,P02-T2-304,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-11-17,2026-11-20,cerrada,Carpintería de obra,entrega
+OBS-00484,INS-00157,P02-T2-304,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-17,2026-11-23,cerrada,Cuadrilla de acabados,entrega
+OBS-00485,INS-00157,P02-T2-304,Grifos y sanitarios,Dormitorio 2,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-17,2026-11-22,cerrada,Subcontratista plomería,entrega
+OBS-00486,INS-00157,P02-T2-304,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-11-17,2026-11-24,cerrada,Carpintería de obra,entrega
+OBS-00487,INS-00157,P02-T2-304,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-11-17,2026-11-25,cerrada,Subcontratista eléctrico,entrega
+OBS-00488,INS-00157,P02-T2-304,Tomacorrientes,Baño principal,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-11-17,2026-11-20,cerrada,Subcontratista plomería,entrega
+OBS-00489,INS-00157,P02-T2-304,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,moderada,2026-11-17,2026-11-29,cerrada,Carpintería de obra,entrega
+OBS-00490,INS-00157,P02-T2-304,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-11-17,2026-12-04,cerrada,Subcontratista eléctrico,entrega
+OBS-00491,INS-00157,P02-T2-304,Acabados,Dormitorio principal,Observación de acabados detectada en inspección de entrega.,moderada,2026-11-17,2026-12-03,cerrada,Subcontratista plomería,entrega
+OBS-00492,INS-00159,P03-TA-101,Pisos,Baño principal,Observación de pisos detectada en inspección de entrega.,moderada,2026-12-09,2026-12-15,cerrada,Subcontratista plomería,entrega
+OBS-00493,INS-00159,P03-TA-101,Pisos,Dormitorio 2,Observación de pisos detectada en inspección de entrega.,menor,2026-12-09,2026-12-15,cerrada,Cuadrilla de acabados,entrega
+OBS-00494,INS-00159,P03-TA-101,Muros y pintura,Dormitorio 2,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-09,2026-12-16,cerrada,Carpintería de obra,entrega
+OBS-00495,INS-00159,P03-TA-101,Grifos y sanitarios,Cocina,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-12-09,2026-12-12,cerrada,Carpintería de obra,entrega
+OBS-00496,INS-00159,P03-TA-101,Tomacorrientes,Dormitorio 2,Observación de tomacorrientes detectada en inspección de entrega.,moderada,2026-12-09,,abierta,Subcontratista eléctrico,entrega
+OBS-00497,INS-00159,P03-TA-101,Gabinetes,Dormitorio 2,Observación de gabinetes detectada en inspección de entrega.,menor,2026-12-09,2026-12-16,cerrada,Carpintería de obra,entrega
+OBS-00498,INS-00159,P03-TA-101,Gabinetes,Baño principal,Observación de gabinetes detectada en inspección de entrega.,menor,2026-12-09,2026-12-17,cerrada,Subcontratista plomería,entrega
+OBS-00499,INS-00161,P03-TA-102,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,moderada,2026-12-03,2026-12-15,cerrada,Carpintería de obra,entrega
+OBS-00500,INS-00161,P03-TA-102,Iluminación,Dormitorio principal,Observación de iluminación detectada en inspección de entrega.,menor,2026-12-03,2026-12-05,cerrada,Subcontratista eléctrico,entrega
+OBS-00501,INS-00161,P03-TA-102,Acabados,Baño principal,Observación de acabados detectada en inspección de entrega.,menor,2026-12-03,2026-12-12,cerrada,Carpintería de obra,entrega
+OBS-00502,INS-00163,P03-TA-103,Pisos,Dormitorio 2,Observación de pisos detectada en inspección de entrega.,menor,2026-12-02,2026-12-04,cerrada,Subcontratista eléctrico,entrega
+OBS-00503,INS-00163,P03-TA-103,Muros y pintura,Baño principal,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-12-02,2026-12-11,cerrada,Carpintería de obra,entrega
+OBS-00504,INS-00163,P03-TA-103,Grifos y sanitarios,Sala-comedor,Observación de grifos y sanitarios detectada en inspección de entrega.,menor,2026-12-02,2026-12-06,cerrada,Subcontratista plomería,entrega
+OBS-00505,INS-00163,P03-TA-103,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,menor,2026-12-02,2026-12-04,cerrada,Carpintería de obra,entrega
+OBS-00506,INS-00163,P03-TA-103,Iluminación,Cocina,Observación de iluminación detectada en inspección de entrega.,moderada,2026-12-02,2026-12-12,cerrada,Cuadrilla de acabados,entrega
+OBS-00507,INS-00163,P03-TA-103,Tomacorrientes,Sala-comedor,Observación de tomacorrientes detectada en inspección de entrega.,menor,2026-12-02,2026-12-09,cerrada,Subcontratista plomería,entrega
+OBS-00508,INS-00163,P03-TA-103,Gabinetes,Sala-comedor,Observación de gabinetes detectada en inspección de entrega.,menor,2026-12-02,,abierta,Subcontratista plomería,entrega
+OBS-00509,INS-00163,P03-TA-103,Gabinetes,Cocina,Observación de gabinetes detectada en inspección de entrega.,menor,2026-12-02,2026-12-08,cerrada,Subcontratista eléctrico,entrega
+OBS-00510,INS-00165,P03-TA-104,Pisos,Dormitorio principal,Observación de pisos detectada en inspección de entrega.,mayor,2026-12-04,2026-12-19,cerrada,Subcontratista plomería,entrega
+OBS-00511,INS-00165,P03-TA-104,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-12-04,2026-12-13,cerrada,Cuadrilla de acabados,entrega
+OBS-00512,INS-00165,P03-TA-104,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,menor,2026-12-04,2026-12-12,cerrada,Subcontratista plomería,entrega
+OBS-00513,INS-00165,P03-TA-104,Muros y pintura,Cocina,Observación de muros y pintura detectada en inspección de entrega.,moderada,2026-12-04,2026-12-15,cerrada,Cuadrilla de acabados,entrega

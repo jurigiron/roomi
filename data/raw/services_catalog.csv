@@ -1,0 +1,14 @@
+service_code,name,category,subcategory,base_price_gtq,duration_hours,standard_cost_gtq,warranty_days,requirements
+INS-CAL,Instalación de calentador de agua,Instalación,calentador,450,3,270,180,"Revisión de circuito 220 V o línea de gas, espacio y ventilación."
+INS-MIC,Instalación de microondas extractor,Instalación,microondas,380,2.5,230,180,"Ducto de ventilación, ancho de nicho y tomacorriente a 120 V."
+INS-TV,Instalación de televisor y soporte,Instalación,television,250,1.5,150,180,"Muro apto, altura y cableado de señal."
+INS-CORT,Instalación de cortinas y rieles,Instalación,cortinas,300,2,180,180,Medidas de ventana y tipo de anclaje.
+INS-ELE,Instalación de electrodoméstico,Instalación,electrodomestico,280,2,170,180,"Nivelación, conexiones y espacio libre del nicho."
+REP-PLO-FUG,Reparación de fuga o grifería,Reparación,plomeria,320,2,190,90,Cierre de llave de paso y acceso a la instalación.
+REP-PLO-DRE,Destape de drenaje,Reparación,plomeria,380,2.5,230,90,Acceso a registros y descripción del síntoma.
+REP-ELE-DIAG,Diagnóstico eléctrico,Reparación,electricidad,300,2,180,90,Personal calificado. Acceso al tablero de breakers.
+REP-ELE-TOM,Cambio de tomacorrientes e interruptores,Reparación,electricidad,250,1.5,150,90,Materiales incluidos según alcance.
+REP-CAR,Carpintería: puertas y gabinetes,Reparación,carpinteria,350,3,210,90,Fotos del ajuste requerido.
+REP-GEN,Mantenimiento y ajustes generales,Reparación,general,220,2,130,60,Lista de tareas con fotos.
+MNT-CAL,Revisión anual de calentador,Mantenimiento,calentador,250,1.5,150,60,Historial del equipo y manual.
+MNT-GEN,Revisión preventiva general,Mantenimiento,general,350,2,210,60,Checklist preventivo del apartamento.

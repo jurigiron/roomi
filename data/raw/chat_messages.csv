@@ -1,0 +1,23 @@
+message_id,project_id,channel_id,sender_type,sender_id,sender_name,body,sent_at,moderated
+MSG-00001,P01,general:P01,admin,admin,Administración,Buen día. Recordamos que el parqueo de visitas es por orden de llegada.,2026-12-26 11:42:00,false
+MSG-00002,P01,general:P01,resident,R-0002,Gustavo Solares Paz,Gracias. ¿Hay horario para dejar paquetes en recepción?,2026-12-26 12:42:00,false
+MSG-00003,P01,general:P01,admin,admin,Administración,Recepción recibe paquetes de 08:00 a 18:00.,2026-12-26 13:42:00,false
+MSG-00004,P01,general:P01,resident,R-0004,Lucía Escobar Dávila,¿Alguien más notó la luz del pasillo del nivel 5 apagada?,2026-12-26 14:42:00,false
+MSG-00005,P01,general:P01,admin,admin,Administración,"Ya está reportado, lo atiende mantenimiento hoy.",2026-12-26 15:42:00,false
+MSG-00006,P01,general:P01,resident,R-0006,Alejandra López Quiñónez,"Perfecto, gracias.",2026-12-26 16:42:00,false
+MSG-00007,P02,general:P02,admin,admin,Administración,Buen día. Recordamos que el parqueo de visitas es por orden de llegada.,2026-12-26 11:42:00,false
+MSG-00008,P02,general:P02,resident,R-0044,Andrés Solares Solares,Gracias. ¿Hay horario para dejar paquetes en recepción?,2026-12-26 12:42:00,false
+MSG-00009,P02,general:P02,admin,admin,Administración,Recepción recibe paquetes de 08:00 a 18:00.,2026-12-26 13:42:00,false
+MSG-00010,P02,general:P02,resident,R-0046,Carolina Morales Martínez,¿Alguien más notó la luz del pasillo del nivel 5 apagada?,2026-12-26 14:42:00,false
+MSG-00011,P02,general:P02,admin,admin,Administración,"Ya está reportado, lo atiende mantenimiento hoy.",2026-12-26 15:42:00,false
+MSG-00012,P02,general:P02,resident,R-0048,Carlos Solares Recinos,"Perfecto, gracias.",2026-12-26 16:42:00,false
+MSG-00013,P03,general:P03,admin,admin,Administración,Buen día. Recordamos que el parqueo de visitas es por orden de llegada.,2026-12-26 11:42:00,false
+MSG-00014,P03,general:P03,resident,R-0077,Daniela Orellana Zelaya,Gracias. ¿Hay horario para dejar paquetes en recepción?,2026-12-26 12:42:00,false
+MSG-00015,P03,general:P03,admin,admin,Administración,Recepción recibe paquetes de 08:00 a 18:00.,2026-12-26 13:42:00,false
+MSG-00016,P03,general:P03,resident,R-0077,Daniela Orellana Zelaya,¿Alguien más notó la luz del pasillo del nivel 5 apagada?,2026-12-26 14:42:00,false
+MSG-00017,P03,general:P03,admin,admin,Administración,"Ya está reportado, lo atiende mantenimiento hoy.",2026-12-26 15:42:00,false
+MSG-00018,P03,general:P03,resident,R-0077,Daniela Orellana Zelaya,"Perfecto, gracias.",2026-12-26 16:42:00,false
+MSG-00019,P01,unit:P01-TN-704,admin,admin,Administración,Bienvenido a Alameda 15. Cuando quieras coordinamos tu mudanza.,2026-12-28 11:42:00,false
+MSG-00020,P01,unit:P01-TN-704,resident,R-0027,Andrés Barrios Lemus,Gracias. ¿Qué requisitos tiene el elevador de carga?,2026-12-28 12:42:00,false
+MSG-00021,P01,unit:P01-TN-302,resident,R-0009,Valeria Monzón Pineda,"Buenas tardes, ¿cómo registro a mi visita recurrente?",2026-12-28 11:42:00,false
+MSG-00022,P01,unit:P01-TN-302,admin,admin,Administración,Puedes crear un pase desde Accesos con vigencia de hasta 8 horas.,2026-12-28 12:42:00,false

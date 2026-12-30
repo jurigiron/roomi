@@ -1,0 +1,986 @@
+inspection_id,unit_id,inspection_date,kind,inspector,category,items_checked,items_conforme,items_observed,items_na
+INS-00001,P01-TN-101,2026-06-24,entrega,Elena Girón,Pisos,6,5,1,0
+INS-00001,P01-TN-101,2026-06-24,entrega,Mario Cano,Muros y pintura,10,9,1,0
+INS-00001,P01-TN-101,2026-06-24,entrega,Elena Girón,Ventanas,3,3,0,0
+INS-00001,P01-TN-101,2026-06-24,entrega,Elena Girón,Puertas,5,4,1,0
+INS-00001,P01-TN-101,2026-06-24,entrega,Mario Cano,Grifos y sanitarios,5,5,0,0
+INS-00001,P01-TN-101,2026-06-24,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00001,P01-TN-101,2026-06-24,entrega,Elena Girón,Tomacorrientes,12,10,2,0
+INS-00001,P01-TN-101,2026-06-24,entrega,Mario Cano,Gabinetes,6,6,0,0
+INS-00001,P01-TN-101,2026-06-24,entrega,Elena Girón,Acabados,5,5,0,0
+INS-00002,P01-TN-101,2026-07-12,reinspeccion,Paola Reyes,Muros y pintura,1,1,0,0
+INS-00002,P01-TN-101,2026-07-12,reinspeccion,Elena Girón,Puertas,1,1,0,0
+INS-00002,P01-TN-101,2026-07-12,reinspeccion,Paola Reyes,Tomacorrientes,1,1,0,0
+INS-00003,P01-TN-102,2026-06-24,entrega,Paola Reyes,Pisos,12,12,0,0
+INS-00003,P01-TN-102,2026-06-24,entrega,Mario Cano,Muros y pintura,18,16,2,0
+INS-00003,P01-TN-102,2026-06-24,entrega,Elena Girón,Ventanas,7,7,0,0
+INS-00003,P01-TN-102,2026-06-24,entrega,Paola Reyes,Puertas,9,7,2,0
+INS-00003,P01-TN-102,2026-06-24,entrega,Mario Cano,Grifos y sanitarios,10,7,3,0
+INS-00003,P01-TN-102,2026-06-24,entrega,Mario Cano,Iluminación,14,13,1,0
+INS-00003,P01-TN-102,2026-06-24,entrega,Mario Cano,Tomacorrientes,20,18,2,0
+INS-00003,P01-TN-102,2026-06-24,entrega,Paola Reyes,Gabinetes,12,12,0,0
+INS-00003,P01-TN-102,2026-06-24,entrega,Mario Cano,Acabados,9,7,2,0
+INS-00004,P01-TN-102,2026-07-21,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00004,P01-TN-102,2026-07-21,reinspeccion,Paola Reyes,Grifos y sanitarios,2,2,0,0
+INS-00004,P01-TN-102,2026-07-21,reinspeccion,Paola Reyes,Muros y pintura,2,2,0,0
+INS-00004,P01-TN-102,2026-07-21,reinspeccion,Mario Cano,Puertas,1,1,0,0
+INS-00004,P01-TN-102,2026-07-21,reinspeccion,Paola Reyes,Tomacorrientes,2,2,0,0
+INS-00005,P01-TN-103,2026-06-23,entrega,Paola Reyes,Pisos,6,6,0,0
+INS-00005,P01-TN-103,2026-06-23,entrega,Elena Girón,Muros y pintura,10,10,0,0
+INS-00005,P01-TN-103,2026-06-23,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00005,P01-TN-103,2026-06-23,entrega,Mario Cano,Puertas,5,4,1,0
+INS-00005,P01-TN-103,2026-06-23,entrega,Mario Cano,Grifos y sanitarios,5,4,1,0
+INS-00005,P01-TN-103,2026-06-23,entrega,Elena Girón,Iluminación,8,8,0,0
+INS-00005,P01-TN-103,2026-06-23,entrega,Paola Reyes,Tomacorrientes,12,12,0,0
+INS-00005,P01-TN-103,2026-06-23,entrega,Paola Reyes,Gabinetes,6,5,1,0
+INS-00005,P01-TN-103,2026-06-23,entrega,Mario Cano,Acabados,5,5,0,0
+INS-00006,P01-TN-103,2026-07-20,reinspeccion,Elena Girón,Grifos y sanitarios,1,1,0,0
+INS-00006,P01-TN-103,2026-07-20,reinspeccion,Paola Reyes,Puertas,1,1,0,0
+INS-00007,P01-TN-104,2026-06-21,entrega,Mario Cano,Pisos,9,8,1,0
+INS-00007,P01-TN-104,2026-06-21,entrega,Elena Girón,Muros y pintura,14,12,2,0
+INS-00007,P01-TN-104,2026-06-21,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00007,P01-TN-104,2026-06-21,entrega,Elena Girón,Puertas,6,6,0,1
+INS-00007,P01-TN-104,2026-06-21,entrega,Mario Cano,Grifos y sanitarios,8,8,0,0
+INS-00007,P01-TN-104,2026-06-21,entrega,Mario Cano,Iluminación,11,11,0,0
+INS-00007,P01-TN-104,2026-06-21,entrega,Elena Girón,Tomacorrientes,16,16,0,0
+INS-00007,P01-TN-104,2026-06-21,entrega,Elena Girón,Gabinetes,9,9,0,0
+INS-00007,P01-TN-104,2026-06-21,entrega,Paola Reyes,Acabados,7,6,1,0
+INS-00008,P01-TN-104,2026-07-02,reinspeccion,Elena Girón,Acabados,1,1,0,0
+INS-00008,P01-TN-104,2026-07-02,reinspeccion,Mario Cano,Muros y pintura,2,2,0,0
+INS-00009,P01-TN-201,2026-06-22,entrega,Elena Girón,Pisos,6,5,1,0
+INS-00009,P01-TN-201,2026-06-22,entrega,Mario Cano,Muros y pintura,10,9,1,0
+INS-00009,P01-TN-201,2026-06-22,entrega,Elena Girón,Ventanas,3,2,1,0
+INS-00009,P01-TN-201,2026-06-22,entrega,Paola Reyes,Puertas,5,5,0,0
+INS-00009,P01-TN-201,2026-06-22,entrega,Elena Girón,Grifos y sanitarios,5,4,1,0
+INS-00009,P01-TN-201,2026-06-22,entrega,Mario Cano,Iluminación,8,8,0,0
+INS-00009,P01-TN-201,2026-06-22,entrega,Elena Girón,Tomacorrientes,12,12,0,0
+INS-00009,P01-TN-201,2026-06-22,entrega,Elena Girón,Gabinetes,6,5,1,0
+INS-00009,P01-TN-201,2026-06-22,entrega,Elena Girón,Acabados,5,5,0,0
+INS-00010,P01-TN-201,2026-07-16,reinspeccion,Paola Reyes,Gabinetes,1,1,0,0
+INS-00010,P01-TN-201,2026-07-16,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00011,P01-TN-202,2026-06-26,entrega,Mario Cano,Pisos,12,12,0,0
+INS-00011,P01-TN-202,2026-06-26,entrega,Paola Reyes,Muros y pintura,18,17,1,0
+INS-00011,P01-TN-202,2026-06-26,entrega,Mario Cano,Ventanas,7,5,2,0
+INS-00011,P01-TN-202,2026-06-26,entrega,Elena Girón,Puertas,9,9,0,0
+INS-00011,P01-TN-202,2026-06-26,entrega,Mario Cano,Grifos y sanitarios,10,9,1,0
+INS-00011,P01-TN-202,2026-06-26,entrega,Mario Cano,Iluminación,14,13,1,0
+INS-00011,P01-TN-202,2026-06-26,entrega,Elena Girón,Tomacorrientes,20,18,2,0
+INS-00011,P01-TN-202,2026-06-26,entrega,Paola Reyes,Gabinetes,12,11,1,0
+INS-00011,P01-TN-202,2026-06-26,entrega,Paola Reyes,Acabados,9,7,2,0
+INS-00012,P01-TN-202,2026-07-13,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00012,P01-TN-202,2026-07-13,reinspeccion,Paola Reyes,Grifos y sanitarios,1,1,0,0
+INS-00012,P01-TN-202,2026-07-13,reinspeccion,Elena Girón,Iluminación,1,1,0,0
+INS-00012,P01-TN-202,2026-07-13,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00012,P01-TN-202,2026-07-13,reinspeccion,Paola Reyes,Ventanas,1,1,0,0
+INS-00013,P01-TN-203,2026-06-15,entrega,Paola Reyes,Pisos,6,6,0,0
+INS-00013,P01-TN-203,2026-06-15,entrega,Mario Cano,Muros y pintura,10,7,3,0
+INS-00013,P01-TN-203,2026-06-15,entrega,Paola Reyes,Ventanas,3,3,0,0
+INS-00013,P01-TN-203,2026-06-15,entrega,Elena Girón,Puertas,5,5,0,0
+INS-00013,P01-TN-203,2026-06-15,entrega,Mario Cano,Grifos y sanitarios,5,4,1,0
+INS-00013,P01-TN-203,2026-06-15,entrega,Mario Cano,Iluminación,8,8,0,0
+INS-00013,P01-TN-203,2026-06-15,entrega,Mario Cano,Tomacorrientes,12,12,0,0
+INS-00013,P01-TN-203,2026-06-15,entrega,Mario Cano,Gabinetes,6,6,0,0
+INS-00013,P01-TN-203,2026-06-15,entrega,Elena Girón,Acabados,5,5,0,0
+INS-00014,P01-TN-203,2026-06-22,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00015,P01-TN-204,2026-06-12,entrega,Elena Girón,Pisos,9,9,0,0
+INS-00015,P01-TN-204,2026-06-12,entrega,Elena Girón,Muros y pintura,14,12,2,0
+INS-00015,P01-TN-204,2026-06-12,entrega,Mario Cano,Ventanas,5,4,1,0
+INS-00015,P01-TN-204,2026-06-12,entrega,Mario Cano,Puertas,7,6,1,0
+INS-00015,P01-TN-204,2026-06-12,entrega,Mario Cano,Grifos y sanitarios,8,7,1,0
+INS-00015,P01-TN-204,2026-06-12,entrega,Elena Girón,Iluminación,11,11,0,0
+INS-00015,P01-TN-204,2026-06-12,entrega,Elena Girón,Tomacorrientes,16,16,0,0
+INS-00015,P01-TN-204,2026-06-12,entrega,Mario Cano,Gabinetes,9,7,2,0
+INS-00015,P01-TN-204,2026-06-12,entrega,Elena Girón,Acabados,7,4,3,0
+INS-00016,P01-TN-204,2026-06-26,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00016,P01-TN-204,2026-06-26,reinspeccion,Mario Cano,Gabinetes,1,1,0,0
+INS-00016,P01-TN-204,2026-06-26,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00017,P01-TN-301,2026-06-21,entrega,Mario Cano,Pisos,6,6,0,0
+INS-00017,P01-TN-301,2026-06-21,entrega,Elena Girón,Muros y pintura,10,10,0,0
+INS-00017,P01-TN-301,2026-06-21,entrega,Paola Reyes,Ventanas,3,3,0,0
+INS-00017,P01-TN-301,2026-06-21,entrega,Mario Cano,Puertas,4,4,0,1
+INS-00017,P01-TN-301,2026-06-21,entrega,Elena Girón,Grifos y sanitarios,5,5,0,0
+INS-00017,P01-TN-301,2026-06-21,entrega,Elena Girón,Iluminación,8,7,1,0
+INS-00017,P01-TN-301,2026-06-21,entrega,Mario Cano,Tomacorrientes,12,12,0,0
+INS-00017,P01-TN-301,2026-06-21,entrega,Elena Girón,Gabinetes,6,6,0,0
+INS-00017,P01-TN-301,2026-06-21,entrega,Paola Reyes,Acabados,5,5,0,0
+INS-00018,P01-TN-302,2026-06-23,entrega,Mario Cano,Pisos,12,12,0,0
+INS-00018,P01-TN-302,2026-06-23,entrega,Elena Girón,Muros y pintura,18,17,1,0
+INS-00018,P01-TN-302,2026-06-23,entrega,Mario Cano,Ventanas,7,7,0,0
+INS-00018,P01-TN-302,2026-06-23,entrega,Paola Reyes,Puertas,8,8,0,1
+INS-00018,P01-TN-302,2026-06-23,entrega,Elena Girón,Grifos y sanitarios,10,8,2,0
+INS-00018,P01-TN-302,2026-06-23,entrega,Paola Reyes,Iluminación,14,13,1,0
+INS-00018,P01-TN-302,2026-06-23,entrega,Paola Reyes,Tomacorrientes,20,20,0,0
+INS-00018,P01-TN-302,2026-06-23,entrega,Paola Reyes,Gabinetes,12,10,2,0
+INS-00018,P01-TN-302,2026-06-23,entrega,Paola Reyes,Acabados,9,8,1,0
+INS-00019,P01-TN-302,2026-07-01,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00019,P01-TN-302,2026-07-01,reinspeccion,Paola Reyes,Grifos y sanitarios,1,1,0,0
+INS-00020,P01-TN-303,2026-06-22,entrega,Paola Reyes,Pisos,6,6,0,0
+INS-00020,P01-TN-303,2026-06-22,entrega,Elena Girón,Muros y pintura,10,10,0,0
+INS-00020,P01-TN-303,2026-06-22,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00020,P01-TN-303,2026-06-22,entrega,Elena Girón,Puertas,5,4,1,0
+INS-00020,P01-TN-303,2026-06-22,entrega,Paola Reyes,Grifos y sanitarios,5,3,2,0
+INS-00020,P01-TN-303,2026-06-22,entrega,Mario Cano,Iluminación,8,8,0,0
+INS-00020,P01-TN-303,2026-06-22,entrega,Mario Cano,Tomacorrientes,12,12,0,0
+INS-00020,P01-TN-303,2026-06-22,entrega,Paola Reyes,Gabinetes,6,6,0,0
+INS-00020,P01-TN-303,2026-06-22,entrega,Paola Reyes,Acabados,5,5,0,0
+INS-00021,P01-TN-303,2026-07-04,reinspeccion,Elena Girón,Puertas,1,1,0,0
+INS-00022,P01-TN-304,2026-06-24,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00022,P01-TN-304,2026-06-24,entrega,Mario Cano,Muros y pintura,14,12,2,0
+INS-00022,P01-TN-304,2026-06-24,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00022,P01-TN-304,2026-06-24,entrega,Elena Girón,Puertas,6,5,1,1
+INS-00022,P01-TN-304,2026-06-24,entrega,Mario Cano,Grifos y sanitarios,8,8,0,0
+INS-00022,P01-TN-304,2026-06-24,entrega,Elena Girón,Iluminación,11,11,0,0
+INS-00022,P01-TN-304,2026-06-24,entrega,Mario Cano,Tomacorrientes,16,15,1,0
+INS-00022,P01-TN-304,2026-06-24,entrega,Elena Girón,Gabinetes,9,9,0,0
+INS-00022,P01-TN-304,2026-06-24,entrega,Elena Girón,Acabados,7,6,1,0
+INS-00023,P01-TN-304,2026-07-12,reinspeccion,Elena Girón,Acabados,1,1,0,0
+INS-00023,P01-TN-304,2026-07-12,reinspeccion,Mario Cano,Muros y pintura,2,2,0,0
+INS-00023,P01-TN-304,2026-07-12,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00024,P01-TN-401,2026-09-06,entrega,Paola Reyes,Pisos,6,5,1,0
+INS-00024,P01-TN-401,2026-09-06,entrega,Paola Reyes,Muros y pintura,10,9,1,0
+INS-00024,P01-TN-401,2026-09-06,entrega,Paola Reyes,Ventanas,3,3,0,0
+INS-00024,P01-TN-401,2026-09-06,entrega,Elena Girón,Puertas,4,4,0,1
+INS-00024,P01-TN-401,2026-09-06,entrega,Paola Reyes,Grifos y sanitarios,5,2,3,0
+INS-00024,P01-TN-401,2026-09-06,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00024,P01-TN-401,2026-09-06,entrega,Mario Cano,Tomacorrientes,12,12,0,0
+INS-00024,P01-TN-401,2026-09-06,entrega,Elena Girón,Gabinetes,6,4,2,0
+INS-00024,P01-TN-401,2026-09-06,entrega,Elena Girón,Acabados,5,3,2,0
+INS-00025,P01-TN-401,2026-09-28,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00025,P01-TN-401,2026-09-28,reinspeccion,Paola Reyes,Gabinetes,1,1,0,0
+INS-00025,P01-TN-401,2026-09-28,reinspeccion,Paola Reyes,Grifos y sanitarios,1,1,0,0
+INS-00025,P01-TN-401,2026-09-28,reinspeccion,Elena Girón,Pisos,1,1,0,0
+INS-00026,P01-TN-402,2026-09-02,entrega,Mario Cano,Pisos,12,11,1,0
+INS-00026,P01-TN-402,2026-09-02,entrega,Paola Reyes,Muros y pintura,18,16,2,0
+INS-00026,P01-TN-402,2026-09-02,entrega,Mario Cano,Ventanas,7,7,0,0
+INS-00026,P01-TN-402,2026-09-02,entrega,Paola Reyes,Puertas,9,9,0,0
+INS-00026,P01-TN-402,2026-09-02,entrega,Paola Reyes,Grifos y sanitarios,10,10,0,0
+INS-00026,P01-TN-402,2026-09-02,entrega,Mario Cano,Iluminación,14,14,0,0
+INS-00026,P01-TN-402,2026-09-02,entrega,Elena Girón,Tomacorrientes,20,17,3,0
+INS-00026,P01-TN-402,2026-09-02,entrega,Mario Cano,Gabinetes,12,10,2,0
+INS-00026,P01-TN-402,2026-09-02,entrega,Paola Reyes,Acabados,9,8,1,0
+INS-00027,P01-TN-402,2026-09-14,reinspeccion,Paola Reyes,Gabinetes,2,2,0,0
+INS-00027,P01-TN-402,2026-09-14,reinspeccion,Elena Girón,Muros y pintura,2,2,0,0
+INS-00027,P01-TN-402,2026-09-14,reinspeccion,Mario Cano,Tomacorrientes,2,2,0,0
+INS-00028,P01-TN-403,2026-09-06,entrega,Elena Girón,Pisos,6,5,1,0
+INS-00028,P01-TN-403,2026-09-06,entrega,Mario Cano,Muros y pintura,10,10,0,0
+INS-00028,P01-TN-403,2026-09-06,entrega,Paola Reyes,Ventanas,2,2,0,1
+INS-00028,P01-TN-403,2026-09-06,entrega,Elena Girón,Puertas,5,5,0,0
+INS-00028,P01-TN-403,2026-09-06,entrega,Elena Girón,Grifos y sanitarios,5,5,0,0
+INS-00028,P01-TN-403,2026-09-06,entrega,Elena Girón,Iluminación,8,6,2,0
+INS-00028,P01-TN-403,2026-09-06,entrega,Paola Reyes,Tomacorrientes,12,12,0,0
+INS-00028,P01-TN-403,2026-09-06,entrega,Elena Girón,Gabinetes,6,6,0,0
+INS-00028,P01-TN-403,2026-09-06,entrega,Elena Girón,Acabados,5,4,1,0
+INS-00029,P01-TN-403,2026-09-24,reinspeccion,Paola Reyes,Iluminación,2,2,0,0
+INS-00030,P01-TN-404,2026-09-08,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00030,P01-TN-404,2026-09-08,entrega,Elena Girón,Muros y pintura,14,13,1,0
+INS-00030,P01-TN-404,2026-09-08,entrega,Mario Cano,Ventanas,5,5,0,0
+INS-00030,P01-TN-404,2026-09-08,entrega,Paola Reyes,Puertas,6,6,0,1
+INS-00030,P01-TN-404,2026-09-08,entrega,Paola Reyes,Grifos y sanitarios,8,7,1,0
+INS-00030,P01-TN-404,2026-09-08,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00030,P01-TN-404,2026-09-08,entrega,Paola Reyes,Tomacorrientes,16,15,1,0
+INS-00030,P01-TN-404,2026-09-08,entrega,Mario Cano,Gabinetes,9,7,2,0
+INS-00030,P01-TN-404,2026-09-08,entrega,Paola Reyes,Acabados,7,4,3,0
+INS-00031,P01-TN-404,2026-10-02,reinspeccion,Paola Reyes,Acabados,2,2,0,0
+INS-00031,P01-TN-404,2026-10-02,reinspeccion,Paola Reyes,Gabinetes,2,2,0,0
+INS-00031,P01-TN-404,2026-10-02,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00031,P01-TN-404,2026-10-02,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00031,P01-TN-404,2026-10-02,reinspeccion,Elena Girón,Tomacorrientes,1,1,0,0
+INS-00032,P01-TN-501,2026-09-07,entrega,Mario Cano,Pisos,6,6,0,0
+INS-00032,P01-TN-501,2026-09-07,entrega,Paola Reyes,Muros y pintura,10,8,2,0
+INS-00032,P01-TN-501,2026-09-07,entrega,Elena Girón,Ventanas,3,3,0,0
+INS-00032,P01-TN-501,2026-09-07,entrega,Paola Reyes,Puertas,5,5,0,0
+INS-00032,P01-TN-501,2026-09-07,entrega,Mario Cano,Grifos y sanitarios,5,4,1,0
+INS-00032,P01-TN-501,2026-09-07,entrega,Paola Reyes,Iluminación,8,6,2,0
+INS-00032,P01-TN-501,2026-09-07,entrega,Paola Reyes,Tomacorrientes,12,12,0,0
+INS-00032,P01-TN-501,2026-09-07,entrega,Paola Reyes,Gabinetes,6,3,3,0
+INS-00032,P01-TN-501,2026-09-07,entrega,Mario Cano,Acabados,5,4,1,0
+INS-00033,P01-TN-501,2026-09-19,reinspeccion,Mario Cano,Gabinetes,1,1,0,0
+INS-00033,P01-TN-501,2026-09-19,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00033,P01-TN-501,2026-09-19,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00034,P01-TN-502,2026-09-08,entrega,Paola Reyes,Pisos,12,11,1,0
+INS-00034,P01-TN-502,2026-09-08,entrega,Paola Reyes,Muros y pintura,18,14,4,0
+INS-00034,P01-TN-502,2026-09-08,entrega,Elena Girón,Ventanas,7,7,0,0
+INS-00034,P01-TN-502,2026-09-08,entrega,Elena Girón,Puertas,9,9,0,0
+INS-00034,P01-TN-502,2026-09-08,entrega,Paola Reyes,Grifos y sanitarios,10,9,1,0
+INS-00034,P01-TN-502,2026-09-08,entrega,Paola Reyes,Iluminación,14,13,1,0
+INS-00034,P01-TN-502,2026-09-08,entrega,Mario Cano,Tomacorrientes,20,19,1,0
+INS-00034,P01-TN-502,2026-09-08,entrega,Mario Cano,Gabinetes,12,11,1,0
+INS-00034,P01-TN-502,2026-09-08,entrega,Mario Cano,Acabados,9,9,0,0
+INS-00035,P01-TN-502,2026-10-02,reinspeccion,Elena Girón,Gabinetes,1,1,0,0
+INS-00035,P01-TN-502,2026-10-02,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00035,P01-TN-502,2026-10-02,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00035,P01-TN-502,2026-10-02,reinspeccion,Elena Girón,Pisos,1,1,0,0
+INS-00035,P01-TN-502,2026-10-02,reinspeccion,Elena Girón,Tomacorrientes,1,1,0,0
+INS-00036,P01-TN-503,2026-09-08,entrega,Paola Reyes,Pisos,6,6,0,0
+INS-00036,P01-TN-503,2026-09-08,entrega,Elena Girón,Muros y pintura,10,8,2,0
+INS-00036,P01-TN-503,2026-09-08,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00036,P01-TN-503,2026-09-08,entrega,Elena Girón,Puertas,4,4,0,1
+INS-00036,P01-TN-503,2026-09-08,entrega,Elena Girón,Grifos y sanitarios,5,5,0,0
+INS-00036,P01-TN-503,2026-09-08,entrega,Mario Cano,Iluminación,8,8,0,0
+INS-00036,P01-TN-503,2026-09-08,entrega,Elena Girón,Tomacorrientes,12,11,1,0
+INS-00036,P01-TN-503,2026-09-08,entrega,Elena Girón,Gabinetes,6,5,1,0
+INS-00036,P01-TN-503,2026-09-08,entrega,Paola Reyes,Acabados,5,3,2,0
+INS-00037,P01-TN-503,2026-10-04,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00037,P01-TN-503,2026-10-04,reinspeccion,Paola Reyes,Gabinetes,1,1,0,0
+INS-00037,P01-TN-503,2026-10-04,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00037,P01-TN-503,2026-10-04,reinspeccion,Paola Reyes,Tomacorrientes,1,1,0,0
+INS-00038,P01-TN-504,2026-09-09,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00038,P01-TN-504,2026-09-09,entrega,Paola Reyes,Muros y pintura,14,14,0,0
+INS-00038,P01-TN-504,2026-09-09,entrega,Elena Girón,Ventanas,4,4,0,1
+INS-00038,P01-TN-504,2026-09-09,entrega,Paola Reyes,Puertas,7,6,1,0
+INS-00038,P01-TN-504,2026-09-09,entrega,Mario Cano,Grifos y sanitarios,8,7,1,0
+INS-00038,P01-TN-504,2026-09-09,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00038,P01-TN-504,2026-09-09,entrega,Paola Reyes,Tomacorrientes,16,16,0,0
+INS-00038,P01-TN-504,2026-09-09,entrega,Mario Cano,Gabinetes,9,8,1,0
+INS-00038,P01-TN-504,2026-09-09,entrega,Mario Cano,Acabados,7,6,1,0
+INS-00039,P01-TN-504,2026-09-27,reinspeccion,Elena Girón,Acabados,1,1,0,0
+INS-00039,P01-TN-504,2026-09-27,reinspeccion,Elena Girón,Grifos y sanitarios,1,1,0,0
+INS-00039,P01-TN-504,2026-09-27,reinspeccion,Paola Reyes,Puertas,1,1,0,0
+INS-00040,P01-TN-601,2026-12-03,entrega,Paola Reyes,Pisos,6,6,0,0
+INS-00040,P01-TN-601,2026-12-03,entrega,Paola Reyes,Muros y pintura,10,8,2,0
+INS-00040,P01-TN-601,2026-12-03,entrega,Elena Girón,Ventanas,3,3,0,0
+INS-00040,P01-TN-601,2026-12-03,entrega,Elena Girón,Puertas,5,4,1,0
+INS-00040,P01-TN-601,2026-12-03,entrega,Mario Cano,Grifos y sanitarios,5,5,0,0
+INS-00040,P01-TN-601,2026-12-03,entrega,Elena Girón,Iluminación,8,8,0,0
+INS-00040,P01-TN-601,2026-12-03,entrega,Elena Girón,Tomacorrientes,12,11,1,0
+INS-00040,P01-TN-601,2026-12-03,entrega,Paola Reyes,Gabinetes,6,6,0,0
+INS-00040,P01-TN-601,2026-12-03,entrega,Mario Cano,Acabados,5,4,1,0
+INS-00041,P01-TN-601,2026-12-18,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00041,P01-TN-601,2026-12-18,reinspeccion,Paola Reyes,Muros y pintura,2,2,0,0
+INS-00041,P01-TN-601,2026-12-18,reinspeccion,Elena Girón,Puertas,1,1,0,0
+INS-00042,P01-TN-602,2026-12-01,entrega,Elena Girón,Pisos,12,12,0,0
+INS-00042,P01-TN-602,2026-12-01,entrega,Paola Reyes,Muros y pintura,18,14,4,0
+INS-00042,P01-TN-602,2026-12-01,entrega,Mario Cano,Ventanas,7,6,1,0
+INS-00042,P01-TN-602,2026-12-01,entrega,Elena Girón,Puertas,9,9,0,0
+INS-00042,P01-TN-602,2026-12-01,entrega,Mario Cano,Grifos y sanitarios,10,8,2,0
+INS-00042,P01-TN-602,2026-12-01,entrega,Elena Girón,Iluminación,14,14,0,0
+INS-00042,P01-TN-602,2026-12-01,entrega,Mario Cano,Tomacorrientes,20,17,3,0
+INS-00042,P01-TN-602,2026-12-01,entrega,Paola Reyes,Gabinetes,12,12,0,0
+INS-00042,P01-TN-602,2026-12-01,entrega,Mario Cano,Acabados,9,8,1,0
+INS-00043,P01-TN-602,2026-12-18,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00043,P01-TN-602,2026-12-18,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00043,P01-TN-602,2026-12-18,reinspeccion,Elena Girón,Tomacorrientes,1,1,0,0
+INS-00043,P01-TN-602,2026-12-18,reinspeccion,Mario Cano,Ventanas,1,1,0,0
+INS-00044,P01-TN-603,2026-12-04,entrega,Elena Girón,Pisos,6,6,0,0
+INS-00044,P01-TN-603,2026-12-04,entrega,Paola Reyes,Muros y pintura,10,8,2,0
+INS-00044,P01-TN-603,2026-12-04,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00044,P01-TN-603,2026-12-04,entrega,Elena Girón,Puertas,5,5,0,0
+INS-00044,P01-TN-603,2026-12-04,entrega,Paola Reyes,Grifos y sanitarios,5,5,0,0
+INS-00044,P01-TN-603,2026-12-04,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00044,P01-TN-603,2026-12-04,entrega,Paola Reyes,Tomacorrientes,12,11,1,0
+INS-00044,P01-TN-603,2026-12-04,entrega,Paola Reyes,Gabinetes,6,4,2,0
+INS-00044,P01-TN-603,2026-12-04,entrega,Elena Girón,Acabados,5,4,1,0
+INS-00045,P01-TN-603,2026-12-13,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00045,P01-TN-603,2026-12-13,reinspeccion,Paola Reyes,Gabinetes,2,2,0,0
+INS-00046,P01-TN-604,2026-11-28,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00046,P01-TN-604,2026-11-28,entrega,Mario Cano,Muros y pintura,14,14,0,0
+INS-00046,P01-TN-604,2026-11-28,entrega,Elena Girón,Ventanas,5,5,0,0
+INS-00046,P01-TN-604,2026-11-28,entrega,Elena Girón,Puertas,7,7,0,0
+INS-00046,P01-TN-604,2026-11-28,entrega,Elena Girón,Grifos y sanitarios,8,7,1,0
+INS-00046,P01-TN-604,2026-11-28,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00046,P01-TN-604,2026-11-28,entrega,Mario Cano,Tomacorrientes,16,16,0,0
+INS-00046,P01-TN-604,2026-11-28,entrega,Mario Cano,Gabinetes,9,9,0,0
+INS-00046,P01-TN-604,2026-11-28,entrega,Mario Cano,Acabados,7,7,0,0
+INS-00047,P01-TN-604,2026-12-07,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00048,P01-TN-701,2026-11-26,entrega,Elena Girón,Pisos,6,5,1,0
+INS-00048,P01-TN-701,2026-11-26,entrega,Paola Reyes,Muros y pintura,10,8,2,0
+INS-00048,P01-TN-701,2026-11-26,entrega,Paola Reyes,Ventanas,2,1,1,1
+INS-00048,P01-TN-701,2026-11-26,entrega,Paola Reyes,Puertas,5,5,0,0
+INS-00048,P01-TN-701,2026-11-26,entrega,Mario Cano,Grifos y sanitarios,5,5,0,0
+INS-00048,P01-TN-701,2026-11-26,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00048,P01-TN-701,2026-11-26,entrega,Elena Girón,Tomacorrientes,12,11,1,0
+INS-00048,P01-TN-701,2026-11-26,entrega,Paola Reyes,Gabinetes,6,6,0,0
+INS-00048,P01-TN-701,2026-11-26,entrega,Elena Girón,Acabados,5,4,1,0
+INS-00049,P01-TN-701,2026-12-05,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00049,P01-TN-701,2026-12-05,reinspeccion,Paola Reyes,Tomacorrientes,1,1,0,0
+INS-00050,P01-TN-702,2026-11-27,entrega,Paola Reyes,Pisos,12,12,0,0
+INS-00050,P01-TN-702,2026-11-27,entrega,Elena Girón,Muros y pintura,18,15,3,0
+INS-00050,P01-TN-702,2026-11-27,entrega,Paola Reyes,Ventanas,7,7,0,0
+INS-00050,P01-TN-702,2026-11-27,entrega,Paola Reyes,Puertas,9,9,0,0
+INS-00050,P01-TN-702,2026-11-27,entrega,Paola Reyes,Grifos y sanitarios,10,9,1,0
+INS-00050,P01-TN-702,2026-11-27,entrega,Elena Girón,Iluminación,14,14,0,0
+INS-00050,P01-TN-702,2026-11-27,entrega,Elena Girón,Tomacorrientes,20,19,1,0
+INS-00050,P01-TN-702,2026-11-27,entrega,Paola Reyes,Gabinetes,12,12,0,0
+INS-00050,P01-TN-702,2026-11-27,entrega,Mario Cano,Acabados,9,8,1,0
+INS-00051,P01-TN-702,2026-12-25,reinspeccion,Paola Reyes,Grifos y sanitarios,1,1,0,0
+INS-00051,P01-TN-702,2026-12-25,reinspeccion,Paola Reyes,Muros y pintura,2,2,0,0
+INS-00051,P01-TN-702,2026-12-25,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00052,P01-TN-703,2026-12-01,entrega,Mario Cano,Pisos,6,6,0,0
+INS-00052,P01-TN-703,2026-12-01,entrega,Elena Girón,Muros y pintura,10,10,0,0
+INS-00052,P01-TN-703,2026-12-01,entrega,Elena Girón,Ventanas,2,2,0,1
+INS-00052,P01-TN-703,2026-12-01,entrega,Elena Girón,Puertas,4,4,0,1
+INS-00052,P01-TN-703,2026-12-01,entrega,Paola Reyes,Grifos y sanitarios,5,5,0,0
+INS-00052,P01-TN-703,2026-12-01,entrega,Elena Girón,Iluminación,8,8,0,0
+INS-00052,P01-TN-703,2026-12-01,entrega,Paola Reyes,Tomacorrientes,12,12,0,0
+INS-00052,P01-TN-703,2026-12-01,entrega,Paola Reyes,Gabinetes,6,6,0,0
+INS-00052,P01-TN-703,2026-12-01,entrega,Elena Girón,Acabados,5,5,0,0
+INS-00053,P01-TN-704,2026-12-04,entrega,Mario Cano,Pisos,9,8,1,0
+INS-00053,P01-TN-704,2026-12-04,entrega,Paola Reyes,Muros y pintura,14,13,1,0
+INS-00053,P01-TN-704,2026-12-04,entrega,Mario Cano,Ventanas,5,5,0,0
+INS-00053,P01-TN-704,2026-12-04,entrega,Elena Girón,Puertas,7,7,0,0
+INS-00053,P01-TN-704,2026-12-04,entrega,Mario Cano,Grifos y sanitarios,8,8,0,0
+INS-00053,P01-TN-704,2026-12-04,entrega,Mario Cano,Iluminación,11,11,0,0
+INS-00053,P01-TN-704,2026-12-04,entrega,Mario Cano,Tomacorrientes,16,15,1,0
+INS-00053,P01-TN-704,2026-12-04,entrega,Mario Cano,Gabinetes,9,9,0,0
+INS-00053,P01-TN-704,2026-12-04,entrega,Mario Cano,Acabados,7,5,2,0
+INS-00054,P01-TN-704,2026-12-20,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00054,P01-TN-704,2026-12-20,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00054,P01-TN-704,2026-12-20,reinspeccion,Mario Cano,Pisos,1,1,0,0
+INS-00055,P01-TN-801,2026-12-24,entrega,Mario Cano,Pisos,6,6,0,0
+INS-00055,P01-TN-801,2026-12-24,entrega,Paola Reyes,Muros y pintura,10,8,2,0
+INS-00055,P01-TN-801,2026-12-24,entrega,Paola Reyes,Ventanas,3,3,0,0
+INS-00055,P01-TN-801,2026-12-24,entrega,Paola Reyes,Puertas,4,4,0,1
+INS-00055,P01-TN-801,2026-12-24,entrega,Paola Reyes,Grifos y sanitarios,5,4,1,0
+INS-00055,P01-TN-801,2026-12-24,entrega,Elena Girón,Iluminación,8,8,0,0
+INS-00055,P01-TN-801,2026-12-24,entrega,Paola Reyes,Tomacorrientes,12,12,0,0
+INS-00055,P01-TN-801,2026-12-24,entrega,Mario Cano,Gabinetes,6,6,0,0
+INS-00055,P01-TN-801,2026-12-24,entrega,Mario Cano,Acabados,5,5,0,0
+INS-00056,P01-TS-101,2026-08-22,entrega,Paola Reyes,Pisos,6,6,0,0
+INS-00056,P01-TS-101,2026-08-22,entrega,Elena Girón,Muros y pintura,10,8,2,0
+INS-00056,P01-TS-101,2026-08-22,entrega,Elena Girón,Ventanas,3,3,0,0
+INS-00056,P01-TS-101,2026-08-22,entrega,Mario Cano,Puertas,5,5,0,0
+INS-00056,P01-TS-101,2026-08-22,entrega,Elena Girón,Grifos y sanitarios,5,4,1,0
+INS-00056,P01-TS-101,2026-08-22,entrega,Mario Cano,Iluminación,8,8,0,0
+INS-00056,P01-TS-101,2026-08-22,entrega,Paola Reyes,Tomacorrientes,12,11,1,0
+INS-00056,P01-TS-101,2026-08-22,entrega,Paola Reyes,Gabinetes,6,5,1,0
+INS-00056,P01-TS-101,2026-08-22,entrega,Paola Reyes,Acabados,5,3,2,0
+INS-00057,P01-TS-101,2026-09-18,reinspeccion,Paola Reyes,Grifos y sanitarios,1,1,0,0
+INS-00057,P01-TS-101,2026-09-18,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00058,P01-TS-102,2026-08-22,entrega,Elena Girón,Pisos,12,11,1,0
+INS-00058,P01-TS-102,2026-08-22,entrega,Elena Girón,Muros y pintura,18,17,1,0
+INS-00058,P01-TS-102,2026-08-22,entrega,Paola Reyes,Ventanas,7,6,1,0
+INS-00058,P01-TS-102,2026-08-22,entrega,Paola Reyes,Puertas,9,8,1,0
+INS-00058,P01-TS-102,2026-08-22,entrega,Mario Cano,Grifos y sanitarios,10,10,0,0
+INS-00058,P01-TS-102,2026-08-22,entrega,Elena Girón,Iluminación,14,12,2,0
+INS-00058,P01-TS-102,2026-08-22,entrega,Paola Reyes,Tomacorrientes,20,19,1,0
+INS-00058,P01-TS-102,2026-08-22,entrega,Elena Girón,Gabinetes,12,11,1,0
+INS-00058,P01-TS-102,2026-08-22,entrega,Paola Reyes,Acabados,9,8,1,0
+INS-00059,P01-TS-102,2026-08-31,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00059,P01-TS-102,2026-08-31,reinspeccion,Mario Cano,Gabinetes,1,1,0,0
+INS-00059,P01-TS-102,2026-08-31,reinspeccion,Mario Cano,Iluminación,1,1,0,0
+INS-00060,P01-TS-103,2026-08-24,entrega,Paola Reyes,Pisos,6,4,2,0
+INS-00060,P01-TS-103,2026-08-24,entrega,Elena Girón,Muros y pintura,10,9,1,0
+INS-00060,P01-TS-103,2026-08-24,entrega,Elena Girón,Ventanas,3,3,0,0
+INS-00060,P01-TS-103,2026-08-24,entrega,Paola Reyes,Puertas,5,4,1,0
+INS-00060,P01-TS-103,2026-08-24,entrega,Paola Reyes,Grifos y sanitarios,5,5,0,0
+INS-00060,P01-TS-103,2026-08-24,entrega,Mario Cano,Iluminación,8,7,1,0
+INS-00060,P01-TS-103,2026-08-24,entrega,Elena Girón,Tomacorrientes,12,12,0,0
+INS-00060,P01-TS-103,2026-08-24,entrega,Mario Cano,Gabinetes,6,6,0,0
+INS-00060,P01-TS-103,2026-08-24,entrega,Elena Girón,Acabados,5,5,0,0
+INS-00061,P01-TS-103,2026-09-25,reinspeccion,Elena Girón,Iluminación,1,1,0,0
+INS-00062,P01-TS-104,2026-08-25,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00062,P01-TS-104,2026-08-25,entrega,Elena Girón,Muros y pintura,14,12,2,0
+INS-00062,P01-TS-104,2026-08-25,entrega,Mario Cano,Ventanas,5,5,0,0
+INS-00062,P01-TS-104,2026-08-25,entrega,Elena Girón,Puertas,7,6,1,0
+INS-00062,P01-TS-104,2026-08-25,entrega,Elena Girón,Grifos y sanitarios,8,8,0,0
+INS-00062,P01-TS-104,2026-08-25,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00062,P01-TS-104,2026-08-25,entrega,Elena Girón,Tomacorrientes,16,15,1,0
+INS-00062,P01-TS-104,2026-08-25,entrega,Paola Reyes,Gabinetes,9,7,2,0
+INS-00062,P01-TS-104,2026-08-25,entrega,Mario Cano,Acabados,7,7,0,0
+INS-00063,P01-TS-104,2026-09-12,reinspeccion,Paola Reyes,Gabinetes,1,1,0,0
+INS-00063,P01-TS-104,2026-09-12,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00063,P01-TS-104,2026-09-12,reinspeccion,Elena Girón,Puertas,1,1,0,0
+INS-00063,P01-TS-104,2026-09-12,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00064,P01-TS-201,2026-08-27,entrega,Mario Cano,Pisos,6,6,0,0
+INS-00064,P01-TS-201,2026-08-27,entrega,Mario Cano,Muros y pintura,10,8,2,0
+INS-00064,P01-TS-201,2026-08-27,entrega,Paola Reyes,Ventanas,3,3,0,0
+INS-00064,P01-TS-201,2026-08-27,entrega,Paola Reyes,Puertas,5,5,0,0
+INS-00064,P01-TS-201,2026-08-27,entrega,Elena Girón,Grifos y sanitarios,5,4,1,0
+INS-00064,P01-TS-201,2026-08-27,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00064,P01-TS-201,2026-08-27,entrega,Elena Girón,Tomacorrientes,12,11,1,0
+INS-00064,P01-TS-201,2026-08-27,entrega,Elena Girón,Gabinetes,6,5,1,0
+INS-00064,P01-TS-201,2026-08-27,entrega,Elena Girón,Acabados,5,4,1,0
+INS-00065,P01-TS-201,2026-09-05,reinspeccion,Paola Reyes,Grifos y sanitarios,1,1,0,0
+INS-00065,P01-TS-201,2026-09-05,reinspeccion,Mario Cano,Muros y pintura,2,2,0,0
+INS-00065,P01-TS-201,2026-09-05,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00066,P01-TS-202,2026-08-20,entrega,Elena Girón,Pisos,12,9,3,0
+INS-00066,P01-TS-202,2026-08-20,entrega,Elena Girón,Muros y pintura,18,14,4,0
+INS-00066,P01-TS-202,2026-08-20,entrega,Mario Cano,Ventanas,7,7,0,0
+INS-00066,P01-TS-202,2026-08-20,entrega,Paola Reyes,Puertas,9,9,0,0
+INS-00066,P01-TS-202,2026-08-20,entrega,Mario Cano,Grifos y sanitarios,10,8,2,0
+INS-00066,P01-TS-202,2026-08-20,entrega,Elena Girón,Iluminación,14,13,1,0
+INS-00066,P01-TS-202,2026-08-20,entrega,Elena Girón,Tomacorrientes,20,18,2,0
+INS-00066,P01-TS-202,2026-08-20,entrega,Elena Girón,Gabinetes,12,11,1,0
+INS-00066,P01-TS-202,2026-08-20,entrega,Elena Girón,Acabados,9,8,1,0
+INS-00067,P01-TS-202,2026-09-14,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00067,P01-TS-202,2026-09-14,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00067,P01-TS-202,2026-09-14,reinspeccion,Elena Girón,Muros y pintura,3,3,0,0
+INS-00067,P01-TS-202,2026-09-14,reinspeccion,Paola Reyes,Pisos,2,2,0,0
+INS-00067,P01-TS-202,2026-09-14,reinspeccion,Paola Reyes,Tomacorrientes,2,2,0,0
+INS-00068,P01-TS-203,2026-08-16,entrega,Paola Reyes,Pisos,6,4,2,0
+INS-00068,P01-TS-203,2026-08-16,entrega,Mario Cano,Muros y pintura,10,10,0,0
+INS-00068,P01-TS-203,2026-08-16,entrega,Mario Cano,Ventanas,2,2,0,1
+INS-00068,P01-TS-203,2026-08-16,entrega,Paola Reyes,Puertas,5,5,0,0
+INS-00068,P01-TS-203,2026-08-16,entrega,Elena Girón,Grifos y sanitarios,5,4,1,0
+INS-00068,P01-TS-203,2026-08-16,entrega,Elena Girón,Iluminación,8,8,0,0
+INS-00068,P01-TS-203,2026-08-16,entrega,Paola Reyes,Tomacorrientes,12,12,0,0
+INS-00068,P01-TS-203,2026-08-16,entrega,Paola Reyes,Gabinetes,6,3,3,0
+INS-00068,P01-TS-203,2026-08-16,entrega,Paola Reyes,Acabados,5,3,2,0
+INS-00069,P01-TS-203,2026-09-11,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00069,P01-TS-203,2026-09-11,reinspeccion,Elena Girón,Gabinetes,3,3,0,0
+INS-00069,P01-TS-203,2026-09-11,reinspeccion,Paola Reyes,Grifos y sanitarios,1,1,0,0
+INS-00069,P01-TS-203,2026-09-11,reinspeccion,Elena Girón,Pisos,2,2,0,0
+INS-00070,P01-TS-204,2026-08-18,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00070,P01-TS-204,2026-08-18,entrega,Elena Girón,Muros y pintura,14,12,2,0
+INS-00070,P01-TS-204,2026-08-18,entrega,Paola Reyes,Ventanas,5,4,1,0
+INS-00070,P01-TS-204,2026-08-18,entrega,Mario Cano,Puertas,6,5,1,1
+INS-00070,P01-TS-204,2026-08-18,entrega,Paola Reyes,Grifos y sanitarios,8,8,0,0
+INS-00070,P01-TS-204,2026-08-18,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00070,P01-TS-204,2026-08-18,entrega,Paola Reyes,Tomacorrientes,16,14,2,0
+INS-00070,P01-TS-204,2026-08-18,entrega,Mario Cano,Gabinetes,9,9,0,0
+INS-00070,P01-TS-204,2026-08-18,entrega,Mario Cano,Acabados,7,4,3,0
+INS-00071,P01-TS-204,2026-09-01,reinspeccion,Paola Reyes,Acabados,2,2,0,0
+INS-00071,P01-TS-204,2026-09-01,reinspeccion,Mario Cano,Puertas,1,1,0,0
+INS-00071,P01-TS-204,2026-09-01,reinspeccion,Mario Cano,Tomacorrientes,2,2,0,0
+INS-00072,P01-TS-301,2026-11-19,entrega,Elena Girón,Pisos,6,6,0,0
+INS-00072,P01-TS-301,2026-11-19,entrega,Elena Girón,Muros y pintura,10,6,4,0
+INS-00072,P01-TS-301,2026-11-19,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00072,P01-TS-301,2026-11-19,entrega,Mario Cano,Puertas,4,4,0,1
+INS-00072,P01-TS-301,2026-11-19,entrega,Mario Cano,Grifos y sanitarios,5,4,1,0
+INS-00072,P01-TS-301,2026-11-19,entrega,Elena Girón,Iluminación,8,8,0,0
+INS-00072,P01-TS-301,2026-11-19,entrega,Mario Cano,Tomacorrientes,12,12,0,0
+INS-00072,P01-TS-301,2026-11-19,entrega,Paola Reyes,Gabinetes,6,5,1,0
+INS-00072,P01-TS-301,2026-11-19,entrega,Mario Cano,Acabados,5,5,0,0
+INS-00073,P01-TS-301,2026-12-04,reinspeccion,Paola Reyes,Gabinetes,1,1,0,0
+INS-00073,P01-TS-301,2026-12-04,reinspeccion,Paola Reyes,Muros y pintura,2,2,0,0
+INS-00074,P01-TS-302,2026-11-17,entrega,Elena Girón,Pisos,12,10,2,0
+INS-00074,P01-TS-302,2026-11-17,entrega,Elena Girón,Muros y pintura,18,15,3,0
+INS-00074,P01-TS-302,2026-11-17,entrega,Paola Reyes,Ventanas,7,7,0,0
+INS-00074,P01-TS-302,2026-11-17,entrega,Paola Reyes,Puertas,9,8,1,0
+INS-00074,P01-TS-302,2026-11-17,entrega,Mario Cano,Grifos y sanitarios,10,10,0,0
+INS-00074,P01-TS-302,2026-11-17,entrega,Mario Cano,Iluminación,14,13,1,0
+INS-00074,P01-TS-302,2026-11-17,entrega,Paola Reyes,Tomacorrientes,20,19,1,0
+INS-00074,P01-TS-302,2026-11-17,entrega,Paola Reyes,Gabinetes,12,12,0,0
+INS-00074,P01-TS-302,2026-11-17,entrega,Elena Girón,Acabados,9,9,0,0
+INS-00075,P01-TS-302,2026-12-05,reinspeccion,Elena Girón,Iluminación,1,1,0,0
+INS-00075,P01-TS-302,2026-12-05,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00075,P01-TS-302,2026-12-05,reinspeccion,Mario Cano,Pisos,2,2,0,0
+INS-00075,P01-TS-302,2026-12-05,reinspeccion,Paola Reyes,Puertas,1,1,0,0
+INS-00075,P01-TS-302,2026-12-05,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00076,P01-TS-303,2026-11-13,entrega,Elena Girón,Pisos,6,5,1,0
+INS-00076,P01-TS-303,2026-11-13,entrega,Paola Reyes,Muros y pintura,10,6,4,0
+INS-00076,P01-TS-303,2026-11-13,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00076,P01-TS-303,2026-11-13,entrega,Mario Cano,Puertas,5,5,0,0
+INS-00076,P01-TS-303,2026-11-13,entrega,Paola Reyes,Grifos y sanitarios,5,5,0,0
+INS-00076,P01-TS-303,2026-11-13,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00076,P01-TS-303,2026-11-13,entrega,Elena Girón,Tomacorrientes,12,10,2,0
+INS-00076,P01-TS-303,2026-11-13,entrega,Mario Cano,Gabinetes,6,4,2,0
+INS-00076,P01-TS-303,2026-11-13,entrega,Mario Cano,Acabados,5,5,0,0
+INS-00077,P01-TS-303,2026-12-01,reinspeccion,Paola Reyes,Gabinetes,2,2,0,0
+INS-00077,P01-TS-303,2026-12-01,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00078,P01-TS-304,2026-11-13,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00078,P01-TS-304,2026-11-13,entrega,Paola Reyes,Muros y pintura,14,12,2,0
+INS-00078,P01-TS-304,2026-11-13,entrega,Paola Reyes,Ventanas,5,3,2,0
+INS-00078,P01-TS-304,2026-11-13,entrega,Elena Girón,Puertas,7,7,0,0
+INS-00078,P01-TS-304,2026-11-13,entrega,Elena Girón,Grifos y sanitarios,8,7,1,0
+INS-00078,P01-TS-304,2026-11-13,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00078,P01-TS-304,2026-11-13,entrega,Elena Girón,Tomacorrientes,16,14,2,0
+INS-00078,P01-TS-304,2026-11-13,entrega,Elena Girón,Gabinetes,9,9,0,0
+INS-00078,P01-TS-304,2026-11-13,entrega,Paola Reyes,Acabados,7,4,3,0
+INS-00079,P01-TS-304,2026-12-12,reinspeccion,Paola Reyes,Grifos y sanitarios,1,1,0,0
+INS-00079,P01-TS-304,2026-12-12,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00079,P01-TS-304,2026-12-12,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00079,P01-TS-304,2026-12-12,reinspeccion,Elena Girón,Ventanas,1,1,0,0
+INS-00080,P01-TS-401,2026-11-09,entrega,Mario Cano,Pisos,6,6,0,0
+INS-00080,P01-TS-401,2026-11-09,entrega,Elena Girón,Muros y pintura,10,9,1,0
+INS-00080,P01-TS-401,2026-11-09,entrega,Elena Girón,Ventanas,3,2,1,0
+INS-00080,P01-TS-401,2026-11-09,entrega,Paola Reyes,Puertas,5,5,0,0
+INS-00080,P01-TS-401,2026-11-09,entrega,Mario Cano,Grifos y sanitarios,5,5,0,0
+INS-00080,P01-TS-401,2026-11-09,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00080,P01-TS-401,2026-11-09,entrega,Elena Girón,Tomacorrientes,12,11,1,0
+INS-00080,P01-TS-401,2026-11-09,entrega,Mario Cano,Gabinetes,6,6,0,0
+INS-00080,P01-TS-401,2026-11-09,entrega,Elena Girón,Acabados,5,5,0,0
+INS-00081,P01-TS-401,2026-11-17,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00082,P01-TS-402,2026-11-12,entrega,Paola Reyes,Pisos,12,11,1,0
+INS-00082,P01-TS-402,2026-11-12,entrega,Paola Reyes,Muros y pintura,18,15,3,0
+INS-00082,P01-TS-402,2026-11-12,entrega,Paola Reyes,Ventanas,7,7,0,0
+INS-00082,P01-TS-402,2026-11-12,entrega,Elena Girón,Puertas,9,9,0,0
+INS-00082,P01-TS-402,2026-11-12,entrega,Paola Reyes,Grifos y sanitarios,10,8,2,0
+INS-00082,P01-TS-402,2026-11-12,entrega,Mario Cano,Iluminación,14,12,2,0
+INS-00082,P01-TS-402,2026-11-12,entrega,Paola Reyes,Tomacorrientes,20,18,2,0
+INS-00082,P01-TS-402,2026-11-12,entrega,Mario Cano,Gabinetes,12,12,0,0
+INS-00082,P01-TS-402,2026-11-12,entrega,Mario Cano,Acabados,9,9,0,0
+INS-00083,P01-TS-402,2026-12-09,reinspeccion,Paola Reyes,Iluminación,2,2,0,0
+INS-00083,P01-TS-402,2026-12-09,reinspeccion,Mario Cano,Muros y pintura,2,2,0,0
+INS-00084,P01-TS-403,2026-11-17,entrega,Paola Reyes,Pisos,6,4,2,0
+INS-00084,P01-TS-403,2026-11-17,entrega,Paola Reyes,Muros y pintura,10,9,1,0
+INS-00084,P01-TS-403,2026-11-17,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00084,P01-TS-403,2026-11-17,entrega,Elena Girón,Puertas,5,4,1,0
+INS-00084,P01-TS-403,2026-11-17,entrega,Paola Reyes,Grifos y sanitarios,5,5,0,0
+INS-00084,P01-TS-403,2026-11-17,entrega,Elena Girón,Iluminación,8,7,1,0
+INS-00084,P01-TS-403,2026-11-17,entrega,Mario Cano,Tomacorrientes,12,11,1,0
+INS-00084,P01-TS-403,2026-11-17,entrega,Elena Girón,Gabinetes,6,6,0,0
+INS-00084,P01-TS-403,2026-11-17,entrega,Elena Girón,Acabados,5,5,0,0
+INS-00085,P01-TS-403,2026-12-10,reinspeccion,Elena Girón,Iluminación,1,1,0,0
+INS-00085,P01-TS-403,2026-12-10,reinspeccion,Paola Reyes,Muros y pintura,1,1,0,0
+INS-00085,P01-TS-403,2026-12-10,reinspeccion,Elena Girón,Pisos,1,1,0,0
+INS-00085,P01-TS-403,2026-12-10,reinspeccion,Elena Girón,Puertas,1,1,0,0
+INS-00086,P01-TS-404,2026-11-13,entrega,Elena Girón,Pisos,9,9,0,0
+INS-00086,P01-TS-404,2026-11-13,entrega,Elena Girón,Muros y pintura,14,13,1,0
+INS-00086,P01-TS-404,2026-11-13,entrega,Elena Girón,Ventanas,5,5,0,0
+INS-00086,P01-TS-404,2026-11-13,entrega,Paola Reyes,Puertas,7,7,0,0
+INS-00086,P01-TS-404,2026-11-13,entrega,Mario Cano,Grifos y sanitarios,8,8,0,0
+INS-00086,P01-TS-404,2026-11-13,entrega,Paola Reyes,Iluminación,11,9,2,0
+INS-00086,P01-TS-404,2026-11-13,entrega,Paola Reyes,Tomacorrientes,16,14,2,0
+INS-00086,P01-TS-404,2026-11-13,entrega,Paola Reyes,Gabinetes,9,8,1,0
+INS-00086,P01-TS-404,2026-11-13,entrega,Mario Cano,Acabados,7,6,1,0
+INS-00087,P01-TS-404,2026-11-27,reinspeccion,Mario Cano,Iluminación,1,1,0,0
+INS-00087,P01-TS-404,2026-11-27,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00087,P01-TS-404,2026-11-27,reinspeccion,Paola Reyes,Tomacorrientes,2,2,0,0
+INS-00088,P02-T1-101,2026-05-06,entrega,Paola Reyes,Pisos,6,6,0,0
+INS-00088,P02-T1-101,2026-05-06,entrega,Elena Girón,Muros y pintura,10,9,1,0
+INS-00088,P02-T1-101,2026-05-06,entrega,Paola Reyes,Ventanas,3,3,0,0
+INS-00088,P02-T1-101,2026-05-06,entrega,Elena Girón,Puertas,5,4,1,0
+INS-00088,P02-T1-101,2026-05-06,entrega,Mario Cano,Grifos y sanitarios,5,4,1,0
+INS-00088,P02-T1-101,2026-05-06,entrega,Mario Cano,Iluminación,8,6,2,0
+INS-00088,P02-T1-101,2026-05-06,entrega,Elena Girón,Tomacorrientes,12,11,1,0
+INS-00088,P02-T1-101,2026-05-06,entrega,Paola Reyes,Gabinetes,6,5,1,0
+INS-00088,P02-T1-101,2026-05-06,entrega,Elena Girón,Acabados,5,5,0,0
+INS-00089,P02-T1-101,2026-05-31,reinspeccion,Elena Girón,Grifos y sanitarios,1,1,0,0
+INS-00089,P02-T1-101,2026-05-31,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00089,P02-T1-101,2026-05-31,reinspeccion,Paola Reyes,Puertas,1,1,0,0
+INS-00089,P02-T1-101,2026-05-31,reinspeccion,Elena Girón,Tomacorrientes,1,1,0,0
+INS-00090,P02-T1-102,2026-05-09,entrega,Elena Girón,Pisos,9,9,0,0
+INS-00090,P02-T1-102,2026-05-09,entrega,Mario Cano,Muros y pintura,14,10,4,0
+INS-00090,P02-T1-102,2026-05-09,entrega,Elena Girón,Ventanas,5,5,0,0
+INS-00090,P02-T1-102,2026-05-09,entrega,Elena Girón,Puertas,7,7,0,0
+INS-00090,P02-T1-102,2026-05-09,entrega,Mario Cano,Grifos y sanitarios,8,7,1,0
+INS-00090,P02-T1-102,2026-05-09,entrega,Elena Girón,Iluminación,11,9,2,0
+INS-00090,P02-T1-102,2026-05-09,entrega,Mario Cano,Tomacorrientes,16,14,2,0
+INS-00090,P02-T1-102,2026-05-09,entrega,Mario Cano,Gabinetes,9,8,1,0
+INS-00090,P02-T1-102,2026-05-09,entrega,Elena Girón,Acabados,7,6,1,0
+INS-00091,P02-T1-102,2026-05-18,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00091,P02-T1-102,2026-05-18,reinspeccion,Mario Cano,Gabinetes,1,1,0,0
+INS-00091,P02-T1-102,2026-05-18,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00091,P02-T1-102,2026-05-18,reinspeccion,Paola Reyes,Tomacorrientes,1,1,0,0
+INS-00092,P02-T1-103,2026-05-06,entrega,Mario Cano,Pisos,9,8,1,0
+INS-00092,P02-T1-103,2026-05-06,entrega,Mario Cano,Muros y pintura,14,12,2,0
+INS-00092,P02-T1-103,2026-05-06,entrega,Mario Cano,Ventanas,5,5,0,0
+INS-00092,P02-T1-103,2026-05-06,entrega,Mario Cano,Puertas,7,7,0,0
+INS-00092,P02-T1-103,2026-05-06,entrega,Paola Reyes,Grifos y sanitarios,8,6,2,0
+INS-00092,P02-T1-103,2026-05-06,entrega,Mario Cano,Iluminación,11,10,1,0
+INS-00092,P02-T1-103,2026-05-06,entrega,Elena Girón,Tomacorrientes,16,16,0,0
+INS-00092,P02-T1-103,2026-05-06,entrega,Paola Reyes,Gabinetes,9,9,0,0
+INS-00092,P02-T1-103,2026-05-06,entrega,Paola Reyes,Acabados,7,6,1,0
+INS-00093,P02-T1-103,2026-05-21,reinspeccion,Elena Girón,Grifos y sanitarios,1,1,0,0
+INS-00093,P02-T1-103,2026-05-21,reinspeccion,Paola Reyes,Iluminación,1,1,0,0
+INS-00093,P02-T1-103,2026-05-21,reinspeccion,Elena Girón,Muros y pintura,2,2,0,0
+INS-00093,P02-T1-103,2026-05-21,reinspeccion,Paola Reyes,Pisos,1,1,0,0
+INS-00094,P02-T1-104,2026-05-05,entrega,Elena Girón,Pisos,12,11,1,0
+INS-00094,P02-T1-104,2026-05-05,entrega,Elena Girón,Muros y pintura,18,16,2,0
+INS-00094,P02-T1-104,2026-05-05,entrega,Paola Reyes,Ventanas,7,7,0,0
+INS-00094,P02-T1-104,2026-05-05,entrega,Elena Girón,Puertas,9,8,1,0
+INS-00094,P02-T1-104,2026-05-05,entrega,Paola Reyes,Grifos y sanitarios,10,9,1,0
+INS-00094,P02-T1-104,2026-05-05,entrega,Mario Cano,Iluminación,14,14,0,0
+INS-00094,P02-T1-104,2026-05-05,entrega,Paola Reyes,Tomacorrientes,20,18,2,0
+INS-00094,P02-T1-104,2026-05-05,entrega,Paola Reyes,Gabinetes,12,12,0,0
+INS-00094,P02-T1-104,2026-05-05,entrega,Mario Cano,Acabados,9,8,1,0
+INS-00095,P02-T1-104,2026-05-25,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00095,P02-T1-104,2026-05-25,reinspeccion,Elena Girón,Grifos y sanitarios,1,1,0,0
+INS-00095,P02-T1-104,2026-05-25,reinspeccion,Mario Cano,Pisos,1,1,0,0
+INS-00095,P02-T1-104,2026-05-25,reinspeccion,Elena Girón,Tomacorrientes,1,1,0,0
+INS-00096,P02-T1-201,2026-05-03,entrega,Elena Girón,Pisos,6,6,0,0
+INS-00096,P02-T1-201,2026-05-03,entrega,Elena Girón,Muros y pintura,10,8,2,0
+INS-00096,P02-T1-201,2026-05-03,entrega,Paola Reyes,Ventanas,3,3,0,0
+INS-00096,P02-T1-201,2026-05-03,entrega,Mario Cano,Puertas,5,5,0,0
+INS-00096,P02-T1-201,2026-05-03,entrega,Paola Reyes,Grifos y sanitarios,5,4,1,0
+INS-00096,P02-T1-201,2026-05-03,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00096,P02-T1-201,2026-05-03,entrega,Paola Reyes,Tomacorrientes,12,12,0,0
+INS-00096,P02-T1-201,2026-05-03,entrega,Elena Girón,Gabinetes,6,6,0,0
+INS-00096,P02-T1-201,2026-05-03,entrega,Mario Cano,Acabados,5,5,0,0
+INS-00097,P02-T1-201,2026-05-10,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00098,P02-T1-202,2026-05-06,entrega,Paola Reyes,Pisos,9,9,0,0
+INS-00098,P02-T1-202,2026-05-06,entrega,Mario Cano,Muros y pintura,14,12,2,0
+INS-00098,P02-T1-202,2026-05-06,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00098,P02-T1-202,2026-05-06,entrega,Mario Cano,Puertas,7,6,1,0
+INS-00098,P02-T1-202,2026-05-06,entrega,Elena Girón,Grifos y sanitarios,8,8,0,0
+INS-00098,P02-T1-202,2026-05-06,entrega,Elena Girón,Iluminación,11,10,1,0
+INS-00098,P02-T1-202,2026-05-06,entrega,Elena Girón,Tomacorrientes,16,16,0,0
+INS-00098,P02-T1-202,2026-05-06,entrega,Mario Cano,Gabinetes,9,9,0,0
+INS-00098,P02-T1-202,2026-05-06,entrega,Paola Reyes,Acabados,7,7,0,0
+INS-00099,P02-T1-202,2026-05-30,reinspeccion,Paola Reyes,Muros y pintura,2,2,0,0
+INS-00099,P02-T1-202,2026-05-30,reinspeccion,Paola Reyes,Puertas,1,1,0,0
+INS-00100,P02-T1-203,2026-05-03,entrega,Elena Girón,Pisos,9,9,0,0
+INS-00100,P02-T1-203,2026-05-03,entrega,Paola Reyes,Muros y pintura,14,13,1,0
+INS-00100,P02-T1-203,2026-05-03,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00100,P02-T1-203,2026-05-03,entrega,Elena Girón,Puertas,7,6,1,0
+INS-00100,P02-T1-203,2026-05-03,entrega,Elena Girón,Grifos y sanitarios,8,8,0,0
+INS-00100,P02-T1-203,2026-05-03,entrega,Paola Reyes,Iluminación,11,10,1,0
+INS-00100,P02-T1-203,2026-05-03,entrega,Paola Reyes,Tomacorrientes,16,14,2,0
+INS-00100,P02-T1-203,2026-05-03,entrega,Paola Reyes,Gabinetes,9,8,1,0
+INS-00100,P02-T1-203,2026-05-03,entrega,Elena Girón,Acabados,7,7,0,0
+INS-00101,P02-T1-203,2026-05-20,reinspeccion,Paola Reyes,Iluminación,1,1,0,0
+INS-00101,P02-T1-203,2026-05-20,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00102,P02-T1-204,2026-05-02,entrega,Mario Cano,Pisos,12,12,0,0
+INS-00102,P02-T1-204,2026-05-02,entrega,Paola Reyes,Muros y pintura,18,18,0,0
+INS-00102,P02-T1-204,2026-05-02,entrega,Elena Girón,Ventanas,7,6,1,0
+INS-00102,P02-T1-204,2026-05-02,entrega,Paola Reyes,Puertas,8,8,0,1
+INS-00102,P02-T1-204,2026-05-02,entrega,Mario Cano,Grifos y sanitarios,10,9,1,0
+INS-00102,P02-T1-204,2026-05-02,entrega,Mario Cano,Iluminación,14,14,0,0
+INS-00102,P02-T1-204,2026-05-02,entrega,Mario Cano,Tomacorrientes,20,20,0,0
+INS-00102,P02-T1-204,2026-05-02,entrega,Paola Reyes,Gabinetes,12,11,1,0
+INS-00102,P02-T1-204,2026-05-02,entrega,Paola Reyes,Acabados,9,8,1,0
+INS-00103,P02-T1-204,2026-05-19,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00103,P02-T1-204,2026-05-19,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00103,P02-T1-204,2026-05-19,reinspeccion,Elena Girón,Ventanas,1,1,0,0
+INS-00104,P02-T1-301,2026-05-03,entrega,Elena Girón,Pisos,6,6,0,0
+INS-00104,P02-T1-301,2026-05-03,entrega,Mario Cano,Muros y pintura,10,10,0,0
+INS-00104,P02-T1-301,2026-05-03,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00104,P02-T1-301,2026-05-03,entrega,Paola Reyes,Puertas,5,5,0,0
+INS-00104,P02-T1-301,2026-05-03,entrega,Elena Girón,Grifos y sanitarios,5,5,0,0
+INS-00104,P02-T1-301,2026-05-03,entrega,Mario Cano,Iluminación,8,7,1,0
+INS-00104,P02-T1-301,2026-05-03,entrega,Elena Girón,Tomacorrientes,12,11,1,0
+INS-00104,P02-T1-301,2026-05-03,entrega,Mario Cano,Gabinetes,6,5,1,0
+INS-00104,P02-T1-301,2026-05-03,entrega,Paola Reyes,Acabados,5,5,0,0
+INS-00105,P02-T1-301,2026-05-21,reinspeccion,Elena Girón,Gabinetes,1,1,0,0
+INS-00105,P02-T1-301,2026-05-21,reinspeccion,Elena Girón,Iluminación,1,1,0,0
+INS-00106,P02-T1-302,2026-05-09,entrega,Elena Girón,Pisos,9,9,0,0
+INS-00106,P02-T1-302,2026-05-09,entrega,Elena Girón,Muros y pintura,14,14,0,0
+INS-00106,P02-T1-302,2026-05-09,entrega,Mario Cano,Ventanas,4,4,0,1
+INS-00106,P02-T1-302,2026-05-09,entrega,Paola Reyes,Puertas,7,7,0,0
+INS-00106,P02-T1-302,2026-05-09,entrega,Mario Cano,Grifos y sanitarios,8,8,0,0
+INS-00106,P02-T1-302,2026-05-09,entrega,Elena Girón,Iluminación,11,11,0,0
+INS-00106,P02-T1-302,2026-05-09,entrega,Elena Girón,Tomacorrientes,16,15,1,0
+INS-00106,P02-T1-302,2026-05-09,entrega,Elena Girón,Gabinetes,9,9,0,0
+INS-00106,P02-T1-302,2026-05-09,entrega,Elena Girón,Acabados,7,7,0,0
+INS-00107,P02-T1-302,2026-05-16,reinspeccion,Elena Girón,Tomacorrientes,1,1,0,0
+INS-00108,P02-T1-303,2026-05-05,entrega,Elena Girón,Pisos,9,9,0,0
+INS-00108,P02-T1-303,2026-05-05,entrega,Elena Girón,Muros y pintura,14,9,5,0
+INS-00108,P02-T1-303,2026-05-05,entrega,Elena Girón,Ventanas,5,5,0,0
+INS-00108,P02-T1-303,2026-05-05,entrega,Elena Girón,Puertas,7,7,0,0
+INS-00108,P02-T1-303,2026-05-05,entrega,Paola Reyes,Grifos y sanitarios,8,7,1,0
+INS-00108,P02-T1-303,2026-05-05,entrega,Elena Girón,Iluminación,11,11,0,0
+INS-00108,P02-T1-303,2026-05-05,entrega,Paola Reyes,Tomacorrientes,16,16,0,0
+INS-00108,P02-T1-303,2026-05-05,entrega,Paola Reyes,Gabinetes,9,7,2,0
+INS-00108,P02-T1-303,2026-05-05,entrega,Paola Reyes,Acabados,7,7,0,0
+INS-00109,P02-T1-303,2026-05-26,reinspeccion,Mario Cano,Gabinetes,1,1,0,0
+INS-00109,P02-T1-303,2026-05-26,reinspeccion,Mario Cano,Muros y pintura,2,2,0,0
+INS-00110,P02-T1-304,2026-05-06,entrega,Elena Girón,Pisos,12,12,0,0
+INS-00110,P02-T1-304,2026-05-06,entrega,Elena Girón,Muros y pintura,18,16,2,0
+INS-00110,P02-T1-304,2026-05-06,entrega,Mario Cano,Ventanas,7,7,0,0
+INS-00110,P02-T1-304,2026-05-06,entrega,Mario Cano,Puertas,9,9,0,0
+INS-00110,P02-T1-304,2026-05-06,entrega,Paola Reyes,Grifos y sanitarios,10,10,0,0
+INS-00110,P02-T1-304,2026-05-06,entrega,Elena Girón,Iluminación,14,13,1,0
+INS-00110,P02-T1-304,2026-05-06,entrega,Paola Reyes,Tomacorrientes,20,20,0,0
+INS-00110,P02-T1-304,2026-05-06,entrega,Elena Girón,Gabinetes,12,12,0,0
+INS-00110,P02-T1-304,2026-05-06,entrega,Paola Reyes,Acabados,9,8,1,0
+INS-00111,P02-T1-304,2026-05-16,reinspeccion,Elena Girón,Muros y pintura,2,2,0,0
+INS-00112,P02-T1-401,2026-10-07,entrega,Paola Reyes,Pisos,6,6,0,0
+INS-00112,P02-T1-401,2026-10-07,entrega,Elena Girón,Muros y pintura,10,9,1,0
+INS-00112,P02-T1-401,2026-10-07,entrega,Elena Girón,Ventanas,3,3,0,0
+INS-00112,P02-T1-401,2026-10-07,entrega,Paola Reyes,Puertas,5,5,0,0
+INS-00112,P02-T1-401,2026-10-07,entrega,Mario Cano,Grifos y sanitarios,5,5,0,0
+INS-00112,P02-T1-401,2026-10-07,entrega,Paola Reyes,Iluminación,8,7,1,0
+INS-00112,P02-T1-401,2026-10-07,entrega,Mario Cano,Tomacorrientes,12,11,1,0
+INS-00112,P02-T1-401,2026-10-07,entrega,Paola Reyes,Gabinetes,6,5,1,0
+INS-00112,P02-T1-401,2026-10-07,entrega,Mario Cano,Acabados,5,4,1,0
+INS-00113,P02-T1-401,2026-10-25,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00113,P02-T1-401,2026-10-25,reinspeccion,Mario Cano,Gabinetes,1,1,0,0
+INS-00113,P02-T1-401,2026-10-25,reinspeccion,Paola Reyes,Iluminación,1,1,0,0
+INS-00114,P02-T1-402,2026-10-11,entrega,Paola Reyes,Pisos,9,8,1,0
+INS-00114,P02-T1-402,2026-10-11,entrega,Elena Girón,Muros y pintura,14,13,1,0
+INS-00114,P02-T1-402,2026-10-11,entrega,Elena Girón,Ventanas,5,5,0,0
+INS-00114,P02-T1-402,2026-10-11,entrega,Paola Reyes,Puertas,7,6,1,0
+INS-00114,P02-T1-402,2026-10-11,entrega,Mario Cano,Grifos y sanitarios,8,6,2,0
+INS-00114,P02-T1-402,2026-10-11,entrega,Elena Girón,Iluminación,11,10,1,0
+INS-00114,P02-T1-402,2026-10-11,entrega,Paola Reyes,Tomacorrientes,16,15,1,0
+INS-00114,P02-T1-402,2026-10-11,entrega,Elena Girón,Gabinetes,9,8,1,0
+INS-00114,P02-T1-402,2026-10-11,entrega,Mario Cano,Acabados,7,5,2,0
+INS-00115,P02-T1-402,2026-11-10,reinspeccion,Mario Cano,Acabados,2,2,0,0
+INS-00115,P02-T1-402,2026-11-10,reinspeccion,Elena Girón,Grifos y sanitarios,1,1,0,0
+INS-00115,P02-T1-402,2026-11-10,reinspeccion,Mario Cano,Iluminación,1,1,0,0
+INS-00115,P02-T1-402,2026-11-10,reinspeccion,Paola Reyes,Puertas,1,1,0,0
+INS-00115,P02-T1-402,2026-11-10,reinspeccion,Elena Girón,Tomacorrientes,1,1,0,0
+INS-00116,P02-T1-403,2026-10-03,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00116,P02-T1-403,2026-10-03,entrega,Mario Cano,Muros y pintura,14,14,0,0
+INS-00116,P02-T1-403,2026-10-03,entrega,Mario Cano,Ventanas,5,5,0,0
+INS-00116,P02-T1-403,2026-10-03,entrega,Mario Cano,Puertas,7,6,1,0
+INS-00116,P02-T1-403,2026-10-03,entrega,Elena Girón,Grifos y sanitarios,8,7,1,0
+INS-00116,P02-T1-403,2026-10-03,entrega,Elena Girón,Iluminación,11,11,0,0
+INS-00116,P02-T1-403,2026-10-03,entrega,Mario Cano,Tomacorrientes,16,14,2,0
+INS-00116,P02-T1-403,2026-10-03,entrega,Mario Cano,Gabinetes,9,8,1,0
+INS-00116,P02-T1-403,2026-10-03,entrega,Paola Reyes,Acabados,7,7,0,0
+INS-00117,P02-T1-403,2026-10-17,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00117,P02-T1-403,2026-10-17,reinspeccion,Paola Reyes,Tomacorrientes,2,2,0,0
+INS-00118,P02-T1-404,2026-10-01,entrega,Paola Reyes,Pisos,12,12,0,0
+INS-00118,P02-T1-404,2026-10-01,entrega,Mario Cano,Muros y pintura,18,18,0,0
+INS-00118,P02-T1-404,2026-10-01,entrega,Paola Reyes,Ventanas,6,6,0,1
+INS-00118,P02-T1-404,2026-10-01,entrega,Elena Girón,Puertas,9,9,0,0
+INS-00118,P02-T1-404,2026-10-01,entrega,Paola Reyes,Grifos y sanitarios,10,9,1,0
+INS-00118,P02-T1-404,2026-10-01,entrega,Mario Cano,Iluminación,14,14,0,0
+INS-00118,P02-T1-404,2026-10-01,entrega,Elena Girón,Tomacorrientes,20,19,1,0
+INS-00118,P02-T1-404,2026-10-01,entrega,Mario Cano,Gabinetes,12,11,1,0
+INS-00118,P02-T1-404,2026-10-01,entrega,Mario Cano,Acabados,9,9,0,0
+INS-00119,P02-T1-404,2026-10-14,reinspeccion,Paola Reyes,Tomacorrientes,1,1,0,0
+INS-00120,P02-T1-501,2026-10-13,entrega,Elena Girón,Pisos,6,4,2,0
+INS-00120,P02-T1-501,2026-10-13,entrega,Mario Cano,Muros y pintura,10,9,1,0
+INS-00120,P02-T1-501,2026-10-13,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00120,P02-T1-501,2026-10-13,entrega,Mario Cano,Puertas,5,5,0,0
+INS-00120,P02-T1-501,2026-10-13,entrega,Elena Girón,Grifos y sanitarios,5,5,0,0
+INS-00120,P02-T1-501,2026-10-13,entrega,Mario Cano,Iluminación,8,8,0,0
+INS-00120,P02-T1-501,2026-10-13,entrega,Mario Cano,Tomacorrientes,12,12,0,0
+INS-00120,P02-T1-501,2026-10-13,entrega,Mario Cano,Gabinetes,6,6,0,0
+INS-00120,P02-T1-501,2026-10-13,entrega,Paola Reyes,Acabados,5,5,0,0
+INS-00121,P02-T1-501,2026-11-09,reinspeccion,Paola Reyes,Pisos,1,1,0,0
+INS-00122,P02-T1-502,2026-10-03,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00122,P02-T1-502,2026-10-03,entrega,Elena Girón,Muros y pintura,14,12,2,0
+INS-00122,P02-T1-502,2026-10-03,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00122,P02-T1-502,2026-10-03,entrega,Mario Cano,Puertas,6,5,1,1
+INS-00122,P02-T1-502,2026-10-03,entrega,Elena Girón,Grifos y sanitarios,8,7,1,0
+INS-00122,P02-T1-502,2026-10-03,entrega,Mario Cano,Iluminación,11,11,0,0
+INS-00122,P02-T1-502,2026-10-03,entrega,Paola Reyes,Tomacorrientes,16,14,2,0
+INS-00122,P02-T1-502,2026-10-03,entrega,Mario Cano,Gabinetes,9,8,1,0
+INS-00122,P02-T1-502,2026-10-03,entrega,Mario Cano,Acabados,7,6,1,0
+INS-00123,P02-T1-502,2026-10-30,reinspeccion,Mario Cano,Gabinetes,1,1,0,0
+INS-00123,P02-T1-502,2026-10-30,reinspeccion,Paola Reyes,Grifos y sanitarios,1,1,0,0
+INS-00123,P02-T1-502,2026-10-30,reinspeccion,Mario Cano,Muros y pintura,2,2,0,0
+INS-00123,P02-T1-502,2026-10-30,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00124,P02-T1-503,2026-10-10,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00124,P02-T1-503,2026-10-10,entrega,Mario Cano,Muros y pintura,14,12,2,0
+INS-00124,P02-T1-503,2026-10-10,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00124,P02-T1-503,2026-10-10,entrega,Paola Reyes,Puertas,7,7,0,0
+INS-00124,P02-T1-503,2026-10-10,entrega,Paola Reyes,Grifos y sanitarios,8,8,0,0
+INS-00124,P02-T1-503,2026-10-10,entrega,Mario Cano,Iluminación,11,11,0,0
+INS-00124,P02-T1-503,2026-10-10,entrega,Paola Reyes,Tomacorrientes,16,15,1,0
+INS-00124,P02-T1-503,2026-10-10,entrega,Paola Reyes,Gabinetes,9,8,1,0
+INS-00124,P02-T1-503,2026-10-10,entrega,Paola Reyes,Acabados,7,6,1,0
+INS-00125,P02-T1-504,2026-10-05,entrega,Paola Reyes,Pisos,12,12,0,0
+INS-00125,P02-T1-504,2026-10-05,entrega,Elena Girón,Muros y pintura,18,18,0,0
+INS-00125,P02-T1-504,2026-10-05,entrega,Paola Reyes,Ventanas,7,7,0,0
+INS-00125,P02-T1-504,2026-10-05,entrega,Elena Girón,Puertas,8,7,1,1
+INS-00125,P02-T1-504,2026-10-05,entrega,Paola Reyes,Grifos y sanitarios,10,10,0,0
+INS-00125,P02-T1-504,2026-10-05,entrega,Mario Cano,Iluminación,14,13,1,0
+INS-00125,P02-T1-504,2026-10-05,entrega,Paola Reyes,Tomacorrientes,20,20,0,0
+INS-00125,P02-T1-504,2026-10-05,entrega,Paola Reyes,Gabinetes,12,12,0,0
+INS-00125,P02-T1-504,2026-10-05,entrega,Mario Cano,Acabados,9,8,1,0
+INS-00126,P02-T1-504,2026-11-02,reinspeccion,Elena Girón,Acabados,1,1,0,0
+INS-00126,P02-T1-504,2026-11-02,reinspeccion,Elena Girón,Puertas,1,1,0,0
+INS-00127,P02-T1-601,2026-10-03,entrega,Paola Reyes,Pisos,6,5,1,0
+INS-00127,P02-T1-601,2026-10-03,entrega,Mario Cano,Muros y pintura,10,9,1,0
+INS-00127,P02-T1-601,2026-10-03,entrega,Paola Reyes,Ventanas,3,3,0,0
+INS-00127,P02-T1-601,2026-10-03,entrega,Elena Girón,Puertas,5,4,1,0
+INS-00127,P02-T1-601,2026-10-03,entrega,Mario Cano,Grifos y sanitarios,5,5,0,0
+INS-00127,P02-T1-601,2026-10-03,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00127,P02-T1-601,2026-10-03,entrega,Paola Reyes,Tomacorrientes,12,12,0,0
+INS-00127,P02-T1-601,2026-10-03,entrega,Paola Reyes,Gabinetes,6,5,1,0
+INS-00127,P02-T1-601,2026-10-03,entrega,Elena Girón,Acabados,5,5,0,0
+INS-00128,P02-T1-601,2026-10-21,reinspeccion,Elena Girón,Pisos,1,1,0,0
+INS-00128,P02-T1-601,2026-10-21,reinspeccion,Paola Reyes,Puertas,1,1,0,0
+INS-00129,P02-T1-602,2026-10-08,entrega,Mario Cano,Pisos,9,9,0,0
+INS-00129,P02-T1-602,2026-10-08,entrega,Mario Cano,Muros y pintura,14,12,2,0
+INS-00129,P02-T1-602,2026-10-08,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00129,P02-T1-602,2026-10-08,entrega,Paola Reyes,Puertas,7,7,0,0
+INS-00129,P02-T1-602,2026-10-08,entrega,Mario Cano,Grifos y sanitarios,8,7,1,0
+INS-00129,P02-T1-602,2026-10-08,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00129,P02-T1-602,2026-10-08,entrega,Elena Girón,Tomacorrientes,16,16,0,0
+INS-00129,P02-T1-602,2026-10-08,entrega,Elena Girón,Gabinetes,9,8,1,0
+INS-00129,P02-T1-602,2026-10-08,entrega,Paola Reyes,Acabados,7,5,2,0
+INS-00130,P02-T1-602,2026-10-17,reinspeccion,Paola Reyes,Acabados,2,2,0,0
+INS-00130,P02-T1-602,2026-10-17,reinspeccion,Elena Girón,Muros y pintura,2,2,0,0
+INS-00131,P02-T1-603,2026-10-12,entrega,Mario Cano,Pisos,9,7,2,0
+INS-00131,P02-T1-603,2026-10-12,entrega,Elena Girón,Muros y pintura,14,14,0,0
+INS-00131,P02-T1-603,2026-10-12,entrega,Elena Girón,Ventanas,4,4,0,1
+INS-00131,P02-T1-603,2026-10-12,entrega,Paola Reyes,Puertas,7,7,0,0
+INS-00131,P02-T1-603,2026-10-12,entrega,Elena Girón,Grifos y sanitarios,8,6,2,0
+INS-00131,P02-T1-603,2026-10-12,entrega,Mario Cano,Iluminación,11,11,0,0
+INS-00131,P02-T1-603,2026-10-12,entrega,Paola Reyes,Tomacorrientes,16,15,1,0
+INS-00131,P02-T1-603,2026-10-12,entrega,Mario Cano,Gabinetes,9,9,0,0
+INS-00131,P02-T1-603,2026-10-12,entrega,Paola Reyes,Acabados,7,7,0,0
+INS-00132,P02-T1-603,2026-10-21,reinspeccion,Mario Cano,Grifos y sanitarios,2,2,0,0
+INS-00132,P02-T1-603,2026-10-21,reinspeccion,Paola Reyes,Pisos,1,1,0,0
+INS-00133,P02-T1-604,2026-10-08,entrega,Elena Girón,Pisos,12,11,1,0
+INS-00133,P02-T1-604,2026-10-08,entrega,Elena Girón,Muros y pintura,18,14,4,0
+INS-00133,P02-T1-604,2026-10-08,entrega,Paola Reyes,Ventanas,7,6,1,0
+INS-00133,P02-T1-604,2026-10-08,entrega,Elena Girón,Puertas,9,8,1,0
+INS-00133,P02-T1-604,2026-10-08,entrega,Paola Reyes,Grifos y sanitarios,10,8,2,0
+INS-00133,P02-T1-604,2026-10-08,entrega,Paola Reyes,Iluminación,14,14,0,0
+INS-00133,P02-T1-604,2026-10-08,entrega,Mario Cano,Tomacorrientes,20,17,3,0
+INS-00133,P02-T1-604,2026-10-08,entrega,Mario Cano,Gabinetes,12,12,0,0
+INS-00133,P02-T1-604,2026-10-08,entrega,Elena Girón,Acabados,9,7,2,0
+INS-00134,P02-T1-604,2026-10-24,reinspeccion,Elena Girón,Grifos y sanitarios,1,1,0,0
+INS-00134,P02-T1-604,2026-10-24,reinspeccion,Elena Girón,Muros y pintura,2,2,0,0
+INS-00134,P02-T1-604,2026-10-24,reinspeccion,Paola Reyes,Tomacorrientes,2,2,0,0
+INS-00134,P02-T1-604,2026-10-24,reinspeccion,Paola Reyes,Ventanas,1,1,0,0
+INS-00135,P02-T2-101,2026-11-26,entrega,Mario Cano,Pisos,6,6,0,0
+INS-00135,P02-T2-101,2026-11-26,entrega,Paola Reyes,Muros y pintura,10,10,0,0
+INS-00135,P02-T2-101,2026-11-26,entrega,Elena Girón,Ventanas,3,3,0,0
+INS-00135,P02-T2-101,2026-11-26,entrega,Mario Cano,Puertas,5,5,0,0
+INS-00135,P02-T2-101,2026-11-26,entrega,Paola Reyes,Grifos y sanitarios,5,4,1,0
+INS-00135,P02-T2-101,2026-11-26,entrega,Paola Reyes,Iluminación,8,6,2,0
+INS-00135,P02-T2-101,2026-11-26,entrega,Paola Reyes,Tomacorrientes,12,11,1,0
+INS-00135,P02-T2-101,2026-11-26,entrega,Paola Reyes,Gabinetes,6,6,0,0
+INS-00135,P02-T2-101,2026-11-26,entrega,Mario Cano,Acabados,5,5,0,0
+INS-00136,P02-T2-101,2026-12-03,reinspeccion,Elena Girón,Iluminación,1,1,0,0
+INS-00137,P02-T2-102,2026-11-29,entrega,Elena Girón,Pisos,9,9,0,0
+INS-00137,P02-T2-102,2026-11-29,entrega,Paola Reyes,Muros y pintura,14,12,2,0
+INS-00137,P02-T2-102,2026-11-29,entrega,Mario Cano,Ventanas,5,5,0,0
+INS-00137,P02-T2-102,2026-11-29,entrega,Elena Girón,Puertas,7,7,0,0
+INS-00137,P02-T2-102,2026-11-29,entrega,Elena Girón,Grifos y sanitarios,8,7,1,0
+INS-00137,P02-T2-102,2026-11-29,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00137,P02-T2-102,2026-11-29,entrega,Elena Girón,Tomacorrientes,16,15,1,0
+INS-00137,P02-T2-102,2026-11-29,entrega,Paola Reyes,Gabinetes,9,7,2,0
+INS-00137,P02-T2-102,2026-11-29,entrega,Elena Girón,Acabados,7,6,1,0
+INS-00138,P02-T2-102,2026-12-27,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00138,P02-T2-102,2026-12-27,reinspeccion,Elena Girón,Gabinetes,1,1,0,0
+INS-00138,P02-T2-102,2026-12-27,reinspeccion,Paola Reyes,Muros y pintura,1,1,0,0
+INS-00139,P02-T2-103,2026-11-23,entrega,Elena Girón,Pisos,9,9,0,0
+INS-00139,P02-T2-103,2026-11-23,entrega,Mario Cano,Muros y pintura,14,13,1,0
+INS-00139,P02-T2-103,2026-11-23,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00139,P02-T2-103,2026-11-23,entrega,Elena Girón,Puertas,6,5,1,1
+INS-00139,P02-T2-103,2026-11-23,entrega,Mario Cano,Grifos y sanitarios,8,8,0,0
+INS-00139,P02-T2-103,2026-11-23,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00139,P02-T2-103,2026-11-23,entrega,Mario Cano,Tomacorrientes,16,15,1,0
+INS-00139,P02-T2-103,2026-11-23,entrega,Mario Cano,Gabinetes,9,8,1,0
+INS-00139,P02-T2-103,2026-11-23,entrega,Elena Girón,Acabados,7,6,1,0
+INS-00140,P02-T2-103,2026-12-07,reinspeccion,Elena Girón,Gabinetes,1,1,0,0
+INS-00140,P02-T2-103,2026-12-07,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00140,P02-T2-103,2026-12-07,reinspeccion,Elena Girón,Puertas,1,1,0,0
+INS-00140,P02-T2-103,2026-12-07,reinspeccion,Paola Reyes,Tomacorrientes,1,1,0,0
+INS-00141,P02-T2-104,2026-11-26,entrega,Elena Girón,Pisos,12,11,1,0
+INS-00141,P02-T2-104,2026-11-26,entrega,Paola Reyes,Muros y pintura,18,13,5,0
+INS-00141,P02-T2-104,2026-11-26,entrega,Elena Girón,Ventanas,7,7,0,0
+INS-00141,P02-T2-104,2026-11-26,entrega,Mario Cano,Puertas,9,9,0,0
+INS-00141,P02-T2-104,2026-11-26,entrega,Paola Reyes,Grifos y sanitarios,10,9,1,0
+INS-00141,P02-T2-104,2026-11-26,entrega,Elena Girón,Iluminación,14,13,1,0
+INS-00141,P02-T2-104,2026-11-26,entrega,Paola Reyes,Tomacorrientes,20,19,1,0
+INS-00141,P02-T2-104,2026-11-26,entrega,Paola Reyes,Gabinetes,12,11,1,0
+INS-00141,P02-T2-104,2026-11-26,entrega,Paola Reyes,Acabados,9,8,1,0
+INS-00142,P02-T2-104,2026-12-23,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00142,P02-T2-104,2026-12-23,reinspeccion,Paola Reyes,Gabinetes,1,1,0,0
+INS-00142,P02-T2-104,2026-12-23,reinspeccion,Mario Cano,Grifos y sanitarios,1,1,0,0
+INS-00142,P02-T2-104,2026-12-23,reinspeccion,Paola Reyes,Muros y pintura,1,1,0,0
+INS-00142,P02-T2-104,2026-12-23,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00143,P02-T2-201,2026-11-26,entrega,Mario Cano,Pisos,6,6,0,0
+INS-00143,P02-T2-201,2026-11-26,entrega,Paola Reyes,Muros y pintura,10,9,1,0
+INS-00143,P02-T2-201,2026-11-26,entrega,Elena Girón,Ventanas,3,3,0,0
+INS-00143,P02-T2-201,2026-11-26,entrega,Elena Girón,Puertas,5,5,0,0
+INS-00143,P02-T2-201,2026-11-26,entrega,Elena Girón,Grifos y sanitarios,5,5,0,0
+INS-00143,P02-T2-201,2026-11-26,entrega,Mario Cano,Iluminación,8,8,0,0
+INS-00143,P02-T2-201,2026-11-26,entrega,Elena Girón,Tomacorrientes,12,10,2,0
+INS-00143,P02-T2-201,2026-11-26,entrega,Elena Girón,Gabinetes,6,6,0,0
+INS-00143,P02-T2-201,2026-11-26,entrega,Mario Cano,Acabados,5,5,0,0
+INS-00144,P02-T2-201,2026-12-05,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00144,P02-T2-201,2026-12-05,reinspeccion,Mario Cano,Tomacorrientes,2,2,0,0
+INS-00145,P02-T2-202,2026-11-15,entrega,Mario Cano,Pisos,9,8,1,0
+INS-00145,P02-T2-202,2026-11-15,entrega,Mario Cano,Muros y pintura,14,14,0,0
+INS-00145,P02-T2-202,2026-11-15,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00145,P02-T2-202,2026-11-15,entrega,Elena Girón,Puertas,7,7,0,0
+INS-00145,P02-T2-202,2026-11-15,entrega,Elena Girón,Grifos y sanitarios,8,8,0,0
+INS-00145,P02-T2-202,2026-11-15,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00145,P02-T2-202,2026-11-15,entrega,Mario Cano,Tomacorrientes,16,14,2,0
+INS-00145,P02-T2-202,2026-11-15,entrega,Paola Reyes,Gabinetes,9,8,1,0
+INS-00145,P02-T2-202,2026-11-15,entrega,Paola Reyes,Acabados,7,7,0,0
+INS-00146,P02-T2-202,2026-11-22,reinspeccion,Paola Reyes,Pisos,1,1,0,0
+INS-00147,P02-T2-203,2026-11-24,entrega,Paola Reyes,Pisos,9,9,0,0
+INS-00147,P02-T2-203,2026-11-24,entrega,Paola Reyes,Muros y pintura,14,13,1,0
+INS-00147,P02-T2-203,2026-11-24,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00147,P02-T2-203,2026-11-24,entrega,Mario Cano,Puertas,7,7,0,0
+INS-00147,P02-T2-203,2026-11-24,entrega,Paola Reyes,Grifos y sanitarios,8,8,0,0
+INS-00147,P02-T2-203,2026-11-24,entrega,Elena Girón,Iluminación,11,11,0,0
+INS-00147,P02-T2-203,2026-11-24,entrega,Paola Reyes,Tomacorrientes,16,16,0,0
+INS-00147,P02-T2-203,2026-11-24,entrega,Mario Cano,Gabinetes,9,7,2,0
+INS-00147,P02-T2-203,2026-11-24,entrega,Paola Reyes,Acabados,7,6,1,0
+INS-00148,P02-T2-203,2026-12-01,reinspeccion,Elena Girón,Gabinetes,1,1,0,0
+INS-00149,P02-T2-204,2026-11-15,entrega,Mario Cano,Pisos,12,12,0,0
+INS-00149,P02-T2-204,2026-11-15,entrega,Mario Cano,Muros y pintura,18,18,0,0
+INS-00149,P02-T2-204,2026-11-15,entrega,Elena Girón,Ventanas,7,7,0,0
+INS-00149,P02-T2-204,2026-11-15,entrega,Mario Cano,Puertas,8,8,0,1
+INS-00149,P02-T2-204,2026-11-15,entrega,Mario Cano,Grifos y sanitarios,10,10,0,0
+INS-00149,P02-T2-204,2026-11-15,entrega,Mario Cano,Iluminación,14,14,0,0
+INS-00149,P02-T2-204,2026-11-15,entrega,Paola Reyes,Tomacorrientes,20,20,0,0
+INS-00149,P02-T2-204,2026-11-15,entrega,Paola Reyes,Gabinetes,12,11,1,0
+INS-00149,P02-T2-204,2026-11-15,entrega,Mario Cano,Acabados,9,9,0,0
+INS-00150,P02-T2-204,2026-11-23,reinspeccion,Paola Reyes,Gabinetes,1,1,0,0
+INS-00151,P02-T2-301,2026-11-15,entrega,Mario Cano,Pisos,6,6,0,0
+INS-00151,P02-T2-301,2026-11-15,entrega,Mario Cano,Muros y pintura,10,10,0,0
+INS-00151,P02-T2-301,2026-11-15,entrega,Mario Cano,Ventanas,2,2,0,1
+INS-00151,P02-T2-301,2026-11-15,entrega,Elena Girón,Puertas,5,5,0,0
+INS-00151,P02-T2-301,2026-11-15,entrega,Mario Cano,Grifos y sanitarios,5,5,0,0
+INS-00151,P02-T2-301,2026-11-15,entrega,Elena Girón,Iluminación,8,7,1,0
+INS-00151,P02-T2-301,2026-11-15,entrega,Paola Reyes,Tomacorrientes,12,11,1,0
+INS-00151,P02-T2-301,2026-11-15,entrega,Mario Cano,Gabinetes,6,6,0,0
+INS-00151,P02-T2-301,2026-11-15,entrega,Paola Reyes,Acabados,5,4,1,0
+INS-00152,P02-T2-301,2026-12-14,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00152,P02-T2-301,2026-12-14,reinspeccion,Paola Reyes,Iluminación,1,1,0,0
+INS-00152,P02-T2-301,2026-12-14,reinspeccion,Paola Reyes,Tomacorrientes,1,1,0,0
+INS-00153,P02-T2-302,2026-11-24,entrega,Mario Cano,Pisos,9,7,2,0
+INS-00153,P02-T2-302,2026-11-24,entrega,Mario Cano,Muros y pintura,14,12,2,0
+INS-00153,P02-T2-302,2026-11-24,entrega,Paola Reyes,Ventanas,4,4,0,1
+INS-00153,P02-T2-302,2026-11-24,entrega,Elena Girón,Puertas,7,7,0,0
+INS-00153,P02-T2-302,2026-11-24,entrega,Paola Reyes,Grifos y sanitarios,8,8,0,0
+INS-00153,P02-T2-302,2026-11-24,entrega,Mario Cano,Iluminación,11,11,0,0
+INS-00153,P02-T2-302,2026-11-24,entrega,Paola Reyes,Tomacorrientes,16,16,0,0
+INS-00153,P02-T2-302,2026-11-24,entrega,Mario Cano,Gabinetes,9,9,0,0
+INS-00153,P02-T2-302,2026-11-24,entrega,Paola Reyes,Acabados,7,6,1,0
+INS-00154,P02-T2-302,2026-12-24,reinspeccion,Paola Reyes,Acabados,1,1,0,0
+INS-00154,P02-T2-302,2026-12-24,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00154,P02-T2-302,2026-12-24,reinspeccion,Mario Cano,Pisos,1,1,0,0
+INS-00155,P02-T2-303,2026-11-25,entrega,Paola Reyes,Pisos,9,9,0,0
+INS-00155,P02-T2-303,2026-11-25,entrega,Mario Cano,Muros y pintura,14,12,2,0
+INS-00155,P02-T2-303,2026-11-25,entrega,Elena Girón,Ventanas,5,5,0,0
+INS-00155,P02-T2-303,2026-11-25,entrega,Paola Reyes,Puertas,7,7,0,0
+INS-00155,P02-T2-303,2026-11-25,entrega,Elena Girón,Grifos y sanitarios,8,8,0,0
+INS-00155,P02-T2-303,2026-11-25,entrega,Elena Girón,Iluminación,11,10,1,0
+INS-00155,P02-T2-303,2026-11-25,entrega,Mario Cano,Tomacorrientes,16,16,0,0
+INS-00155,P02-T2-303,2026-11-25,entrega,Elena Girón,Gabinetes,9,9,0,0
+INS-00155,P02-T2-303,2026-11-25,entrega,Paola Reyes,Acabados,7,6,1,0
+INS-00156,P02-T2-303,2026-12-10,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00157,P02-T2-304,2026-11-17,entrega,Paola Reyes,Pisos,12,12,0,0
+INS-00157,P02-T2-304,2026-11-17,entrega,Elena Girón,Muros y pintura,18,16,2,0
+INS-00157,P02-T2-304,2026-11-17,entrega,Elena Girón,Ventanas,7,7,0,0
+INS-00157,P02-T2-304,2026-11-17,entrega,Paola Reyes,Puertas,9,9,0,0
+INS-00157,P02-T2-304,2026-11-17,entrega,Elena Girón,Grifos y sanitarios,10,7,3,0
+INS-00157,P02-T2-304,2026-11-17,entrega,Elena Girón,Iluminación,14,14,0,0
+INS-00157,P02-T2-304,2026-11-17,entrega,Mario Cano,Tomacorrientes,20,18,2,0
+INS-00157,P02-T2-304,2026-11-17,entrega,Elena Girón,Gabinetes,12,11,1,0
+INS-00157,P02-T2-304,2026-11-17,entrega,Elena Girón,Acabados,9,7,2,0
+INS-00158,P02-T2-304,2026-12-04,reinspeccion,Paola Reyes,Acabados,2,2,0,0
+INS-00158,P02-T2-304,2026-12-04,reinspeccion,Mario Cano,Gabinetes,1,1,0,0
+INS-00158,P02-T2-304,2026-12-04,reinspeccion,Elena Girón,Grifos y sanitarios,1,1,0,0
+INS-00158,P02-T2-304,2026-12-04,reinspeccion,Paola Reyes,Muros y pintura,1,1,0,0
+INS-00158,P02-T2-304,2026-12-04,reinspeccion,Elena Girón,Tomacorrientes,1,1,0,0
+INS-00159,P03-TA-101,2026-12-09,entrega,Mario Cano,Pisos,9,7,2,0
+INS-00159,P03-TA-101,2026-12-09,entrega,Mario Cano,Muros y pintura,14,13,1,0
+INS-00159,P03-TA-101,2026-12-09,entrega,Paola Reyes,Ventanas,5,5,0,0
+INS-00159,P03-TA-101,2026-12-09,entrega,Paola Reyes,Puertas,7,7,0,0
+INS-00159,P03-TA-101,2026-12-09,entrega,Paola Reyes,Grifos y sanitarios,8,7,1,0
+INS-00159,P03-TA-101,2026-12-09,entrega,Paola Reyes,Iluminación,11,11,0,0
+INS-00159,P03-TA-101,2026-12-09,entrega,Elena Girón,Tomacorrientes,16,15,1,0
+INS-00159,P03-TA-101,2026-12-09,entrega,Paola Reyes,Gabinetes,9,7,2,0
+INS-00159,P03-TA-101,2026-12-09,entrega,Mario Cano,Acabados,7,7,0,0
+INS-00160,P03-TA-101,2026-12-17,reinspeccion,Mario Cano,Gabinetes,2,2,0,0
+INS-00160,P03-TA-101,2026-12-17,reinspeccion,Elena Girón,Muros y pintura,1,1,0,0
+INS-00161,P03-TA-102,2026-12-03,entrega,Elena Girón,Pisos,6,6,0,0
+INS-00161,P03-TA-102,2026-12-03,entrega,Elena Girón,Muros y pintura,10,10,0,0
+INS-00161,P03-TA-102,2026-12-03,entrega,Mario Cano,Ventanas,2,2,0,1
+INS-00161,P03-TA-102,2026-12-03,entrega,Paola Reyes,Puertas,5,5,0,0
+INS-00161,P03-TA-102,2026-12-03,entrega,Mario Cano,Grifos y sanitarios,5,5,0,0
+INS-00161,P03-TA-102,2026-12-03,entrega,Elena Girón,Iluminación,8,6,2,0
+INS-00161,P03-TA-102,2026-12-03,entrega,Elena Girón,Tomacorrientes,12,12,0,0
+INS-00161,P03-TA-102,2026-12-03,entrega,Elena Girón,Gabinetes,6,6,0,0
+INS-00161,P03-TA-102,2026-12-03,entrega,Elena Girón,Acabados,5,4,1,0
+INS-00162,P03-TA-102,2026-12-15,reinspeccion,Mario Cano,Acabados,1,1,0,0
+INS-00162,P03-TA-102,2026-12-15,reinspeccion,Paola Reyes,Iluminación,1,1,0,0
+INS-00163,P03-TA-103,2026-12-02,entrega,Mario Cano,Pisos,12,11,1,0
+INS-00163,P03-TA-103,2026-12-02,entrega,Elena Girón,Muros y pintura,18,17,1,0
+INS-00163,P03-TA-103,2026-12-02,entrega,Paola Reyes,Ventanas,7,7,0,0
+INS-00163,P03-TA-103,2026-12-02,entrega,Mario Cano,Puertas,9,9,0,0
+INS-00163,P03-TA-103,2026-12-02,entrega,Paola Reyes,Grifos y sanitarios,10,9,1,0
+INS-00163,P03-TA-103,2026-12-02,entrega,Paola Reyes,Iluminación,14,12,2,0
+INS-00163,P03-TA-103,2026-12-02,entrega,Elena Girón,Tomacorrientes,20,19,1,0
+INS-00163,P03-TA-103,2026-12-02,entrega,Elena Girón,Gabinetes,12,10,2,0
+INS-00163,P03-TA-103,2026-12-02,entrega,Paola Reyes,Acabados,9,9,0,0
+INS-00164,P03-TA-103,2026-12-12,reinspeccion,Mario Cano,Iluminación,1,1,0,0
+INS-00164,P03-TA-103,2026-12-12,reinspeccion,Mario Cano,Muros y pintura,1,1,0,0
+INS-00164,P03-TA-103,2026-12-12,reinspeccion,Mario Cano,Tomacorrientes,1,1,0,0
+INS-00165,P03-TA-104,2026-12-04,entrega,Elena Girón,Pisos,6,5,1,0
+INS-00165,P03-TA-104,2026-12-04,entrega,Mario Cano,Muros y pintura,10,7,3,0
+INS-00165,P03-TA-104,2026-12-04,entrega,Mario Cano,Ventanas,3,3,0,0
+INS-00165,P03-TA-104,2026-12-04,entrega,Mario Cano,Puertas,5,5,0,0
+INS-00165,P03-TA-104,2026-12-04,entrega,Mario Cano,Grifos y sanitarios,5,5,0,0
+INS-00165,P03-TA-104,2026-12-04,entrega,Paola Reyes,Iluminación,8,8,0,0
+INS-00165,P03-TA-104,2026-12-04,entrega,Paola Reyes,Tomacorrientes,12,12,0,0
+INS-00165,P03-TA-104,2026-12-04,entrega,Elena Girón,Gabinetes,6,6,0,0
+INS-00165,P03-TA-104,2026-12-04,entrega,Mario Cano,Acabados,5,5,0,0
+INS-00166,P03-TA-104,2026-12-19,reinspeccion,Elena Girón,Muros y pintura,3,3,0,0
+INS-00166,P03-TA-104,2026-12-19,reinspeccion,Elena Girón,Pisos,1,1,0,0

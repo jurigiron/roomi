@@ -1,0 +1,8 @@
+tower_id,project_id,code,name,levels,units_per_level
+P01-TN,P01,TN,Torre Norte,12,4
+P01-TS,P01,TS,Torre Sur,12,4
+P02-T1,P02,T1,Torre Roble,10,4
+P02-T2,P02,T2,Torre Cedro,10,4
+P03-TA,P03,TA,Torre Ámbar,9,4
+P03-TB,P03,TB,Torre Brisa,9,4
+P03-TC,P03,TC,Torre Cima,9,4

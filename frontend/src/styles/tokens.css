@@ -1,0 +1,30 @@
+/* ROOMI — paleta oficial de marca. Fuente única de color para toda la aplicación. */
+:root {
+  --roomi-sage: #748567;
+  --roomi-coffee: #70452F;
+  --roomi-forest: #203D34;
+  --roomi-ivory: #F5F1E6;
+  --roomi-sand: #DAB28D;
+  --roomi-terracotta: #BB6D52;
+
+  /* Derivados (tintes y sombras de los colores oficiales; no introducen colores nuevos) */
+  --roomi-ivory-deep: color-mix(in srgb, var(--roomi-ivory) 90%, var(--roomi-sand));
+  --roomi-paper: color-mix(in srgb, var(--roomi-ivory) 55%, white);
+  --roomi-line: color-mix(in srgb, var(--roomi-forest) 14%, var(--roomi-ivory));
+  --roomi-muted: color-mix(in srgb, var(--roomi-forest) 64%, var(--roomi-ivory));
+  --roomi-forest-deep: color-mix(in srgb, var(--roomi-forest) 82%, black);
+  --roomi-sage-soft: color-mix(in srgb, var(--roomi-sage) 22%, var(--roomi-ivory));
+  --roomi-sand-soft: color-mix(in srgb, var(--roomi-sand) 30%, var(--roomi-ivory));
+  --roomi-terracotta-soft: color-mix(in srgb, var(--roomi-terracotta) 18%, var(--roomi-ivory));
+  --roomi-terracotta-ink: color-mix(in srgb, var(--roomi-terracotta) 72%, var(--roomi-coffee));
+  --roomi-sage-ink: color-mix(in srgb, var(--roomi-sage) 70%, var(--roomi-forest));
+
+  --font-heading: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --radius-card: 1.25rem;
+}
+
+@font-face { font-family: 'Manrope'; src: url('/brand/fonts/Manrope_400Regular.ttf') format('truetype'); font-weight: 100 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url('/brand/fonts/Manrope_700Bold.ttf') format('truetype'); font-weight: 600 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'DM Sans'; src: url('/brand/fonts/DMSans_400Regular.ttf') format('truetype'); font-weight: 100 550; font-style: normal; font-display: swap; }
+@font-face { font-family: 'DM Sans'; src: url('/brand/fonts/DMSans_700Bold.ttf') format('truetype'); font-weight: 600 900; font-style: normal; font-display: swap; }

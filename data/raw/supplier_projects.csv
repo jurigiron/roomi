@@ -1,0 +1,28 @@
+supplier_id,project_id,commission_pct,offer_pct,offer_label,active
+S01,P01,7,8,8% para residentes de Alameda 15,true
+S02,P01,7,0,,true
+S03,P01,7,8,8% para residentes de Alameda 15,true
+S04,P01,4,8,8% para residentes de Alameda 15,true
+S05,P01,4,0,,true
+S06,P01,9,10,10% para residentes de Alameda 15,true
+S07,P01,5,0,,true
+S08,P01,7,12,12% para residentes de Alameda 15,true
+S09,P01,3,12,12% para residentes de Alameda 15,true
+S10,P01,8,12,12% para residentes de Alameda 15,true
+S02,P02,7,5,5% para residentes de Bosques de San Cristóbal,true
+S03,P02,7,0,,true
+S05,P02,5,0,,true
+S06,P02,8,12,12% para residentes de Bosques de San Cristóbal,true
+S07,P02,6,5,5% para residentes de Bosques de San Cristóbal,true
+S08,P02,7,12,12% para residentes de Bosques de San Cristóbal,true
+S09,P02,5,0,,true
+S10,P02,7,5,5% para residentes de Bosques de San Cristóbal,true
+S01,P03,8,0,,true
+S03,P03,8,8,8% para residentes de Parque Ceiba,true
+S04,P03,3,12,12% para residentes de Parque Ceiba,true
+S05,P03,5,10,10% para residentes de Parque Ceiba,true
+S06,P03,7,0,,true
+S07,P03,6,10,10% para residentes de Parque Ceiba,true
+S08,P03,7,0,,true
+S09,P03,4,10,10% para residentes de Parque Ceiba,true
+S10,P03,6,8,8% para residentes de Parque Ceiba,true

@@ -1,0 +1,4 @@
+unit_type_id,name,area_m2,bedrooms,bathrooms,parking_spots,kitchen_niche_w_cm,kitchen_niche_h_cm,kitchen_niche_d_cm,hood_niche_w_cm,laundry_niche_w_cm,laundry_niche_d_cm,living_wall_cm,living_window_w_cm,bedroom_w_cm,bedroom_d_cm,ceiling_cm,has_vent_duct,heater_provision,has_220v
+A,Tipo A,55,1,1,1,62,175,64,60,60,60,380,180,300,300,245,false,electrico,false
+B,Tipo B,75,2,2,1,68,180,68,60,66,65,450,240,330,340,245,true,electrico,true
+C,Tipo C,95,3,2,2,78,182,72,76,70,70,560,320,360,380,245,true,gas,true

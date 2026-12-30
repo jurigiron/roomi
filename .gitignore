@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/warehouse/
+node_modules/
+frontend/dist/
+frontend/tests/e2e/screens/
+.DS_Store
+*.log
+.env
+.env.*
+.vercel

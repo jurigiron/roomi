@@ -1,0 +1,13 @@
+groupbuy_id,project_id,product_id,title,min_participants,current_participants,discount_pct,deadline,status
+GB-001,P01,PR-032,Compra colectiva: Refrigeradora side by side 22 ft,10,9,15,2027-01-26,abierta
+GB-002,P01,PR-030,Compra colectiva: Refrigeradora top mount 14 ft,8,8,12,2027-01-12,abierta
+GB-003,P01,PR-040,"Compra colectiva: Televisión 55""",12,6,10,2027-01-26,abierta
+GB-004,P01,PR-010,Compra colectiva: Sofá 3 plazas Ceiba,10,2,10,2027-01-25,abierta
+GB-005,P02,PR-014,Compra colectiva: Cama full con base,15,8,15,2027-01-18,abierta
+GB-006,P02,PR-017,Compra colectiva: Escritorio 120,12,7,12,2027-01-23,abierta
+GB-007,P02,PR-041,"Compra colectiva: Televisión 65""",8,11,8,2027-01-19,abierta
+GB-008,P02,PR-037,Compra colectiva: Microondas extractor 76 cm,12,4,10,2027-01-09,abierta
+GB-009,P03,PR-013,Compra colectiva: Mesa de comedor 6 puestos,8,3,8,2027-01-08,abierta
+GB-010,P03,PR-014,Compra colectiva: Cama full con base,10,2,10,2027-01-18,abierta
+GB-011,P03,PR-030,Compra colectiva: Refrigeradora top mount 14 ft,8,6,12,2027-01-11,abierta
+GB-012,P03,PR-011,Compra colectiva: Sofá esquinero Roble,15,8,8,2027-01-12,abierta

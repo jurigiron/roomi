@@ -1,0 +1,55 @@
+product_id,supplier_id,category,subcategory,name,description,price_gtq,stock,width_cm,height_cm,depth_cm,power_w,voltage,fuel,needs_vent_duct,service_code,style,energy_class,image_motif,rating,warranty_months,active
+PR-001,S01,cortinas,cortina,Cortina blackout lino 180,Cortina blackout lino 180. Ficha técnica verificada por el proveedor.,780,14,180,240,0,0,0,na,false,INS-CORT,calido,,cortina,4,12,true
+PR-002,S01,cortinas,cortina,Cortina blackout lino 240,Cortina blackout lino 240. Ficha técnica verificada por el proveedor.,980,27,240,240,0,0,0,na,false,INS-CORT,calido,,cortina,4,12,true
+PR-003,S01,cortinas,cortina,Cortina blackout lino 320,Cortina blackout lino 320. Ficha técnica verificada por el proveedor.,1290,22,320,240,0,0,0,na,false,INS-CORT,calido,,cortina,4.9,12,true
+PR-004,S07,cortinas,cortina,Cortina sheer translúcida 300,Cortina sheer translúcida 300. Ficha técnica verificada por el proveedor.,620,27,300,240,0,0,0,na,false,INS-CORT,minimalista,,cortina,4.3,12,true
+PR-005,S07,cortinas,roller,Roller enrollable 150,Roller enrollable 150. Ficha técnica verificada por el proveedor.,450,9,150,220,0,0,0,na,false,INS-CORT,minimalista,,roller,4.2,12,true
+PR-006,S07,cortinas,roller,Roller enrollable 200,Roller enrollable 200. Ficha técnica verificada por el proveedor.,560,39,200,220,0,0,0,na,false,INS-CORT,minimalista,,roller,3.9,12,true
+PR-007,S07,cortinas,roller,Roller enrollable 280,Roller enrollable 280. Ficha técnica verificada por el proveedor.,720,12,280,220,0,0,0,na,false,INS-CORT,moderno,,roller,4.6,12,true
+PR-008,S01,cortinas,cortina,Riel doble con cortina 350,Riel doble con cortina 350. Ficha técnica verificada por el proveedor.,1650,17,350,240,0,0,0,na,false,INS-CORT,moderno,,cortina,4.8,12,true
+PR-009,S02,muebles,sofa,Sofá 2 plazas Ceiba,Sofá 2 plazas Ceiba. Ficha técnica verificada por el proveedor.,3200,24,160,90,88,0,0,na,false,,calido,,sofa,4.7,12,true
+PR-010,S02,muebles,sofa,Sofá 3 plazas Ceiba,Sofá 3 plazas Ceiba. Ficha técnica verificada por el proveedor.,4800,27,220,90,95,0,0,na,false,,calido,,sofa,4,12,true
+PR-011,S08,muebles,sofa,Sofá esquinero Roble,Sofá esquinero Roble. Ficha técnica verificada por el proveedor.,7200,8,280,90,160,0,0,na,false,,moderno,,sofa,4.8,12,true
+PR-012,S08,muebles,comedor,Mesa de comedor 4 puestos,Mesa de comedor 4 puestos. Ficha técnica verificada por el proveedor.,2900,32,140,75,80,0,0,na,false,,rustico,,mesa,4.2,12,true
+PR-013,S08,muebles,comedor,Mesa de comedor 6 puestos,Mesa de comedor 6 puestos. Ficha técnica verificada por el proveedor.,3800,11,180,75,90,0,0,na,false,,rustico,,mesa,4.7,12,true
+PR-014,S02,muebles,cama,Cama full con base,Cama full con base. Ficha técnica verificada por el proveedor.,2600,18,140,40,205,0,0,na,false,,minimalista,,cama,4.9,12,true
+PR-015,S02,muebles,cama,Cama queen con base,Cama queen con base. Ficha técnica verificada por el proveedor.,3100,16,165,40,215,0,0,na,false,,minimalista,,cama,4.6,12,true
+PR-016,S08,muebles,cama,Cama king con base,Cama king con base. Ficha técnica verificada por el proveedor.,3900,13,195,40,215,0,0,na,false,,calido,,cama,4.7,12,true
+PR-017,S02,muebles,escritorio,Escritorio 120,Escritorio 120. Ficha técnica verificada por el proveedor.,1350,13,120,75,60,0,0,na,false,,minimalista,,escritorio,4.1,12,true
+PR-018,S08,muebles,almacenaje,Librero 80 x 180,Librero 80 x 180. Ficha técnica verificada por el proveedor.,1100,7,80,180,30,0,0,na,false,,rustico,,librero,4.7,12,true
+PR-019,S02,muebles,mesa,Mesa de centro 90,Mesa de centro 90. Ficha técnica verificada por el proveedor.,780,17,90,40,50,0,0,na,false,,calido,,mesa,4.7,12,true
+PR-020,S08,muebles,comedor,Juego de 4 sillas,Juego de 4 sillas. Ficha técnica verificada por el proveedor.,1600,6,180,90,45,0,0,na,false,,moderno,,silla,4.8,12,true
+PR-021,S02,muebles,almacenaje,Rack para televisión 150,Rack para televisión 150. Ficha técnica verificada por el proveedor.,1450,14,150,50,40,0,0,na,false,,moderno,,rack,4.3,12,true
+PR-022,S03,iluminación,colgante,Lámpara colgante 60,Lámpara colgante 60. Ficha técnica verificada por el proveedor.,480,8,60,40,60,12,120,na,false,,moderno,,lampara,4.1,12,true
+PR-023,S03,iluminación,pie,Lámpara de pie arco,Lámpara de pie arco. Ficha técnica verificada por el proveedor.,390,0,40,170,40,10,120,na,false,,calido,,lampara,4.4,12,true
+PR-024,S10,iluminación,aplique,Aplique de pared dorado,Aplique de pared dorado. Ficha técnica verificada por el proveedor.,260,34,15,30,12,8,120,na,false,,calido,,lampara,4.7,12,true
+PR-025,S10,iluminación,panel,Panel LED empotrable x4,Panel LED empotrable x4. Ficha técnica verificada por el proveedor.,520,14,30,3,30,36,120,na,false,,minimalista,,panel,4.8,12,true
+PR-026,S10,iluminación,tira,Tira LED para cocina 5 m,Tira LED para cocina 5 m. Ficha técnica verificada por el proveedor.,210,0,500,1,1,24,120,na,false,,moderno,,tira,3.9,12,true
+PR-027,S03,iluminación,mesa,Lámpara de mesa cerámica,Lámpara de mesa cerámica. Ficha técnica verificada por el proveedor.,180,40,25,45,25,8,120,na,false,,calido,,lampara,3.9,12,true
+PR-028,S03,iluminación,colgante,Colgante triple para comedor,Colgante triple para comedor. Ficha técnica verificada por el proveedor.,950,34,90,45,30,30,120,na,false,,moderno,,lampara,4.7,12,true
+PR-029,S04,electrodomésticos,refrigeradora,Refrigeradora compacta 143 L,Refrigeradora compacta 143 L. Ficha técnica verificada por el proveedor.,3100,17,54,143,58,90,120,na,false,INS-ELE,minimalista,A,refri,4.2,12,true
+PR-030,S09,electrodomésticos,refrigeradora,Refrigeradora top mount 14 ft,Refrigeradora top mount 14 ft. Ficha técnica verificada por el proveedor.,4200,22,60,168,65,110,120,na,false,INS-ELE,minimalista,B,refri,4,12,true
+PR-031,S04,electrodomésticos,refrigeradora,Refrigeradora bottom mount 16 ft,Refrigeradora bottom mount 16 ft. Ficha técnica verificada por el proveedor.,5900,12,60,172,67,130,120,na,false,INS-ELE,moderno,B,refri,4.1,12,true
+PR-032,S09,electrodomésticos,refrigeradora,Refrigeradora side by side 22 ft,Refrigeradora side by side 22 ft. Ficha técnica verificada por el proveedor.,8900,11,70,177,70,160,120,na,false,INS-ELE,moderno,B,refri,4,12,true
+PR-033,S04,electrodomésticos,refrigeradora,Refrigeradora French door 26 ft,Refrigeradora French door 26 ft. Ficha técnica verificada por el proveedor.,11500,14,83.5,178,73,180,120,na,false,INS-ELE,moderno,A,refri,4.3,12,true
+PR-034,S09,electrodomésticos,lavadora,Lavadora carga frontal 9 kg,Lavadora carga frontal 9 kg. Ficha técnica verificada por el proveedor.,5200,12,60,85,57,500,120,na,false,INS-ELE,minimalista,B,lavadora,4.7,12,true
+PR-035,S04,electrodomésticos,lavadora,Lavadora carga frontal 12 kg,Lavadora carga frontal 12 kg. Ficha técnica verificada por el proveedor.,6900,27,64,85,62,600,120,na,false,INS-ELE,moderno,A,lavadora,4.1,12,true
+PR-036,S04,electrodomésticos,microondas,Microondas extractor 60 cm,Microondas extractor 60 cm. Ficha técnica verificada por el proveedor.,2350,33,60,38,40,1000,120,na,true,INS-MIC,moderno,A,micro,4.7,12,true
+PR-037,S09,electrodomésticos,microondas,Microondas extractor 76 cm,Microondas extractor 76 cm. Ficha técnica verificada por el proveedor.,3100,21,76,38,42,1200,120,na,true,INS-MIC,moderno,A,micro,4.3,12,true
+PR-038,S09,electrodomésticos,estufa,Estufa 4 hornillas,Estufa 4 hornillas. Ficha técnica verificada por el proveedor.,3400,40,60,90,60,0,120,gas,false,INS-ELE,minimalista,A,estufa,4.2,12,true
+PR-039,S04,electrodomésticos,television,"Televisión 43""","Televisión 43"". Ficha técnica verificada por el proveedor.",2300,37,96,57,8,80,120,na,false,INS-TV,moderno,A,tv,4.2,12,true
+PR-040,S04,electrodomésticos,television,"Televisión 55""","Televisión 55"". Ficha técnica verificada por el proveedor.",3900,14,123,72,8,110,120,na,false,INS-TV,moderno,B,tv,4.8,12,true
+PR-041,S09,electrodomésticos,television,"Televisión 65""","Televisión 65"". Ficha técnica verificada por el proveedor.",5800,8,145,84,8,140,120,na,false,INS-TV,moderno,B,tv,4,12,true
+PR-042,S04,electrodomésticos,television,"Televisión 75""","Televisión 75"". Ficha técnica verificada por el proveedor.",8900,25,166,96,9,190,120,na,false,INS-TV,moderno,A,tv,4.7,12,true
+PR-043,S05,calentadores,calentador,Calentador eléctrico 40 L,Calentador eléctrico 40 L. Ficha técnica verificada por el proveedor.,1450,24,38,55,38,2500,220,electrico,false,INS-CAL,minimalista,,calentador,4,24,true
+PR-044,S05,calentadores,calentador,Calentador eléctrico instantáneo 5.5 kW,Calentador eléctrico instantáneo 5.5 kW. Ficha técnica verificada por el proveedor.,1150,5,20,32,12,5500,220,electrico,false,INS-CAL,minimalista,,calentador,4.3,24,true
+PR-045,S05,calentadores,calentador,Calentador de gas 6 L/min,Calentador de gas 6 L/min. Ficha técnica verificada por el proveedor.,1700,35,30,50,15,0,0,gas,true,INS-CAL,minimalista,,calentador,4.5,24,true
+PR-046,S05,calentadores,calentador,Calentador de gas 10 L/min,Calentador de gas 10 L/min. Ficha técnica verificada por el proveedor.,2350,0,33,58,17,0,0,gas,true,INS-CAL,moderno,,calentador,4.5,24,true
+PR-047,S06,decoración,espejo,Espejo redondo 80,Espejo redondo 80. Ficha técnica verificada por el proveedor.,420,15,80,80,3,0,0,na,false,,minimalista,,espejo,4.3,12,true
+PR-048,S06,decoración,cuadros,Set de tres cuadros,Set de tres cuadros. Ficha técnica verificada por el proveedor.,350,26,120,60,3,0,0,na,false,,calido,,cuadro,4.1,12,true
+PR-049,S06,decoración,alfombra,Alfombra 160 x 230,Alfombra 160 x 230. Ficha técnica verificada por el proveedor.,980,6,160,1,230,0,0,na,false,,calido,,alfombra,4,12,true
+PR-050,S06,decoración,jarron,Jarrón de cerámica,Jarrón de cerámica. Ficha técnica verificada por el proveedor.,180,16,20,35,20,0,0,na,false,,calido,,jarron,4.6,12,true
+PR-051,S06,decoración,textil,Set de cojines,Set de cojines. Ficha técnica verificada por el proveedor.,260,13,45,45,12,0,0,na,false,,calido,,cojin,4.5,12,true
+PR-052,S06,decoración,plantas,Plantas artificiales x3,Plantas artificiales x3. Ficha técnica verificada por el proveedor.,240,14,30,90,30,0,0,na,false,,minimalista,,planta,3.9,12,true
+PR-053,S06,decoración,reloj,Reloj de pared,Reloj de pared. Ficha técnica verificada por el proveedor.,190,34,40,40,4,0,0,na,false,,moderno,,reloj,4.2,12,true
+PR-054,S06,decoración,textil,Cortina de baño y tapete,Cortina de baño y tapete. Ficha técnica verificada por el proveedor.,150,6,180,200,1,0,0,na,false,,minimalista,,cojin,4.6,12,true

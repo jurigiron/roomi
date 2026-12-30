@@ -1,0 +1,81 @@
+resident_id,customer_id,unit_id,project_id,tenure,move_in_date,household_size,has_pet,has_vehicle,works_from_home,preferred_amenity,satisfaction,app_active
+R-0001,C-00005,P01-TN-101,P01,propietario,2026-07-11,2,false,true,false,Salón social,5,true
+R-0002,C-00006,P01-TN-102,P01,propietario,2026-07-22,2,false,false,true,Piscina,4,true
+R-0003,C-00007,P01-TN-103,P01,propietario,2026-07-13,5,true,true,true,Piscina,4,false
+R-0004,C-01532,P01-TN-201,P01,inquilino,2026-07-30,2,false,false,true,Piscina,4,true
+R-0005,C-00010,P01-TN-202,P01,propietario,2026-07-20,4,true,true,true,Coworking,2,true
+R-0006,C-00011,P01-TN-203,P01,propietario,2026-07-08,2,false,true,false,Piscina,5,true
+R-0007,C-00012,P01-TN-204,P01,propietario,2026-08-04,3,true,true,false,Gimnasio,3,true
+R-0008,C-01533,P01-TN-301,P01,inquilino,2026-08-11,4,false,true,false,Gimnasio,5,true
+R-0009,C-00003,P01-TN-302,P01,inquilino,2026-08-06,3,false,true,false,Gimnasio,4,true
+R-0010,C-01534,P01-TN-303,P01,inquilino,2026-08-05,4,false,true,false,Salón social,3,false
+R-0011,C-01535,P01-TN-304,P01,inquilino,2026-08-14,5,false,false,true,Área infantil,5,true
+R-0012,C-00016,P01-TN-401,P01,propietario,2026-10-21,3,false,false,true,Gimnasio,5,true
+R-0013,C-00017,P01-TN-402,P01,propietario,2026-10-07,3,false,true,true,Coworking,5,true
+R-0014,C-00018,P01-TN-403,P01,propietario,2026-11-05,2,false,true,false,Salón social,5,false
+R-0015,C-00019,P01-TN-404,P01,propietario,2026-10-21,2,false,true,false,Coworking,4,false
+R-0016,C-00020,P01-TN-501,P01,propietario,2026-10-01,1,false,true,false,Área infantil,5,false
+R-0017,C-00021,P01-TN-502,P01,propietario,2026-10-12,4,false,true,true,Coworking,4,true
+R-0018,C-00022,P01-TN-503,P01,propietario,2026-11-01,2,false,true,false,Rooftop,4,true
+R-0019,C-00023,P01-TN-504,P01,propietario,2026-10-14,1,true,true,false,Gimnasio,,true
+R-0020,C-00024,P01-TN-601,P01,propietario,,2,false,true,false,Área infantil,,false
+R-0021,C-00025,P01-TN-602,P01,propietario,,1,false,true,false,Coworking,,false
+R-0022,C-00026,P01-TN-603,P01,propietario,2027-01-20,1,false,true,false,Piscina,,false
+R-0023,C-00027,P01-TN-604,P01,propietario,,3,false,false,true,Piscina,,false
+R-0024,C-00028,P01-TN-701,P01,propietario,2027-01-04,4,false,false,true,Coworking,,false
+R-0025,C-00029,P01-TN-702,P01,propietario,,2,true,true,false,Gimnasio,,false
+R-0026,C-00030,P01-TN-703,P01,propietario,,3,false,true,false,Salón social,,false
+R-0027,C-00002,P01-TN-704,P01,propietario,,1,false,true,false,Gimnasio,,false
+R-0028,C-00041,P01-TS-101,P01,propietario,2026-09-23,1,false,true,false,Gimnasio,,true
+R-0029,C-00042,P01-TS-102,P01,propietario,2026-09-18,1,false,true,false,Gimnasio,4,true
+R-0030,C-01536,P01-TS-103,P01,inquilino,2026-10-10,3,false,true,true,Coworking,5,false
+R-0031,C-01537,P01-TS-104,P01,inquilino,2026-10-06,2,false,true,false,Piscina,2,false
+R-0032,C-00045,P01-TS-201,P01,propietario,2026-09-20,3,true,true,true,Coworking,4,false
+R-0033,C-00046,P01-TS-202,P01,propietario,2026-09-30,3,false,false,false,Coworking,4,true
+R-0034,C-00047,P01-TS-203,P01,propietario,2026-09-10,1,true,true,false,Gimnasio,,true
+R-0035,C-01538,P01-TS-301,P01,inquilino,,1,false,true,false,Rooftop,,false
+R-0036,C-00050,P01-TS-302,P01,propietario,2026-12-15,3,false,true,false,Piscina,5,true
+R-0037,C-01539,P01-TS-303,P01,inquilino,,2,false,true,false,Área infantil,,false
+R-0038,C-01540,P01-TS-304,P01,inquilino,2027-01-01,2,true,true,false,Piscina,,false
+R-0039,C-00053,P01-TS-401,P01,propietario,2026-12-25,2,true,true,false,Gimnasio,1,true
+R-0040,C-01541,P01-TS-402,P01,inquilino,2026-12-18,2,false,true,true,Gimnasio,4,true
+R-0041,C-00055,P01-TS-403,P01,propietario,2027-01-04,1,false,true,true,Rooftop,,false
+R-0042,C-00056,P01-TS-404,P01,propietario,2026-12-14,3,false,false,false,Gimnasio,5,true
+R-0043,C-00082,P02-T1-101,P02,propietario,2026-06-15,2,false,false,false,Área infantil,5,false
+R-0044,C-00083,P02-T1-102,P02,propietario,2026-06-08,3,false,true,false,Piscina,4,true
+R-0045,C-01542,P02-T1-103,P02,inquilino,2026-06-20,2,false,true,true,Salón social,5,false
+R-0046,C-00085,P02-T1-104,P02,propietario,2026-06-05,2,false,false,true,Área infantil,,false
+R-0047,C-00086,P02-T1-201,P02,propietario,2026-06-24,2,false,true,false,Área infantil,5,false
+R-0048,C-01543,P02-T1-202,P02,inquilino,2026-06-22,2,false,true,false,Área infantil,3,false
+R-0049,C-00088,P02-T1-203,P02,propietario,2026-06-29,1,true,true,true,Salón social,5,true
+R-0050,C-01544,P02-T1-204,P02,inquilino,2026-06-19,4,true,true,false,Área infantil,5,true
+R-0051,C-00090,P02-T1-301,P02,propietario,2026-06-26,2,false,false,true,Coworking,5,true
+R-0052,C-00091,P02-T1-302,P02,propietario,2026-06-16,5,false,true,false,Gimnasio,5,false
+R-0053,C-00092,P02-T1-303,P02,propietario,2026-06-29,1,false,true,false,Gimnasio,5,true
+R-0054,C-00093,P02-T1-304,P02,propietario,2026-06-30,2,false,true,false,Coworking,4,true
+R-0055,C-00094,P02-T1-401,P02,propietario,2026-10-29,3,false,true,false,Piscina,5,true
+R-0056,C-00095,P02-T1-402,P02,propietario,2026-10-26,2,false,true,true,Gimnasio,1,true
+R-0057,C-00097,P02-T1-404,P02,propietario,2026-11-13,2,false,true,false,Rooftop,5,true
+R-0058,C-00098,P02-T1-501,P02,propietario,2026-11-01,1,true,true,false,Piscina,5,true
+R-0059,C-01545,P02-T1-502,P02,inquilino,2026-11-21,1,false,true,true,Área infantil,,false
+R-0060,C-00100,P02-T1-503,P02,propietario,2026-11-13,3,false,true,false,Salón social,3,true
+R-0061,C-00101,P02-T1-504,P02,propietario,2026-11-07,1,false,true,true,Piscina,,false
+R-0062,C-00102,P02-T1-601,P02,propietario,2026-10-30,3,false,true,false,Piscina,4,true
+R-0063,C-00103,P02-T1-602,P02,propietario,2026-10-26,4,true,true,true,Gimnasio,4,true
+R-0064,C-00104,P02-T1-603,P02,propietario,2026-11-16,2,false,false,true,Rooftop,1,false
+R-0065,C-00105,P02-T1-604,P02,propietario,2026-11-07,2,true,true,false,Gimnasio,5,false
+R-0066,C-00118,P02-T2-101,P02,propietario,2027-01-06,2,true,true,true,Rooftop,,false
+R-0067,C-01546,P02-T2-102,P02,inquilino,2027-01-14,2,false,true,false,Rooftop,,false
+R-0068,C-00121,P02-T2-104,P02,propietario,2026-12-29,3,false,true,true,Rooftop,,false
+R-0069,C-00122,P02-T2-201,P02,propietario,,3,true,true,true,Piscina,,false
+R-0070,C-01547,P02-T2-202,P02,inquilino,2027-01-12,2,false,true,false,Coworking,,false
+R-0071,C-01548,P02-T2-203,P02,inquilino,2026-12-16,4,false,true,false,Rooftop,5,true
+R-0072,C-00125,P02-T2-204,P02,propietario,2026-12-13,2,false,true,true,Salón social,,true
+R-0073,C-01549,P02-T2-301,P02,inquilino,2026-12-27,1,false,true,true,Área infantil,4,false
+R-0074,C-01550,P02-T2-302,P02,inquilino,2027-01-02,2,false,true,false,Salón social,,false
+R-0075,C-01551,P02-T2-303,P02,inquilino,2026-12-14,1,false,true,false,Rooftop,5,true
+R-0076,C-00129,P02-T2-304,P02,propietario,2027-01-08,3,false,true,false,Coworking,,false
+R-0077,C-00146,P03-TA-101,P03,propietario,2026-12-27,3,false,true,false,Coworking,5,false
+R-0078,C-00147,P03-TA-102,P03,propietario,2027-01-01,1,false,true,false,Rooftop,,false
+R-0079,C-00148,P03-TA-103,P03,propietario,,2,false,true,false,Coworking,,false
+R-0080,C-01552,P03-TA-104,P03,inquilino,2027-01-17,1,false,true,false,Salón social,,false
